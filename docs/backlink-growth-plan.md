@@ -16,7 +16,7 @@ again on 2026-12-02. The real figure is **3 links across 2 domains**:
 | `planetcert.com/resources/adm-201-practice-exam-...` | live | 1 link to `/certifications/administrator`, followed |
 | `planetcert.com/resources/adm-211-sample-questions-...` | live | **2** links, not 1: `/certifications/advanced-administrator` **and** `/advanced-administrator-exam-tips`. The summary under-counted this page. |
 | `itcareerroadmap.com/cert/salesforce/slack-dev-201` | **HTTP 530** | Host has been failing for at least 5 days. No link is being served to anyone. |
-| `opptymizer.com/blog/salesforce-certified-partner-explained-for-apac-businesses` | HTTP 200 | **Zero** occurrences of `trailblazeprep` in the server HTML. The link is injected by JavaScript, so it may never be counted. |
+| `opptymizer.com/blog/salesforce-certified-partner-explained-for-apac-businesses` | HTTP 200 | Absent from the server HTML but **present in the rendered DOM**: `rel="noopener noreferrer"` (followed), anchor "Certified consultants reduce staffing risks", only 4 outbound links on the page. Client-side rendered, so weaker and less reliable than a server-rendered link, but Googlebot renders JavaScript and Ahrefs saw it, so it is most likely counted. |
 
 All five target URLs return HTTP 200 with zero redirects and a self-referencing
 canonical, so nothing is being lost on our side.
@@ -53,11 +53,15 @@ below) rather than something to go prospecting for.
 
 ## Do these first
 
-1. **Ask opptymizer.com to render the link server-side.** It is the only
-   existing link that is live, on a healthy host, and still contributing nothing.
-   A one-line request: the link to `/is-salesforce-certification-worth-it` is
-   client-side injected and so is invisible to crawlers. This is the cheapest
-   real gain available.
+1. **Opptymizer: a light relationship note, not a rendering demand.** Checked
+   in a real browser on 2026-12-02, their link is in the rendered DOM, followed,
+   contextual, and one of only four outbound links on the page. An earlier read of
+   the server HTML alone suggested it was invisible to crawlers; that was wrong,
+   because Googlebot renders JavaScript. Asking a company to change how their blog
+   renders, for one outbound link that probably already counts, is a large ask for
+   a small gain and risks the relationship. Treat it as a warm contact worth a
+   value-first note instead; mention rendering only in passing, if at all. Draft in
+   the appendix.
 2. **Treat the itcareerroadmap.com link as gone.** DR 0, no traffic, and a host
    returning 530 across two checks five days apart. Do not count it, and do not
    spend outreach effort on it until the site is back.
@@ -106,3 +110,44 @@ One caveat on the source data: the summary that produced the "340 backlinks"
 figure states it read 44 rows. Its cohort proportions are an extrapolation from
 roughly an eighth of the data, so treat tier *ratios* from it as unverified until
 a full export has been classified.
+
+
+## Appendix: draft note to Opptymizer
+
+Public contact route: the `Contact` link on their site (`/#contact`). No personal
+address was looked up.
+
+Scoped as a relationship note, because the link already works. The rendering
+point is one sentence near the end and asks for nothing; if they ignore it,
+nothing is lost.
+
+> Subject: Your Salesforce certified partner guide — a correction you may want
+>
+> Hi,
+>
+> I run Trailblaze Prep, the certification guide your APAC partner article links
+> to in the "Certified consultants reduce staffing risks" line. Thanks for the
+> mention — it is a genuinely useful piece, and the partner-tier breakdown is
+> clearer than most.
+>
+> One thing you may want to update: Salesforce renamed a large part of the
+> credential line-up in 2026. Sales Cloud Consultant is now Agentforce Sales
+> Consultant, Service Cloud Consultant is now Agentforce Service Consultant, and
+> Data Cloud Consultant is now Data 360 Consultant. If your article names any of
+> the old titles, readers comparing partners against Salesforce's current list
+> will hit a mismatch. We keep a current mapping of old names and codes to new
+> ones, free and with no signup, if it is useful for a refresh.
+>
+> Minor, and only if it is easy on your stack: the outbound links in that article
+> are added by JavaScript rather than present in the served HTML. Most crawlers
+> handle that now, so it is not a problem — just something you may not have
+> realised about your blog template.
+>
+> Either way, thanks for the link.
+>
+> — <name>, Trailblaze Prep
+
+Why this shape: it leads with something useful to them rather than a request,
+the correction is verifiable against Salesforce's own current naming, and the
+only mention of our own pages is an offer they can ignore. No link placement is
+requested, because asking for one in a first contact is what gets mail deleted.
