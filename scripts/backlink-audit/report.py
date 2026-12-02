@@ -8,7 +8,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from classify import TIER_1, TIER_2, TIER_3, TIER_4, UNREVIEWED, Classification
-from ingest import Backlink, normalize_url
+from ingest import BACKLINK_ROW, DOMAIN_ROW, Backlink, normalize_url
 
 TIER_ORDER = (TIER_1, TIER_2, TIER_3, TIER_4, UNREVIEWED)
 
@@ -124,12 +124,18 @@ def build_summary(rows: list[tuple[Backlink, Classification]]) -> dict:
         index = min(len(values) - 1, max(0, int(round(fraction * (len(values) - 1)))))
         return values[index]
 
-    targets = Counter(_target_bucket(link) for link, _ in rows)
+    backlink_rows = [p for p in rows if p[0].record_kind == BACKLINK_ROW]
+    domain_rows = [p for p in rows if p[0].record_kind == DOMAIN_ROW]
+    targets = Counter(_target_bucket(link) for link, _ in backlink_rows)
     tier1_domains = sorted({
         link.referring_root_domain for link, classification in rows if classification.tier == TIER_1
     })
     return {
-        "total_backlinks_after_dedup": len(rows),
+        # Counted separately: a Referring Domains row summarizes a domain and is
+        # not one link, so folding it in here would inflate the backlink total.
+        "total_backlinks_after_dedup": len(backlink_rows),
+        "referring_domain_rows": len(domain_rows),
+        "total_rows": len(rows),
         "counts_by_tier": {tier: by_tier.get(tier, 0) for tier in TIER_ORDER},
         "referring_domains_total": len({link.referring_root_domain for link, _ in rows}),
         "tier1_referring_domains": tier1_domains,

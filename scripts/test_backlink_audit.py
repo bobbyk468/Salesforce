@@ -289,6 +289,77 @@ class ReportTests(unittest.TestCase):
         self.assertEqual(summary["total_backlinks_after_dedup"], 0)
 
 
+REFDOMAIN_HEADERS = [
+    "Domain", "Domain rating", "Est. domain traffic", "Linked domains",
+    "First seen", "Last seen",
+]
+
+REFDOMAIN_ROWS = [
+    ["planetcert.com", "25", "0", "4", "2026-10-01", "2026-11-28"],
+    ["geobacklinks.link/dir/domain-authority-backlinks-216628", "4", "0", "1034",
+     "2026-11-01", "2026-11-28"],
+    ["scamadviser.com", "80", "1.4M", "18", "2026-08-02", "2026-11-27"],
+]
+
+
+def write_refdomain_fixture(path: Path) -> Path:
+    buffer = io.StringIO()
+    writer = csv.writer(buffer, delimiter="\t", lineterminator="\n")
+    writer.writerow(REFDOMAIN_HEADERS)
+    for row in REFDOMAIN_ROWS:
+        writer.writerow(row)
+    path.write_bytes(buffer.getvalue().encode("utf-16"))
+    return path
+
+
+class ReferringDomainsExportTests(unittest.TestCase):
+    """A Referring Domains export is a different shape, not a sparse Backlinks one."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        path = write_refdomain_fixture(Path(self.tmp.name) / "refdomains.tsv")
+        self.links = ingest.load_backlinks([path])
+        self.rows = classify.classify_all(self.links)
+        self.by_domain = {l.referring_root_domain: (l, c) for l, c in self.rows}
+
+    def test_domain_rows_are_read_and_tagged_as_domain_records(self):
+        self.assertEqual(len(self.links), 3)
+        self.assertTrue(all(l.record_kind == ingest.DOMAIN_ROW for l in self.links))
+        self.assertIn("planetcert.com", self.by_domain)
+
+    def test_bare_domain_gets_a_usable_url(self):
+        link = self.by_domain["planetcert.com"][0]
+        self.assertEqual(link.referring_page_url, "https://planetcert.com/")
+
+    def test_a_domain_alone_never_reaches_tier_1(self):
+        # planetcert.com is genuinely niche-relevant, but a domain row carries no
+        # page, anchor or target, so promoting it would be a guess.
+        link, classification = self.by_domain["planetcert.com"]
+        self.assertEqual(classification.tier, classify.UNREVIEWED)
+        self.assertIn("domain-level row", " ".join(classification.reasons))
+
+    def test_spam_footprint_in_the_domain_still_convicts(self):
+        self.assertEqual(self.by_domain["geobacklinks.link"][1].tier, classify.TIER_3)
+
+    def test_high_dr_listing_domain_is_still_tier_2(self):
+        self.assertEqual(self.by_domain["scamadviser.com"][1].tier, classify.TIER_2)
+
+    def test_domain_rows_do_not_inflate_the_backlink_count(self):
+        summary = report.build_summary(self.rows)
+        self.assertEqual(summary["total_backlinks_after_dedup"], 0)
+        self.assertEqual(summary["referring_domain_rows"], 3)
+        self.assertEqual(summary["total_rows"], 3)
+
+    def test_mixed_exports_are_counted_separately(self):
+        backlinks = write_fixture(Path(self.tmp.name) / "backlinks.tsv")
+        refdomains = write_refdomain_fixture(Path(self.tmp.name) / "rd.tsv")
+        rows = classify.classify_all(ingest.load_backlinks([backlinks, refdomains]))
+        summary = report.build_summary(rows)
+        self.assertEqual(summary["total_backlinks_after_dedup"], 9)
+        self.assertEqual(summary["referring_domain_rows"], 3)
+
+
 class VerifySiteTests(unittest.TestCase):
     """Pure-function tests only; the live HTTP path is exercised by hand."""
 
@@ -305,6 +376,13 @@ class VerifySiteTests(unittest.TestCase):
 
     def test_permanent_redirect_set_is_301_and_308(self):
         self.assertEqual(verify_site.PERMANENT, {301, 308})
+
+    def test_sample_paths_cover_the_page_shapes_links_land_on(self):
+        paths = verify_site.DEFAULT_SAMPLE_PATHS
+        self.assertTrue(all(p.startswith("/") for p in paths))
+        joined = " ".join(paths)
+        for shape in ("/certifications/", "/certifications/role/", "-vs-", "/tools/"):
+            self.assertIn(shape, joined, f"no sample page covers {shape}")
 
 
 if __name__ == "__main__":

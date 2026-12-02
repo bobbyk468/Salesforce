@@ -13,6 +13,15 @@ format is chosen in the Ahrefs UI at export time. Column names drift between
 Ahrefs versions, so headers are matched through an alias table rather than by
 exact string.
 
+Both the **Backlinks** and **Referring Domains** exports are accepted, and they
+are different shapes rather than one being a sparser version of the other. A
+Referring Domains row has a `Domain` column and no page URL, anchor or target, so
+such rows are tagged `record_kind: domain`, counted separately from backlinks in
+the summary, and **never promoted to Tier 1** — a domain name can convict (the
+spam rules still run against it) but it cannot acquit, because `planetcert.com`
+and a scraper farm are indistinguishable at that level. They go to the human
+review queue with the niche hints attached.
+
 Export all pages of the Backlinks view, not just page 1. A view showing "340
 backlinks" across 4 pages renders only the current page in the DOM, so anything
 read off the screen is a sample, not the set.
@@ -73,7 +82,9 @@ python3 scripts/backlink-audit/verify_site.py --domain trailblazeprep.com
 
 Read-only. It follows each of the four host/scheme variants one hop at a time and
 reports the chain, the final status, and whether `rel="canonical"` agrees with the
-final URL. This matters for backlinks because spam links tend to point at the
+final URL. It then canonical-checks a sample of the page shapes a backlink
+actually lands on — a cert guide, a role hub, a topic page, a comparison and a
+tool — which `--sample-path` overrides and `--no-samples` skips. This matters for backlinks because spam links tend to point at the
 apex; if a *genuine* link ever does, the redirect type decides whether the hop is
 treated as permanent.
 
@@ -88,7 +99,8 @@ canonical on all four: https://www.trailblazeprep.com   single canonical host: y
 ```
 
 Every hop is permanent (301/308) and all four variants land on one host with a
-matching canonical. The `307` seen in Ahrefs rows for apex links is Ahrefs'
+matching canonical. All six sample pages returned 200 with zero redirects and a
+self-referencing canonical. The `307` seen in Ahrefs rows for apex links is Ahrefs'
 own recorded crawl, not what the site serves today — so there is nothing to fix
 here. Re-run the check rather than trusting this block if the Cloudflare rules
 change.
@@ -122,9 +134,10 @@ pre-emptively.
 python3 scripts/test_backlink_audit.py
 ```
 
-28 tests with fixtures for all four tiers plus the edge cases that actually bite:
+36 tests with fixtures for all four tiers plus the edge cases that actually bite:
 a DR 30 checker page that must not be read as high-authority, a PBN page that
 mentions "salesforce", a niche page with heavy outbound dilution, the
 `http`/`https` duplicate pair, `1.4M`-style abbreviated numbers, tracking
-parameters on a target URL, an empty export, and a file whose header Ahrefs
-would never produce.
+parameters on a target URL, an empty export, a file whose header Ahrefs would
+never produce, a Referring Domains export mixed with a Backlinks one, and a
+niche-relevant domain row that must still land in the review queue.

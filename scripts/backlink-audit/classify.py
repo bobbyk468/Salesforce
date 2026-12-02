@@ -18,7 +18,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
-from ingest import Backlink
+from ingest import DOMAIN_ROW, Backlink
 
 TIER_1 = "TIER_1_NICHE_RELEVANT"
 TIER_2 = "TIER_2_HIGH_DR_LISTING"
@@ -186,6 +186,25 @@ def classify(link: Backlink) -> Classification:
     pbn = _pbn_hits(link, text)
     if pbn:
         return Classification(TIER_4, pbn, niche)
+
+    # 2a. Rows from a Referring Domains export have no page URL, anchor or target,
+    # so there is nothing to judge editorial context by. A domain name alone can
+    # convict (the spam rules above already ran against it) but it cannot acquit:
+    # `planetcert.com` and a scraper farm look alike at this level. Such rows are
+    # never promoted to TIER_1; they go to a human with the niche hints attached.
+    if link.record_kind == DOMAIN_ROW:
+        authority = []
+        if link.dr >= HIGH_DR:
+            authority.append(f"DR {link.dr:g} (>= {HIGH_DR:g})")
+        if link.domain_traffic >= HIGH_DOMAIN_TRAFFIC:
+            authority.append(f"domain traffic {link.domain_traffic:,} (>= {HIGH_DOMAIN_TRAFFIC:,})")
+        listing = _listing_hits(link, text)
+        if authority and listing:
+            return Classification(TIER_2, authority + listing, niche)
+        reason = "domain-level row: no page URL or anchor, so editorial context cannot be judged"
+        if niche:
+            reason += f"; domain hints at {niche[:4]}"
+        return Classification(UNREVIEWED, authority + [reason], niche)
 
     # 2. Genuine niche relevance requires a topic match AND low outbound dilution.
     if niche:

@@ -126,6 +126,44 @@ def check_variant(start_url: str) -> VariantResult:
     )
 
 
+# Sample certification and guide pages, covering the shapes a backlink can land
+# on: a cert guide, a role hub, a topic page, a comparison and a tool. These are
+# the pages real editorial links point at, so they are the ones whose canonical
+# and redirect behaviour matters.
+DEFAULT_SAMPLE_PATHS = (
+    "/certifications/administrator",
+    "/certifications/business-analyst",
+    "/certifications/role/developer",
+    "/salesforce-certification-salary",
+    "/adm-201-vs-app-builder",
+    "/tools/score-calculator",
+)
+
+
+def check_page(url: str) -> dict:
+    """One-hop-chain status plus canonical agreement for a single page URL."""
+    result = check_variant(url)
+    return {
+        "url": url,
+        "chain": [h["status"] for h in result.hops],
+        "final_url": result.final_url,
+        "final_status": result.final_status,
+        "canonical": result.canonical,
+        "canonical_matches_final": result.canonical_matches_final,
+        "redirects": max(0, len(result.hops) - 1),
+        "notes": result.notes,
+    }
+
+
+def check_sample_pages(domain: str, paths: tuple[str, ...] | list[str] = DEFAULT_SAMPLE_PATHS) -> dict:
+    pages = [check_page(f"https://www.{domain}{path}") for path in paths]
+    return {
+        "pages": pages,
+        "all_200_no_redirect": all(p["final_status"] == 200 and p["redirects"] == 0 for p in pages),
+        "all_self_canonical": all(p["canonical_matches_final"] for p in pages),
+    }
+
+
 def check_host(domain: str, paths: list[str] | None = None) -> dict:
     paths = paths or ["/"]
     results = []
@@ -153,11 +191,19 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--domain", default="trailblazeprep.com")
     parser.add_argument("--path", action="append", dest="paths",
-                        help="repeatable; defaults to /")
+                        help="host-variant matrix paths; repeatable, defaults to /")
+    parser.add_argument("--sample-path", action="append", dest="sample_paths",
+                        help="page to canonical-check; repeatable, defaults to a cert/guide sample")
+    parser.add_argument("--no-samples", action="store_true",
+                        help="skip the per-page canonical check")
     parser.add_argument("--json", action="store_true", help="print raw JSON")
     args = parser.parse_args(argv)
 
     report = check_host(args.domain, args.paths)
+    if not args.no_samples:
+        report["sample_pages"] = check_sample_pages(
+            args.domain, tuple(args.sample_paths) if args.sample_paths else DEFAULT_SAMPLE_PATHS
+        )
     if args.json:
         print(json.dumps(report, indent=2))
         return 0
@@ -175,6 +221,19 @@ def main(argv: list[str] | None = None) -> int:
             print(f"      note: {note}")
     print(f"  distinct final hosts: {report['distinct_final_hosts']}")
     print(f"  single canonical host: {'yes' if report['single_canonical_host'] else 'NO'}")
+
+    sample = report.get("sample_pages")
+    if sample:
+        print("\nsample certification and guide pages")
+        for page in sample["pages"]:
+            path = page["url"].split(report["domain"], 1)[-1] or "/"
+            chain = " -> ".join(str(c or "ERR") for c in page["chain"])
+            mark = "ok" if page["canonical_matches_final"] else "CHECK"
+            print(f"  {path:42} {chain:>14}  canonical [{mark}]")
+            for note in page["notes"]:
+                print(f"      note: {note}")
+        print(f"  all 200 with no redirect: {'yes' if sample['all_200_no_redirect'] else 'NO'}")
+        print(f"  all self-canonical:       {'yes' if sample['all_self_canonical'] else 'NO'}")
     return 0
 
 

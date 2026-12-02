@@ -29,6 +29,9 @@ TRACKING_PARAMS = {
 # Ahrefs renames columns between export versions and locales. Map a normalized
 # header (lowercased, non-alphanumerics collapsed) onto our canonical field name.
 COLUMN_ALIASES = {
+    # A "Referring Domains" export has a Domain column and no per-link page URL,
+    # target or anchor. It is a different shape, not a sparse Backlinks export.
+    "referring_domain_name": {"domain", "referringdomain", "refdomain", "rootdomain"},
     "referring_page_url": {"referringpageurl", "referringpage", "sourceurl", "pageurl", "referrer", "url"},
     "referring_page_title": {"referringpagetitle", "pagetitle", "title", "sourcetitle"},
     "target_url": {"targeturl", "target", "linkurl", "destinationurl"},
@@ -151,8 +154,13 @@ def is_deep_page(url: str) -> bool:
     return path not in ("", "/")
 
 
+BACKLINK_ROW = "backlink"
+DOMAIN_ROW = "domain"
+
+
 @dataclass
 class Backlink:
+    record_kind: str = BACKLINK_ROW
     referring_page_url: str = ""
     referring_page_title: str = ""
     target_url: str = ""
@@ -200,8 +208,20 @@ def _row_to_backlink(values: list, header_map: dict[int, str], source: str) -> B
     for index, canonical in header_map.items():
         if index < len(values):
             data[canonical] = values[index]
+
+    # A Referring Domains export carries a bare domain and no page URL. Synthesize
+    # a URL so downstream code has something consistent to read, and record the
+    # row kind so nothing treats a domain summary as if it were one link.
+    page_url = clean_cell(data.get("referring_page_url"))
+    kind = BACKLINK_ROW
+    domain_name = clean_cell(data.get("referring_domain_name"))
+    if not page_url and domain_name:
+        kind = DOMAIN_ROW
+        page_url = domain_name if "://" in domain_name else f"https://{domain_name}/"
+
     link = Backlink(
-        referring_page_url=clean_cell(data.get("referring_page_url")),
+        record_kind=kind,
+        referring_page_url=page_url,
         referring_page_title=clean_cell(data.get("referring_page_title")),
         target_url=clean_cell(data.get("target_url")),
         anchor=clean_cell(data.get("anchor")),
