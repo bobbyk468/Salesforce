@@ -1,0 +1,226 @@
+<title>Trailblaze Prep Site Review, December 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+/* Layout: one reading column, a verdict band, then the five Ahrefs checks as numbered sections (the article's own order), then the plan. */
+:root{
+  --bg:#f6f7f9; --surface:#ffffff; --fg:#17202b; --muted:#5b6675; --line:#dde2e8;
+  --accent:#0b6bcb; --accent-soft:#e6f0fb;
+  --bad:#b42318; --bad-soft:#fdecea; --warn:#9a5b00; --warn-soft:#fff4e0; --good:#1a7f4b; --good-soft:#e7f6ee;
+  --display:"Fraunces",Georgia,serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f141a; --surface:#161d26; --fg:#e6ebf1; --muted:#9aa6b4; --line:#2a3440;
+  --accent:#5aa6f0; --accent-soft:#16283b;
+  --bad:#ff8a80; --bad-soft:#3a1d1b; --warn:#f0b45a; --warn-soft:#33270f; --good:#6fd39c; --good-soft:#12301f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f141a; --surface:#161d26; --fg:#e6ebf1; --muted:#9aa6b4; --line:#2a3440;
+  --accent:#5aa6f0; --accent-soft:#16283b;
+  --bad:#ff8a80; --bad-soft:#3a1d1b; --warn:#f0b45a; --warn-soft:#33270f; --good:#6fd39c; --good-soft:#12301f; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.6 var(--body)}
+.wrap{max-width:860px;margin:0 auto;padding-block:40px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2{font-family:var(--display);font-weight:600;text-wrap:balance;margin:0;line-height:1.2}
+h1{font-size:2.1rem} h2{font-size:1.45rem} h3{font-size:1rem;margin:0 0 4px}
+p{margin:0} .muted{color:var(--muted)} .small{font-size:.86rem}
+.eyebrow{font:500 .75rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+section{display:flex;flex-direction:column;gap:14px}
+.sec-head{display:flex;gap:12px;align-items:baseline}
+.sec-num{font:500 .8rem var(--mono);color:var(--accent);border:1px solid var(--accent);border-radius:4px;padding:1px 6px}
+.verdict{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--bad);border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.stat b{display:block;font:600 1.4rem var(--mono);font-variant-numeric:tabular-nums}
+.stat span{font-size:.82rem;color:var(--muted)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.86rem;font-variant-numeric:tabular-nums}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font:500 .72rem var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+td.n{text-align:right;white-space:nowrap}
+code{font:.85em var(--mono);background:var(--accent-soft);padding:1px 4px;border-radius:3px;overflow-wrap:anywhere}
+.find{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:start}
+.pill{font:500 .7rem var(--mono);text-transform:uppercase;letter-spacing:.05em;padding:2px 7px;border-radius:99px;white-space:nowrap}
+.pill.bad{background:var(--bad-soft);color:var(--bad)} .pill.warn{background:var(--warn-soft);color:var(--warn)} .pill.good{background:var(--good-soft);color:var(--good)} .pill.info{background:var(--accent-soft);color:var(--accent)}
+ul,ol{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px}
+.chart svg{width:100%;height:auto;display:block}
+.chart text{fill:var(--muted);font:11px var(--mono)}
+.plan li{padding-left:2px}
+a{color:var(--accent)}
+</style>
+
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:10px">
+  <p class="eyebrow">trailblazeprep.com · reviewed 2 Dec 2026</p>
+  <h1>Trailblaze Prep Site Review</h1>
+  <p class="muted">Run through the five free checks from Kirill Zolygin's "How I Saved $120/Month Using Ahrefs for Free" (Medium, Jan 2024): backlinks, organic keywords, site audit, keyword research and competitor DR. Data from Ahrefs Webmaster Tools (project "Trailblazeprep"), Google Search Console, and a fresh crawl of all 175 sitemap URLs.</p>
+</header>
+
+<div class="verdict">
+  <p class="eyebrow" style="color:var(--bad)">The short version</p>
+  <p><b>The site is technically clean, and its search traffic is falling fast.</b> Ahrefs' audit scores it 100% with zero errors, and there are no manual actions. Meanwhile Google clicks fell from 39 a day in September to 3 or 4 a day now, and average position slid from about 12 to about 40. Nothing in the article's site-audit checklist explains this. The causes are content and authority: Google had declined to index most of the site's templated pages for months, the core pages were rewritten many times in November, and the site has almost no real backlinks.</p>
+</div>
+
+<div class="stats">
+  <div class="stat"><b>205</b><span>Google clicks, 3–30 Nov (was 464 the 28 days before)</span></div>
+  <div class="stat"><b>12 → 40</b><span>average position, Sep → late Nov</span></div>
+  <div class="stat"><b>137 → 53</b><span>Ahrefs ranking keywords, 2 Nov → 2 Dec</span></div>
+  <div class="stat"><b>2.5</b><span>Domain Rating; 1 genuine referring domain in the top 100</span></div>
+  <div class="stat"><b>100%</b><span>Ahrefs Site Audit health, 0 errors</span></div>
+</div>
+
+<section>
+  <h2>Google clicks per day, September to December</h2>
+  <div class="chart" id="chart"></div>
+  <p class="small muted">Search Console, daily clicks, 1 Sep – 1 Dec 2026. Dashed lines mark the 136-page merge (9 Nov) and the step-down that followed (13 Nov).</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">1</span><h2>Backlinks</h2></div>
+  <p>Ahrefs counts 694 backlinks from 680 referring domains, which looks healthy until you open the list. Every one of those links has a URL Rating under 10. Sorted by Domain Rating, <b>99 of the top 100 referring domains are flagged SPAM</b> by Ahrefs itself: link-selling shops (<code>buyseobacklinks.shop</code>, <code>seolinkpro.shop</code>), a casino domain and checker farms. The single genuine one is <code>planetcert.com</code> (DR 25). That matches the baseline in <code>docs/backlink-growth-plan.md</code>: 3 real links from 2 domains.</p>
+  <div class="find"><span class="pill info">Do</span><p>Keep working the outreach list in the growth plan. A handful of real links from Salesforce community sites, study groups and training providers will do more than anything else on this page.</p>
+  <span class="pill warn">Don't</span><p>Don't disavow. There is no manual action (checked today), and Google ignores this class of spam on its own.</p></div>
+  <p class="small muted">Not checked: the Broken Backlinks report, which needs a paid Ahrefs plan.</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">2</span><h2>Organic keywords</h2></div>
+  <p>Ahrefs tracks 53 ranking keywords today, down from 137 on 2 November. Top-3 positions fell from 55 to 25 and positions 4–10 from 76 to 26. Search Console shows the same thing with real numbers. The admin-practice queries that carried the site in September have dropped from positions 4–8 to 12–20:</p>
+  <div class="tw"><table>
+    <thead><tr><th>Query</th><th class="n">Clicks Sep</th><th class="n">Clicks 3 Nov–1 Dec</th><th class="n">Pos. Sep</th><th class="n">Pos. now</th></tr></thead>
+    <tbody>
+      <tr><td>salesforce admin practice exam</td><td class="n">27</td><td class="n">2</td><td class="n">5.6</td><td class="n">12.0</td></tr>
+      <tr><td>salesforce admin certification practice test</td><td class="n">11</td><td class="n">1</td><td class="n">7.8</td><td class="n">19.6</td></tr>
+      <tr><td>salesforce pd1 certification dumps 2026</td><td class="n">9</td><td class="n">0</td><td class="n">5.3</td><td class="n">9.0</td></tr>
+      <tr><td>salesforce free certification vouchers 2026</td><td class="n">8</td><td class="n">0</td><td class="n">9.3</td><td class="n">13.7</td></tr>
+      <tr><td>salesforce admin exam practice test</td><td class="n">4</td><td class="n">0</td><td class="n">7.5</td><td class="n">18.6</td></tr>
+      <tr><td>pd1 certification</td><td class="n">3</td><td class="n">0</td><td class="n">11.1</td><td class="n">28.2</td></tr>
+      <tr><td>salesforce practice exam</td><td class="n">3</td><td class="n">0</td><td class="n">7.9</td><td class="n">19.6</td></tr>
+    </tbody></table></div>
+  <p><b>The site depends on one cluster.</b> Admin and ADM-201 queries were 53% of September clicks, and <code>/certifications/administrator</code> alone went from 162 clicks to 39 month on month (position 10.9 → 23.4). Other cert pages lost 10 to 24 positions over the same period: Data 360 Consultant, Platform Developer II, Platform Developer I, Slack Administrator, Email Specialist.</p>
+  <p><b>The homepage competes with the admin page.</b> Ahrefs has the homepage ranking for "salesforce admin certification practice test" (position 8), "salesforce admin mock test" (11) and "salesforce certified administrator practice exam" (7), while <code>/certifications/administrator</code> ranks for the same queries. Two of your own URLs splitting one query usually means neither ranks as well as one would.</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">3</span><h2>Site audit</h2></div>
+  <p>The article's checklist covers broken outgoing links, missing meta descriptions, noindex tags, duplicate content and slow pages. The site passes all of them. Ahrefs Site Audit (crawled 30 Nov, 180 URLs): <b>health 100%, 0 errors</b>, 3 warnings, 19 notices. A separate crawl of all 175 sitemap URLs today found:</p>
+  <div class="find">
+    <span class="pill good">Pass</span><p>All 175 URLs return 200. None is in the sitemap and redirecting.</p>
+    <span class="pill good">Pass</span><p>Every page has a meta description; no duplicate titles or descriptions.</p>
+    <span class="pill good">Pass</span><p>No noindex tags or headers on sitemap pages. Every canonical points at itself. Every page has exactly one H1.</p>
+    <span class="pill good">Pass</span><p>No near-duplicate pages (8-word shingle overlap above 50%). The 9 Nov merge removed the templated duplicates.</p>
+    <span class="pill good">Pass</span><p>No broken outgoing links. Nine external links failed for a bot user-agent; all of them return 200 in a normal browser.</p>
+    <span class="pill good">Pass</span><p>Cert pages are served from Cloudflare's cache (<code>cf-cache-status: HIT</code>), TTFB about 0.5 s. Ahrefs lists 5 URLs over 500 ms, consistent with cache misses after deploys.</p>
+    <span class="pill warn">Fix</span><p><b>Weak internal linking to your second-best page.</b> <code>/salesforce-certification-difficulty</code> earned 30 clicks last month but gets only 4 internal links; <code>/salesforce-certification-voucher</code> gets 6. The median page gets 10, and the admin page, cost page and score calculator each get 175. Ahrefs also flags <code>/certifications/javascript-developer-i</code> (20 inlinks) and <code>/certifications/pardot-specialist</code> (13) among the 5 pages that dropped out of the top 10.</p>
+    <span class="pill info">Note</span><p>Ahrefs notices also list 9 "page and SERP titles do not match". That's expected after November's title changes, since Google is still showing old titles. It clears up as pages are recrawled.</p>
+  </div>
+  <p><b>Search Console's indexing report matters more than the audit score.</b> 200 pages are indexed and 176 are "Crawled – currently not indexed". Most of those are harmless: about 120 are old <code>/og?t=</code> image URLs, and about 50 are study-guide and exam-tips pages last crawled before they were merged. But around ten <i>live</i> pages are also there, crawled by Google and deliberately left out:</p>
+  <div class="tw"><table>
+    <thead><tr><th>Live page Google crawled but didn't index</th><th class="n">Internal links in</th></tr></thead>
+    <tbody>
+      <tr><td><code>/salesforce-certifications-list</code></td><td class="n">4</td></tr>
+      <tr><td><code>/salesforce-certification-maintenance</code></td><td class="n">4</td></tr>
+      <tr><td><code>/is-salesforce-certification-worth-it</code></td><td class="n">5</td></tr>
+      <tr><td><code>/b2b-vs-b2c-solution-architect</code></td><td class="n">5</td></tr>
+      <tr><td><code>/marketing-cloud-admin-vs-developer</code></td><td class="n">7</td></tr>
+      <tr><td><code>/certifications/order-management-admin-ap</code></td><td class="n">9</td></tr>
+      <tr><td><code>/pardot-specialist-vs-pardot-consultant</code></td><td class="n">11</td></tr>
+      <tr><td><code>/certifications/field-service</code></td><td class="n">13</td></tr>
+      <tr><td><code>/certification-comparison</code></td><td class="n">19</td></tr>
+      <tr><td><code>/certifications/advanced-field-service-ap</code></td><td class="n">29</td></tr>
+    </tbody></table></div>
+  <p class="small muted">"Crawled – currently not indexed" is Google judging a page not worth a slot. No tag or setting causes it. Several of these were last crawled before November's rewrites, so request indexing for them through the existing GSC queue once the site has stopped changing.</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">4</span><h2>Keyword research</h2></div>
+  <p>The article uses Ahrefs' free Keyword Generator. It now sits behind a human-verification check I can't complete for you, and Keywords Explorer needs a paid plan. Your own Search Console data is a better source anyway, since it shows queries Google already connects to your pages. Three groups stand out.</p>
+  <h3>Page 1 with no clicks (a snippet problem)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Query</th><th class="n">Impressions</th><th class="n">Position</th><th class="n">Clicks</th></tr></thead>
+    <tbody>
+      <tr><td>salesforce certification quote</td><td class="n">223</td><td class="n">4.4</td><td class="n">0</td></tr>
+      <tr><td>best salesforce certification platform</td><td class="n">175</td><td class="n">7.2</td><td class="n">0</td></tr>
+      <tr><td>tableau certification cost</td><td class="n">145</td><td class="n">9.2</td><td class="n">0</td></tr>
+      <tr><td>tableau certification pricing</td><td class="n">101</td><td class="n">6.2</td><td class="n">0</td></tr>
+    </tbody></table></div>
+  <p class="small muted">3 Nov – 1 Dec. Check which page ranks for each in Search Console. If the snippet doesn't answer the query (a Tableau price, for example), the title and description need to say it up front.</p>
+  <h3>Striking distance: positions 8–20 that used to rank higher</h3>
+  <p>35 queries have 15+ impressions at positions 8–20. Most are admin queries that were on page 1 in September, e.g. "salesforce admin practice exam" (12.0, was 5.6), "salesforce administrator practice exam" (15.3, was 6.2), "salesforce admin mock exam" (12.7, was 7.1). These come back when the admin page recovers. They don't need new content.</p>
+  <h3>Big, broad queries you appear for but can't win yet</h3>
+  <p>"salesforce consultant" (748 impressions, position 45), "salesforce administrator certification" (241, pos. 55), "salesforce certification" (237, pos. 50), "tableau certification" (141, pos. 65). At DR 2.5 these are out of reach. The article's own advice applies: target low-difficulty, specific queries until the site has authority.</p>
+  <h3>The "dumps" share is growing</h3>
+  <p>Queries containing "dumps" went from 5% of impressions in September to 15% in November ("201 dumps", "adx-201 dumps", "plat-con-201 dumps"). The sites that rank for these are braindump sellers. See section 6.</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">5</span><h2>Competitors</h2></div>
+  <p>The article's test: is there at least one site under DR 30 in the results? For your keywords, yes. Several low-DR sites rank alongside you, so DR alone doesn't explain your drop.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Organic competitor (Ahrefs, US)</th><th class="n">DR</th><th class="n">Common keywords</th><th class="n">Est. traffic</th></tr></thead>
+    <tbody>
+      <tr><td>bridgegpt.ai</td><td class="n">0</td><td class="n">6</td><td class="n">86</td></tr>
+      <tr><td>trustedinstitute.com</td><td class="n">10</td><td class="n">12</td><td class="n">1.9K</td></tr>
+      <tr><td>k2u.ai</td><td class="n">16</td><td class="n">13</td><td class="n">3.3K</td></tr>
+      <tr><td>vmexam.com</td><td class="n">24</td><td class="n">1</td><td class="n">59</td></tr>
+      <tr><td>freecram.com</td><td class="n">25</td><td class="n">11</td><td class="n">406</td></tr>
+      <tr><td>apexhours.com</td><td class="n">51</td><td class="n">17</td><td class="n">5.7K</td></tr>
+      <tr><td>examtopics.com</td><td class="n">63</td><td class="n">15</td><td class="n">12.1K</td></tr>
+      <tr><td>salesforceben.com</td><td class="n">77</td><td class="n">23</td><td class="n">58.8K</td></tr>
+    </tbody></table></div>
+  <p>The sites in your space that win with little authority (k2u.ai, trustedinstitute.com) have hundreds of pages each and stable URLs. The established ones (apexhours, salesforceben) win on authority and authorship. Trailblaze Prep is closer to the first group, and right now the pages that compete are being rewritten too often for Google to settle on them.</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">6</span><h2>Why the traffic fell</h2></div>
+  <p>The article's tools don't answer this; the timeline does. These causes are ranked by how well the evidence supports them. None is proven, since Google doesn't say why it demotes a site.</p>
+  <ol>
+    <li><b>Most of the site was pages Google had already decided not to index.</b> From July, Google crawled the templated study-guide and exam-tips pages and left them out of the index, along with about 120 <code>/og</code> image URLs. When a large share of a site is pages Google considers low-value, it tends to rank the whole site lower. That fits a slow slide from September rather than a single drop. Merging the 136 pages on 9 Nov was the right fix, but Google takes months to reassess a site.</li>
+    <li><b>The core pages changed constantly in November.</b> The repo shows 113 commits in week 45 and 84 in week 46. The admin page's title, H1, intro and question bank changed on 9, 12, 13, 16 and 20 Nov. The step-down on 13 Nov came 4 days after the merge and on the day of the admin "consolidate page signals" commit. Every rewrite makes Google re-evaluate the page, and it ranks conservatively while it does.</li>
+    <li><b>Almost no authority.</b> DR 2.5 and one genuine linking domain. With no outside links, rankings rest entirely on on-page signals, which is why they move so much when the pages change.</li>
+    <li><b>"Dumps" targeting may cost trust.</b> Pages are optimised for "dumps" queries (there's a dumps jump link on cert pages), and those results are dominated by braindump sites. Salesforce's exam policy forbids dumps. A practice-question site that presents itself in that vocabulary risks being grouped with them. This is a judgement call, so it's worth weighing against the clicks those queries bring, which are small.</li>
+    <li><b>Possible outside factors to rule out.</b> The slide began around the 17–20 Sep move to Cloudflare Workers. Today everything serves cleanly, but check Search Console's Crawl stats for errors or a response-time spike in late September. Also check Google's Search Status Dashboard for core updates around mid-September and 13 November.</li>
+  </ol>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">7</span><h2>What to do, in order</h2></div>
+  <ol class="plan">
+    <li><b>Freeze titles, H1s and intros on cert pages for 6–8 weeks.</b> Fix factual errors only. Let Google settle on the merged pages before judging them.</li>
+    <li><b>Give the difficulty and voucher pages sitewide links</b> (footer or the "priority link hub"), as the cost page and score calculator already have. This is the cheapest likely win in this review.</li>
+    <li><b>Stop the homepage competing with the admin page.</b> Take "admin practice test" wording out of the homepage title and description so <code>/certifications/administrator</code> owns those queries, and link to it from the homepage with that anchor.</li>
+    <li><b>Rewrite snippets for the zero-click page-1 queries</b> in section 4. Put the actual answer (price, ranking) in the description.</li>
+    <li><b>Decide on "dumps" wording.</b> Either drop it or reframe it as "why dumps fail and what to use instead". Don't optimise for it.</li>
+    <li><b>Keep building real links</b> from the outreach plan, steadily, a few a month.</li>
+    <li><b>After the freeze, queue indexing requests</b> for the ten crawled-not-indexed live pages, and improve or merge any that still don't get in.</li>
+    <li><b>Check that "Summer '26" is still the current release name.</b> It appears in many titles. If Salesforce's Winter '27 release has shipped, the titles look out of date in search results.</li>
+  </ol>
+</section>
+
+<section>
+  <h2 style="font-size:1.1rem">What this review couldn't check</h2>
+  <ul class="small muted">
+    <li>Ahrefs' free public tools (Backlink Checker, Website Authority Checker, Keyword Generator) now require a human-verification check, so the logged-in Ahrefs Webmaster Tools account was used instead.</li>
+    <li>On that account's plan, Broken Backlinks, Keywords Explorer and keyword comparisons over time are paywalled.</li>
+    <li>Core Web Vitals: Search Console has too little Chrome usage data for this site to report.</li>
+    <li>Ahrefs traffic figures are estimates. Search Console figures are Google's own and are the ones to trust.</li>
+  </ul>
+</section>
+</div>
+
+<script>
+const clicks=[71,47,40,29,23,29,53,57,47,48,49,22,30,37,51,53,52,35,29,14,41,44,38,46,31,12,27,42,42,35,43,16,18,20,27,23,34,26,19,8,14,26,9,16,27,17,14,14,18,16,23,17,15,10,6,16,14,24,22,10,2,8,16,13,16,16,13,8,10,20,14,14,13,4,6,4,3,5,4,4,4,3,3,4,3,6,2,1,2,6,4,3];
+(function(){
+  const W=800,H=220,pl=34,pr=10,pt=10,pb=26,max=80,n=clicks.length;
+  const x=i=>pl+(W-pl-pr)*i/(n-1), y=v=>pt+(H-pt-pb)*(1-v/max);
+  let g='';[0,20,40,60,80].forEach(v=>{g+=`<line x1="${pl}" x2="${W-pr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${pl-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`});
+  const months=[[0,'Sep'],[30,'Oct'],[61,'Nov'],[91,'Dec 1']];months.forEach(([i,l])=>g+=`<text x="${x(i)}" y="${H-6}" text-anchor="middle">${l}</text>`);
+  const ev=[[69,'merge'],[73,'13 Nov']];ev.forEach(([i,l])=>g+=`<line x1="${x(i)}" x2="${x(i)}" y1="${pt}" y2="${H-pb}" stroke="var(--bad)" stroke-dasharray="4 3"/><text x="${x(i)+4}" y="${pt+10}" style="fill:var(--bad)">${l}</text>`);
+  const pts=clicks.map((v,i)=>`${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
+  const area=`${x(0)},${y(0)} ${pts} ${x(n-1)},${y(0)}`;
+  g+=`<polygon points="${area}" fill="var(--accent-soft)"/><polyline points="${pts}" fill="none" stroke="var(--accent)" stroke-width="1.6"/>`;
+  g+=`<circle cx="${x(n-1)}" cy="${y(clicks[n-1])}" r="3.5" fill="var(--accent)"/>`;
+  document.getElementById('chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Daily clicks fall from about 45 in September to about 4 in late November">${g}</svg>`;
+})();
+</script>
