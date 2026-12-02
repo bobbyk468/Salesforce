@@ -59,14 +59,14 @@ a{color:var(--accent)}
 
 <div class="verdict">
   <p class="eyebrow" style="color:var(--bad)">The short version</p>
-  <p><b>The site is technically clean, and its search traffic is falling fast.</b> Ahrefs' audit scores it 100% with zero errors, and there are no manual actions. Meanwhile Google clicks fell from 39 a day in September to 3 or 4 a day now, and average position slid from about 12 to about 40. Nothing in the article's site-audit checklist explains this. The causes are content and authority: Google had declined to index most of the site's templated pages for months, the core pages were rewritten many times in November, and the site has almost no real backlinks.</p>
+  <p><b>The site is technically clean, and its search traffic is falling fast.</b> Ahrefs' audit scores it 100% with zero errors, and there are no manual actions. Meanwhile Google clicks fell from 39 a day in September to 3 or 4 a day now, and average position slid from about 12 to about 40. Nothing in the article's site-audit checklist explains this. The two drops line up with two confirmed Google updates: the September 2026 spam update (from 24 Sep) and the November 2026 core update (from 10 Nov; the 13 Nov step-down was day 3). The site was exposed to both because Google had declined to index most of its templated pages for months, the cert titles lost their "practice exam" wording during November's many rewrites, and it has almost no real authority (Ahrefs DR 2.5, Moz DA 4).</p>
 </div>
 
 <div class="stats">
   <div class="stat"><b>205</b><span>Google clicks, 3–30 Nov (was 464 the 28 days before)</span></div>
   <div class="stat"><b>12 → 40</b><span>average position, Sep → late Nov</span></div>
   <div class="stat"><b>137 → 53</b><span>Ahrefs ranking keywords, 2 Nov → 2 Dec</span></div>
-  <div class="stat"><b>2.5</b><span>Domain Rating; 1 genuine referring domain in the top 100</span></div>
+  <div class="stat"><b>2.5 / 4</b><span>Ahrefs DR / Moz DA; competitors that outrank you sit at DA 20–30</span></div>
   <div class="stat"><b>100%</b><span>Ahrefs Site Audit health, 0 errors</span></div>
 </div>
 
@@ -81,7 +81,16 @@ a{color:var(--accent)}
   <p>Ahrefs counts 694 backlinks from 680 referring domains, which looks healthy until you open the list. Every one of those links has a URL Rating under 10. Sorted by Domain Rating, <b>99 of the top 100 referring domains are flagged SPAM</b> by Ahrefs itself: link-selling shops (<code>buyseobacklinks.shop</code>, <code>seolinkpro.shop</code>), a casino domain and checker farms. The single genuine one is <code>planetcert.com</code> (DR 25). That matches the baseline in <code>docs/backlink-growth-plan.md</code>: 3 real links from 2 domains.</p>
   <div class="find"><span class="pill info">Do</span><p>Keep working the outreach list in the growth plan. A handful of real links from Salesforce community sites, study groups and training providers will do more than anything else on this page.</p>
   <span class="pill warn">Don't</span><p>Don't disavow. There is no manual action (checked today), and Google ignores this class of spam on its own.</p></div>
-  <p class="small muted">Not checked: the Broken Backlinks report, which needs a paid Ahrefs plan.</p>
+  <h3>Domain authority</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Site</th><th class="n">Moz DA</th><th class="n">Moz linking root domains</th><th class="n">Ahrefs DR</th></tr></thead>
+    <tbody>
+      <tr><td><b>trailblazeprep.com</b></td><td class="n"><b>4</b></td><td class="n">174</td><td class="n">2.5</td></tr>
+      <tr><td>k2u.ai</td><td class="n">20</td><td class="n">792</td><td class="n">16</td></tr>
+      <tr><td>apexhours.com</td><td class="n">30</td><td class="n">2,000</td><td class="n">51</td></tr>
+    </tbody></table></div>
+  <p>Moz gives a 1% spam score, and its top "linking domains" are unrelated news, insurance and food sites, the same spam Ahrefs shows. <b>Authority did not fall:</b> Ahrefs DR has sat between 0 and 2 since May, including September, when the site ranked at positions 5–8. So low authority didn't cause the drop. It is why the site had nothing to fall back on when the updates hit. Ahrefs also logged 174 new referring domains on a single day, 28 September, four days into the spam update. Google says it ignores this kind of spam, so treat it as a coincidence to watch, not a cause.</p>
+  <p class="small muted">DA and DR are third-party estimates. Google doesn't use either, but both track the real links Google does count. Not checked: the Broken Backlinks report, which needs a paid Ahrefs plan.</p>
 </section>
 
 <section>
@@ -151,7 +160,7 @@ a{color:var(--accent)}
   <h3>Big, broad queries you appear for but can't win yet</h3>
   <p>"salesforce consultant" (748 impressions, position 45), "salesforce administrator certification" (241, pos. 55), "salesforce certification" (237, pos. 50), "tableau certification" (141, pos. 65). At DR 2.5 these are out of reach. The article's own advice applies: target low-difficulty, specific queries until the site has authority.</p>
   <h3>The "dumps" share is growing</h3>
-  <p>Queries containing "dumps" went from 5% of impressions in September to 15% in November ("201 dumps", "adx-201 dumps", "plat-con-201 dumps"). The sites that rank for these are braindump sellers. See section 6.</p>
+  <p>Queries containing "dumps" went from 5% of impressions in September to 15% in November ("201 dumps", "adx-201 dumps", "plat-con-201 dumps"). The sites that rank for these are braindump sellers. Dumps impressions really grew, from 1,066 to 2,352, but clicks fell from 55 to 2. In September, dumps queries were about 20% of the clicks Search Console listed by query. See section 8.</p>
 </section>
 
 <section>
@@ -174,28 +183,48 @@ a{color:var(--accent)}
 
 <section>
   <div class="sec-head"><span class="sec-num">6</span><h2>Why the traffic fell</h2></div>
-  <p>The article's tools don't answer this; the timeline does. These causes are ranked by how well the evidence supports them. None is proven, since Google doesn't say why it demotes a site.</p>
+  <p>The article's tools don't answer this; the timeline does. These causes are ranked by how well the evidence supports them. None is proven, since Google doesn't say why it demotes a site. <i>Revised after Gemini's review: Google updates were ranked last in the first version of this page, and are now first.</i></p>
   <ol>
+    <li><b>Two confirmed Google updates line up with the two drops.</b> Google's Search Status Dashboard lists the September 2026 spam update (from 24 Sep, about 14 days) and the November 2026 core update (from 10 Nov, about 14 days). The September-to-October halving falls inside the first, and the 13 Nov step from about 13 clicks a day to about 4 came on day 3 of the second. A December 2026 core update was announced on 24 Nov, so another reassessment is in progress now. Updates don't target a site; they re-weigh the signals below, and this site was weak on all of them.</li>
     <li><b>Most of the site was pages Google had already decided not to index.</b> From July, Google crawled the templated study-guide and exam-tips pages and left them out of the index, along with about 120 <code>/og</code> image URLs. When a large share of a site is pages Google considers low-value, it tends to rank the whole site lower. That fits a slow slide from September rather than a single drop. Merging the 136 pages on 9 Nov was the right fix, but Google takes months to reassess a site.</li>
     <li><b>The core pages changed constantly in November.</b> The repo shows 113 commits in week 45 and 84 in week 46. The admin page's title, H1, intro and question bank changed on 9, 12, 13, 16 and 20 Nov. The step-down on 13 Nov came 4 days after the merge and on the day of the admin "consolidate page signals" commit. Every rewrite makes Google re-evaluate the page, and it ranks conservatively while it does.</li>
     <li><b>Almost no authority.</b> DR 2.5 and one genuine linking domain. With no outside links, rankings rest entirely on on-page signals, which is why they move so much when the pages change.</li>
     <li><b>"Dumps" targeting may cost trust.</b> Pages are optimised for "dumps" queries (there's a dumps jump link on cert pages), and those results are dominated by braindump sites. Salesforce's exam policy forbids dumps. A practice-question site that presents itself in that vocabulary risks being grouped with them. This is a judgement call, so it's worth weighing against the clicks those queries bring, which are small.</li>
-    <li><b>Possible outside factors to rule out.</b> The slide began around the 17–20 Sep move to Cloudflare Workers. Today everything serves cleanly, but check Search Console's Crawl stats for errors or a response-time spike in late September. Also check Google's Search Status Dashboard for core updates around mid-September and 13 November.</li>
+    <li><b>The cert titles lost their "practice exam" wording.</b> In September the admin page's title was "ADM-201 Salesforce Admin Practice Exam 2026", and it ranked at positions 5–8 for "salesforce admin practice exam". That string was removed on 2 Nov. After several more rewrites the title is now "Salesforce Certified Platform Administrator (ADM-201)". Queries containing "practice" fell from 4,944 impressions and 138 clicks to 1,773 and 16. The title no longer matches the searches that brought the traffic.</li>
   </ol>
+  <p><b>Ruled out.</b> The Cloudflare Workers move: Search Console's Crawl stats show a 342 ms average response, 93% 200 responses and "No problems" on both hosts. Google sees the full <code>&lt;head&gt;</code> (title, description, canonical, "index, follow") in the raw HTML when it fetches as Googlebot. One minor finding is that Googlebot seems to get its own, usually cold, Cloudflare cache entry, with a first byte at 1.5–1.8 s. That is slow but not a ranking cause.</p>
 </section>
 
 <section>
   <div class="sec-head"><span class="sec-num">7</span><h2>What to do, in order</h2></div>
+  <p class="small muted">Revised after Gemini's review: one bundled release now, then a freeze.</p>
   <ol class="plan">
-    <li><b>Freeze titles, H1s and intros on cert pages for 6–8 weeks.</b> Fix factual errors only. Let Google settle on the merged pages before judging them.</li>
-    <li><b>Give the difficulty and voucher pages sitewide links</b> (footer or the "priority link hub"), as the cost page and score calculator already have. This is the cheapest likely win in this review.</li>
-    <li><b>Stop the homepage competing with the admin page.</b> Take "admin practice test" wording out of the homepage title and description so <code>/certifications/administrator</code> owns those queries, and link to it from the homepage with that anchor.</li>
-    <li><b>Rewrite snippets for the zero-click page-1 queries</b> in section 4. Put the actual answer (price, ranking) in the description.</li>
-    <li><b>Decide on "dumps" wording.</b> Either drop it or reframe it as "why dumps fail and what to use instead". Don't optimise for it.</li>
-    <li><b>Keep building real links</b> from the outreach plan, steadily, a few a month.</li>
-    <li><b>After the freeze, queue indexing requests</b> for the ten crawled-not-indexed live pages, and improve or merge any that still don't get in.</li>
-    <li><b>Check that "Summer '26" is still the current release name.</b> It appears in many titles. If Salesforce's Winter '27 release has shipped, the titles look out of date in search results.</li>
+    <li><b>Ship one bundled fix, then freeze.</b> In a single release: put "Practice Exam" back into cert titles (name + code + "Practice Exam", still 60 characters or fewer), change "Summer '26" to "Winter '27", and remove the dumps jump link from cert pages. After that, freeze titles, H1s and intros for 6–8 weeks and fix factual errors only.</li>
+    <li><b>Give the difficulty and voucher pages sitewide links.</b> <i>Done 2 Dec</i>: both are now in the footer.</li>
+    <li><b>Homepage vs admin page:</b> <i>no change.</i> The homepage title is generic and it already links to the admin page 8 times.</li>
+    <li><b>Rewrite snippets for the zero-click page-1 queries</b> in section 4, as part of the bundle. Put the actual answer (price, ranking) in the description.</li>
+    <li><b>Upgrade or merge the ten crawled-not-indexed live pages.</b> Requesting indexing won't help pages Google has already judged thin.</li>
+    <li><b>Keep building real links</b> from the outreach plan, steadily, a few a month. This is the only lever that raises DA/DR.</li>
   </ol>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">8</span><h2>Second opinion: Gemini, checked</h2></div>
+  <p>The first version of this review went to Gemini (Thinking, high) for challenge. Each claim was then checked against the source.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Gemini said</th><th>Verdict</th><th>Evidence</th></tr></thead>
+    <tbody>
+      <tr><td>The drops match Google updates, not site changes alone</td><td><b>Right</b></td><td>Search Status Dashboard: spam update from 24 Sep, core update from 10 Nov, December core update announced 24 Nov.</td></tr>
+      <tr><td>Removing "Practice Exam" from titles broke the match with what people search for</td><td><b>Right</b></td><td>Git history shows "ADM-201 Salesforce Admin Practice Exam 2026" was removed on 2 Nov. Practice-query clicks fell from 138 to 16. Gemini dated the cause to the 20 Nov title change, but that came after the 13 Nov drop.</td></tr>
+      <tr><td>"Summer '26" is out of date; Winter '27 has shipped</td><td><b>Right</b></td><td>Salesforce rolled out Winter '27 to production between September and 9 Oct 2026.</td></tr>
+      <tr><td>Remove the dumps section and jump link</td><td><b>Agree, with a caveat</b></td><td>Dumps impressions grew but clicks fell from 55 to 2, so there is little to lose. Keep one "why dumps fail" paragraph for people who land on the page.</td></tr>
+      <tr><td>One bundled release, then freeze</td><td><b>Agree</b></td><td>Better than either freezing a known regression or making more piecemeal edits.</td></tr>
+      <tr><td>Fix the thin pages instead of only requesting indexing</td><td><b>Agree</b></td><td>Google crawled them and declined to index them, so the problem is the content, not discovery.</td></tr>
+      <tr><td>Metadata may be streamed after the <code>&lt;head&gt;</code>, so Google misses it</td><td><b>Wrong</b></td><td>A raw fetch as Googlebot returns the title, description, canonical and robots tags in the initial <code>&lt;head&gt;</code>.</td></tr>
+      <tr><td>Cloudflare may be blocking or slowing Googlebot</td><td><b>Wrong</b></td><td>Crawl stats: 342 ms average, 93% 200 responses, no host problems. The only issue is a cold cache entry for Googlebot (minor).</td></tr>
+      <tr><td>Noindex the <code>/og</code> image URLs</td><td><b>Already done</b></td><td><code>/og</code> already sends <code>x-robots-tag: noindex</code>. The 120 URLs in the report are old crawls that will age out.</td></tr>
+      <tr><td>Drop Article schema from cert pages</td><td><b>Low value</b></td><td>It's harmless. Removing it would be another change during the freeze for no measurable gain.</td></tr>
+    </tbody></table></div>
 </section>
 
 <section>
