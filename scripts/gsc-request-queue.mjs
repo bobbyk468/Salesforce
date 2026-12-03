@@ -19,7 +19,8 @@
  * State: reports/gsc-request-queue.json (gitignored).
  * `quota` leaves the URL pending at its place in line, so the next day starts there.
  * `next` skips URLs requested within the cooldown (default 7 days): asking again
- * does not move a page up Google's crawl queue.
+ * does not move a page up Google's crawl queue. It lists pending and error URLs
+ * first, then requested URLs whose cooldown has lapsed.
  */
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
@@ -105,10 +106,15 @@ function cmdNext(args) {
   const cooldown = flags['cooldown-days'] !== undefined ? Number(flags['cooldown-days']) : 7
   const now = Date.parse(today())
   const state = loadState()
-  const due = state.urls
+  const eligible = state.urls
     .filter((e) => e.status !== 'requested' || !isCoolingDown(e, cooldown, now))
     .filter((e) => !(e.status === 'requested' && e.lastRequested === today()))
-    .slice(0, limit)
+  // Pages still waiting for a request (pending or error) go first, so the
+  // daily quota is not spent re-requesting pages whose cooldown has lapsed.
+  const due = [
+    ...eligible.filter((e) => e.status !== 'requested'),
+    ...eligible.filter((e) => e.status === 'requested'),
+  ].slice(0, limit)
   if (flags.json) console.log(JSON.stringify(due.map((e) => e.url)))
   else for (const e of due) console.log(e.url)
 }
