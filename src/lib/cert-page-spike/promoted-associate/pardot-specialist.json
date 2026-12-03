@@ -190,19 +190,19 @@
   ],
   "sampleQuestions": [
     {
-      "question": "A person who has not been identified submits an Account Engagement form. What happens next?",
+      "question": "A marketing user selects many leads in a Salesforce list view and wants one screen to update their status. What does Winter '27 allow?",
       "options": [
-        "Account Engagement creates a prospect record using the submitted identifying details",
-        "The person remains a visitor until a sales rep creates a Salesforce lead",
-        "The form submission starts every active Engagement Studio program",
-        "Salesforce creates a contact, but Account Engagement keeps no record"
+        "An Engagement Studio program",
+        "A prospect list",
+        "A completion action",
+        "A mass quick action that launches a screen flow with every selected lead ID"
       ],
-      "correctAnswer": 0,
-      "explanation": "A visitor becomes a prospect once identified by email address, which the form submission supplies. Account Engagement can then associate the captured activity with that prospect.",
+      "correctAnswer": 3,
+      "explanation": "A mass quick action on a list view can now launch a screen flow that receives all selected record IDs.",
       "whyWrong": [
-        "A sales rep does not need to create the prospect manually after an identified form submission.",
-        "A form submission does not enroll someone in every running program.",
-        "Account Engagement records the prospect as well as the form activity."
+        "Engagement Studio nurtures prospects over time; it is not started from a list view selection.",
+        "A prospect list groups prospects; it does not open a screen.",
+        "Completion actions run after an email or form action."
       ]
     },
     {

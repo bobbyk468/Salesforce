@@ -343,19 +343,19 @@
       ]
     },
     {
-      "question": "A Data 360 segment has far fewer contacts than expected. What should the consultant check first?",
+      "question": "In Winter '27 Multi-Agent Orchestration, what is a subagent?",
       "options": [
-        "Check source mapping and profile unification",
-        "Check segment filters and audience definition",
-        "Check the journey schedule and send window",
-        "Check the campaign owner’s access while following the campaign consent and brand controls"
+        "A specialist agent that an orchestrator agent can hand requests to",
+        "A backup copy of an agent",
+        "A user who tests agents",
+        "A data stream used by agents"
       ],
       "correctAnswer": 0,
-      "explanation": "Check whether source data maps and unifies into the profile used by the segment.",
+      "explanation": "A subagent is a specialist agent connected to an orchestrator agent, which hands it the requests it is built for.",
       "whyWrong": [
-        "Color scheme does not affect how many contacts match a segment.",
-        "Send time controls when the journey runs, not the segment’s size.",
-        "A marketer’s title does not change segment matching."
+        "A subagent is its own agent, not a backup copy.",
+        "A subagent is an agent, not a person.",
+        "Data streams bring in data; they are not agents."
       ]
     },
     {

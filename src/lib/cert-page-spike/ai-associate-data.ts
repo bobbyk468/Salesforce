@@ -254,15 +254,20 @@ export const aiAssociateCertPageBody: AssociateSpikeBody = {
       ],
     },
     {
-      question: "Which of Salesforce's trusted AI principles states that AI models should explain their outputs?",
-      options: ['Accountability', 'Transparency', 'Fairness', 'Safety'],
+      question: "What does Multi-Agent Orchestration, generally available in Winter '27, let an orchestrator agent do?",
+      options: [
+        "Train a new language model",
+        "Hand a request to a specialist agent connected as a subagent",
+        "Delete agents that are not used",
+        "Answer without using any data",
+      ],
       correctAnswer: 1,
       explanation:
-        'Transparency means AI systems should be understandable, users and administrators should be able to see why the AI made a recommendation or generated a response.',
+        "An orchestrator agent can pass a request to a specialist agent connected as a subagent, so each agent handles the work it is built for.",
       whyWrong: [
-        'Accountability concerns responsibility for outcomes; transparency concerns understandable results.',
-        'Fairness concerns equitable treatment, rather than explaining a result.',
-        'Safety concerns preventing harm, rather than explaining a result.',
+        "Orchestration routes work; it does not train models.",
+        "It does not remove agents.",
+        "Agents still use data and grounding to answer.",
       ],
     },
     {

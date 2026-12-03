@@ -259,19 +259,19 @@
       ]
     },
     {
-      "question": "What is the common format for an Agile user story?",
+      "question": "Users say they have to guess which approval process to submit a record to. Which Winter '27 change helps a business analyst suggest a fix?",
       "options": [
-        "“As a [role], I want [goal] so that [benefit]”",
-        "“[Actor] performs [action] to get [result]”",
-        "“Given [context], when [event], then [outcome]”",
-        "“The system shall [function] when [condition]”"
+        "Users can now approve their own records",
+        "Approvals no longer need entry criteria",
+        "Every approval now goes to the CEO",
+        "The Request Approvals component lets the submitter pick from up to 10 flow approval processes"
       ],
-      "correctAnswer": 0,
-      "explanation": "The common format is “As a [role], I want [goal] so that [benefit].” It states who needs a feature, what they need, and why.",
+      "correctAnswer": 3,
+      "explanation": "The Request Approvals component can show up to 10 autolaunched flow approval processes on one record page, so the submitter picks the right one.",
       "whyWrong": [
-        "This is not the common Agile user story format.",
-        "Given/When/Then is a Gherkin or BDD format used for acceptance criteria, not the user story itself.",
-        "“The system shall” is a traditional way to write a requirement, not the common Agile user story format."
+        "Winter '27 does not let users approve their own records.",
+        "Entry criteria are still used.",
+        "Approvers are still set by each process."
       ]
     },
     {

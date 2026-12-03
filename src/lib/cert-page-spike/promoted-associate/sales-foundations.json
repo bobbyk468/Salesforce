@@ -266,19 +266,19 @@
       ]
     },
     {
-      "question": "A rep wants to add products and prices to a deal. What should they use?",
+      "question": "What does the Winter '27 Request Approvals component let a seller do?",
       "options": [
-        "A Chatter post describing each product and its price",
-        "A Task on the Account to list the products being sold",
-        "A new Lead record for every product on the deal",
-        "Add Price Book products to the Opportunity"
+        "Close deals without a manager",
+        "Change the forecast",
+        "Choose the right approval process for a record",
+        "Delete the approval history"
       ],
-      "correctAnswer": 3,
-      "explanation": "Add products and prices from a Price Book to the Opportunity as line items.",
+      "correctAnswer": 2,
+      "explanation": "The component can show up to 10 autolaunched flow approval processes on a record page, and the seller picks the one that fits.",
       "whyWrong": [
-        "Chatter is for team discussion, not for adding product line items.",
-        "Tasks track work to do; they do not add products to a deal.",
-        "Leads represent prospects, not products."
+        "Approvals still need the approver.",
+        "Forecasts are not changed by an approval request.",
+        "Approval history is kept."
       ]
     },
     {

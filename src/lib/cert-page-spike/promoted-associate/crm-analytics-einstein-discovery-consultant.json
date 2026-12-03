@@ -202,19 +202,19 @@
       ]
     },
     {
-      "question": "Which dataflow operation adds matching columns from one dataset to another?",
+      "question": "An analyst wants to study how often users' Department field changes. Which Winter '27 feature records that change history?",
       "options": [
-        "Augment",
-        "sfdcDigest",
-        "sfdcRegister",
-        "Flatten"
+        "Field history tracking on the User object, now generally available",
+        "Einstein Discovery stories",
+        "A dataflow schedule",
+        "Dashboard filters"
       ],
       "correctAnswer": 0,
-      "explanation": "Augment joins related columns from another dataset based on matching key fields.",
+      "explanation": "Winter '27 makes field history tracking on the User object generally available for up to 20 User fields, with old and new values, time and who made each change.",
       "whyWrong": [
-        "Digest extracts Salesforce object data into the data preparation flow.",
-        "Register writes the prepared output as a dataset.",
-        "Flatten changes hierarchical data into a form that can be queried."
+        "Stories find patterns in data; they do not record field changes.",
+        "A dataflow schedule moves data; it does not capture history.",
+        "Filters change what a dashboard shows; they do not store history."
       ]
     },
     {

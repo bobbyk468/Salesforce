@@ -80,19 +80,19 @@
     ]
   },
   {
-    "question": "What is a Salesforce Dashboard?",
+    "question": "In Winter '27, how many User fields can field history tracking follow?",
     "options": [
-      "A filtered table of records from one object on its tab",
-      "A page that shows several report charts and metrics together",
-      "A reusable message layout with merge fields for sending email",
-      "A single grouped report with subtotals for each sales owner"
+      "5",
+      "10",
+      "50",
+      "Up to 20"
     ],
-    "correctAnswer": 1,
-    "explanation": "A Dashboard brings several report charts and metrics together in one view.",
+    "correctAnswer": 3,
+    "explanation": "Field history tracking on the User object is now generally available for up to 20 User fields.",
     "whyWrong": [
-      "That describes a list view.",
-      "That describes an email template.",
-      "That describes a summary report; a dashboard combines components from several reports."
+      "The limit is 20, not 5.",
+      "The limit is 20, not 10.",
+      "The limit is 20, not 50."
     ]
   },
   {

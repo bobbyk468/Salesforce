@@ -213,19 +213,19 @@
       ]
     },
     {
-      "question": "The team needs cost per acquisition by channel. What should it create?",
+      "question": "A team uses one agent to talk to users and another agent built only for campaign reporting. In Winter '27, how can the first agent use the second?",
       "options": [
-        "A new data stream for the advertising platform",
-        "A calculated measurement using spend and conversions",
-        "A filter on the campaign field",
-        "A separate workspace for each channel"
+        "Connect the reporting agent as a subagent so the orchestrator can hand it requests",
+        "Merge both agents into one long prompt",
+        "Export the conversation to a spreadsheet",
+        "Schedule the reporting agent to run once a day"
       ],
-      "correctAnswer": 1,
-      "explanation": "A calculated measurement can divide spend by conversions to produce the KPI.",
+      "correctAnswer": 0,
+      "explanation": "With Multi-Agent Orchestration, an orchestrator agent hands a request to a specialist agent connected as a subagent.",
       "whyWrong": [
-        "A new stream ingests data but does not calculate the metric.",
-        "Filters select data; they do not create a KPI.",
-        "Workspaces organize data and are not needed for this calculation."
+        "Merging agents loses the benefit of a specialist agent.",
+        "A spreadsheet export does not pass the request to another agent.",
+        "A schedule does not answer a user's question during the conversation."
       ]
     },
     {

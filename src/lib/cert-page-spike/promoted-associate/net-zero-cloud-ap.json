@@ -166,19 +166,19 @@
       ]
     },
     {
-      "question": "Which activities create Scope 3 emissions?",
+      "question": "An employee wants an Employee agent to help log energy use from a utility bill. Which kinds of files can Employee agents accept in Winter '27?",
       "options": [
-        "Burning gas in a company-owned boiler.",
-        "Using diesel in company-owned delivery vans.",
-        "Business travel and purchased goods.",
-        "Using electricity bought for company buildings."
+        "Only plain text",
+        "Screenshots, receipts and PDFs",
+        "Only video files",
+        "Only spreadsheets"
       ],
-      "correctAnswer": 2,
-      "explanation": "Scope 3 covers value-chain emissions, including business travel and purchased goods.",
+      "correctAnswer": 1,
+      "explanation": "In Winter '27, Service and Employee agents can accept screenshots, receipts and PDFs in a conversation.",
       "whyWrong": [
-        "Gas burned in company equipment is Scope 1.",
-        "Fuel burned in company-owned vehicles is Scope 1.",
-        "Purchased electricity is Scope 2."
+        "Agents now accept files, not only text.",
+        "Video is not one of the listed file types.",
+        "The listed types are screenshots, receipts and PDFs."
       ]
     },
     {

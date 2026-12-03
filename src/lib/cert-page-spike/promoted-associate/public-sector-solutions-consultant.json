@@ -369,19 +369,19 @@
       ]
     },
     {
-      "question": "A city agency investigates fraud across departments and needs to share relevant case details with an authorized partner. What should the consultant recommend?",
+      "question": "Which Winter '27 report helps find fields on a guest-access Experience Cloud site that might expose addresses or contact details?",
       "options": [
-        "Publish the full case file on a public portal while following the agency review and access rules",
-        "Email all case records to every partner employee",
-        "Use Investigative Case Management with need-to-know sharing",
-        "Copy restricted details into an unrestricted spreadsheet while following the agency review and access rules"
+        "The Login History report",
+        "The Guest User Sharing Rule Access Report",
+        "A field usage report",
+        "A license usage report"
       ],
-      "correctAnswer": 2,
-      "explanation": "Investigative Case Management supports investigation workflows, while compliant sharing should limit disclosure to authorized recipients and relevant data.",
+      "correctAnswer": 1,
+      "explanation": "The Guest User Sharing Rule Access Report now flags fields that may expose personal data to unauthenticated users.",
       "whyWrong": [
-        "Publishing a full file would expose case details broadly.",
-        "Sending all records ignores authorization and data minimization.",
-        "An unrestricted spreadsheet can expose sensitive details outside approved controls."
+        "Login History shows sign-ins, not exposed fields.",
+        "A field usage report shows how fields are filled, not guest exposure.",
+        "License usage is not about guest data exposure."
       ]
     },
     {

@@ -167,19 +167,19 @@
       ]
     },
     {
-      "question": "A product needs a value such as bandwidth that affects eligibility and price. What should the model use?",
+      "question": "A Queueable Apex job builds large pricing data in memory. What is the asynchronous Apex heap limit in Winter '27?",
       "options": [
-        "A quote comment",
-        "A product attribute",
-        "A sales user field",
-        "A payment-term record"
+        "12 MB",
+        "25 MB",
+        "10 MB",
+        "6 MB"
       ],
       "correctAnswer": 1,
-      "explanation": "Product attributes represent characteristics that rules and pricing can use.",
+      "explanation": "Winter '27 raises the asynchronous Apex heap limit from 12 MB to 25 MB.",
       "whyWrong": [
-        "A quote comment is not the best choice because the scenario calls for A product attribute.",
-        "A sales user field is not the best choice because the scenario calls for A product attribute.",
-        "A payment-term record is not the best choice because the scenario calls for A product attribute."
+        "12 MB was the asynchronous limit before Winter '27.",
+        "10 MB is the new synchronous limit.",
+        "6 MB was the old synchronous limit."
       ]
     },
     {

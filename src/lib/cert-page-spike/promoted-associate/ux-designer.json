@@ -166,19 +166,19 @@
       ]
     },
     {
-      "question": "A designer wants to know whether users can find a policy in the current navigation. Which method should they use?",
+      "question": "Before Winter '27, a screen flow could fail for users because a Create Records element missed a required field. What changes now?",
       "options": [
-        "A/B testing",
-        "A survey",
-        "Tree testing",
-        "Card sorting"
+        "The field fills itself with a default value",
+        "Users see a pop-up asking for the value",
+        "Flow Builder flags the missing field when the flow is saved",
+        "The record is saved without the field"
       ],
       "correctAnswer": 2,
-      "explanation": "Tree testing checks whether people can find information in an existing structure.",
+      "explanation": "Flow Builder now catches a Create Records element that misses a required field at save time, so users do not hit the error.",
       "whyWrong": [
-        "A/B testing compares two versions of something.",
-        "A survey asks people what they think; it does not show whether they can navigate.",
-        "Card sorting shows how people would group information when designing a structure."
+        "No default value is filled in automatically.",
+        "The fix is in the builder, not a new pop-up for users.",
+        "A required field cannot be left out."
       ]
     },
     {

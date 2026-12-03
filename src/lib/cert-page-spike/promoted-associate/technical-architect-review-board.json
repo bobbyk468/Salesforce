@@ -216,19 +216,19 @@
       ]
     },
     {
-      "question": "What must a candidate complete before taking the review board?",
+      "question": "A review board asks how data stays protected when an external MCP client calls an Agentforce agent on a Salesforce MCP server. What is the right answer for Winter '27?",
       "options": [
-        "Employment at Salesforce",
-        "At least one relevant Trailhead superbadge",
-        "Both architect credentials and a passed evaluation",
-        "The Administrator credential alone"
+        "The agent runs as a system admin",
+        "The client gets read-only access to every object",
+        "Calls skip sharing to run faster",
+        "Each call runs as the signed-in user, so sharing and field-level security apply"
       ],
-      "correctAnswer": 2,
-      "explanation": "The CTA path requires both architect credentials, followed by a successful evaluation before the board.",
+      "correctAnswer": 3,
+      "explanation": "When an agent is exposed as an MCP tool, each call runs as the signed-in user, so sharing and field-level security still apply.",
       "whyWrong": [
-        "There is no requirement to work for Salesforce.",
-        "A superbadge is not a CTA prerequisite.",
-        "Administrator alone does not meet the entry requirements."
+        "Calls do not get admin rights.",
+        "Access follows the user, not blanket read access.",
+        "Sharing is never skipped for speed."
       ]
     },
     {

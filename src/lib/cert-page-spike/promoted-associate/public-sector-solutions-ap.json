@@ -165,19 +165,19 @@
       ]
     },
     {
-      "question": "Where should an agency define the rules for a particular licence, such as a liquor licence?",
+      "question": "A government agency runs an Experience Cloud site with guest access. What does the Winter '27 Guest User Sharing Rule Access Report now point out?",
       "options": [
-        "A dashboard",
-        "A regulatory authorization type",
-        "A case queue",
-        "A grant funding opportunity record"
+        "Fields that may expose personal data to unauthenticated users",
+        "Pages that load slowly",
+        "Licenses that are not used",
+        "Applications waiting for review"
       ],
-      "correctAnswer": 1,
-      "explanation": "A regulatory authorization type defines a licence or permit category and its rules.",
+      "correctAnswer": 0,
+      "explanation": "The report now flags fields, such as addresses or contact details, that may expose personal data to guest users.",
       "whyWrong": [
-        "Dashboards display data but do not define licence rules.",
-        "Queues route work to users; they do not define a licence type.",
-        "Funding opportunities describe grants."
+        "Page speed is not part of a sharing report.",
+        "License use is tracked elsewhere.",
+        "Application status is business data, not a sharing check."
       ]
     },
     {

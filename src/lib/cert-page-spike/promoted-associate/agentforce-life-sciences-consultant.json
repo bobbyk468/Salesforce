@@ -214,19 +214,19 @@
       ]
     },
     {
-      "question": "How can Data 360 support Agentforce Life Sciences for Customer Engagement?",
+      "question": "A pharma company wants medical information questions to go to a dedicated agent while a general agent handles everything else. What does Winter '27 Multi-Agent Orchestration do?",
       "options": [
-        "Unify HCP/HCO data, history, and consent",
-        "Replace account and territory management",
-        "Support marketing email only",
-        "Review promotional claims"
+        "Sends every question to both agents",
+        "The orchestrator agent passes the request to the medical information agent connected as a subagent",
+        "Requires the user to pick an agent before each question",
+        "Turns off the general agent"
       ],
-      "correctAnswer": 0,
-      "explanation": "Data 360 brings HCP/HCO data, interaction history, and consent into a profile Agentforce can use.",
+      "correctAnswer": 1,
+      "explanation": "An orchestrator agent can hand a request to a specialist agent connected as a subagent, so each agent handles the work it is built for.",
       "whyWrong": [
-        "Data 360 works alongside account and territory management; it does not replace it.",
-        "Data 360 is not limited to marketing email.",
-        "Data 360 does not approve promotional claims."
+        "Requests go to the right agent, not to all agents.",
+        "The orchestrator routes the request; the user does not pick.",
+        "Both agents keep working; nothing is turned off."
       ]
     },
     {

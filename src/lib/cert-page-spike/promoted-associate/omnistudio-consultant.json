@@ -170,19 +170,19 @@
       ]
     },
     {
-      "question": "Which OmniStudio tool creates guided, step-by-step experiences?",
+      "question": "A client wants agents to select many cases in a list view and update them through one guided screen. Which Winter '27 feature can do this without code?",
       "options": [
-        "DataRaptor",
-        "OmniScript",
-        "FlexCard",
-        "Integration Procedure"
+        "An Integration Procedure called from a trigger",
+        "A Data Mapper run once for each case",
+        "A FlexCard on each case",
+        "A mass quick action that launches a screen flow with all selected record IDs"
       ],
-      "correctAnswer": 1,
-      "explanation": "OmniScript guides users through a sequence of steps, fields, and actions.",
+      "correctAnswer": 3,
+      "explanation": "In Winter '27, a mass quick action on a list view can launch a screen flow that receives the IDs of every selected record.",
       "whyWrong": [
-        "DataRaptor handles data extraction and transformation.",
-        "FlexCards display record information in a card format.",
-        "Integration Procedures handle server-side data and service operations."
+        "Calling it from a trigger needs code and has no guided screen.",
+        "Running once per case is the slow approach the new action avoids.",
+        "A FlexCard shows one record's data; it does not act on a selection."
       ]
     },
     {

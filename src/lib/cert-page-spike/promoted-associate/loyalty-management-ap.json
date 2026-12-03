@@ -166,19 +166,19 @@
       ]
     },
     {
-      "question": "A member buys a $120 jacket in a store. What record should be created before points are awarded?",
+      "question": "A member says points are missing from a purchase and wants to send the receipt to a Service agent. What changes in Winter '27?",
       "options": [
-        "A purchase transaction journal",
-        "A loyalty partner record",
-        "A voucher for a future reward",
-        "A new tier for the member"
+        "Members must mail the receipt",
+        "Only a human agent can read receipts",
+        "Service agents can accept receipts, screenshots and PDFs in the conversation",
+        "Points are added without any proof"
       ],
-      "correctAnswer": 0,
-      "explanation": "Purchases are recorded as transaction journals, which program processes evaluate to award points.",
+      "correctAnswer": 2,
+      "explanation": "Winter '27 lets Service and Employee agents take file uploads such as receipts, screenshots and PDFs during a conversation.",
       "whyWrong": [
-        "A partner is another company in the loyalty program.",
-        "Vouchers represent rewards for later use.",
-        "Tiers are member status levels, not purchase records."
+        "Mail is not needed; the receipt can be uploaded in the chat.",
+        "Agents can now accept the receipt themselves.",
+        "The feature lets members send proof; it does not skip it."
       ]
     },
     {

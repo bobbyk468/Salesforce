@@ -181,19 +181,19 @@
       ]
     },
     {
-      "question": "If a Case is still open three days after creation, its owner should get a reminder email. What should the team use?",
+      "question": "A Create Records element in a flow does not set a required field. In Winter '27, when do you find out?",
       "options": [
-        "A scheduled path in a record-triggered flow.",
-        "A screen flow that the owner must open.",
-        "A manual reminder added to the owner’s calendar.",
-        "A before-save flow that runs only when the Case is created."
+        "Only when a user runs the flow",
+        "When you save the flow in Flow Builder",
+        "Only from a debug log days later",
+        "Never, because the record saves with a blank value"
       ],
-      "correctAnswer": 0,
-      "explanation": "A scheduled path can run three days after the Case is created and send the reminder if it is still open.",
+      "correctAnswer": 1,
+      "explanation": "Flow Builder now flags a Create Records element that misses a required field when you save the flow, before it can fail at runtime.",
       "whyWrong": [
-        "This is the automatic option that can run after a set delay.",
-        "The team wants an automatic reminder, not a user-run screen flow.",
-        "A manual calendar reminder could be missed and does not check Case status."
+        "Finding it at runtime is the old behavior.",
+        "The check happens at save, not later in a log.",
+        "A required field cannot be saved blank."
       ]
     },
     {

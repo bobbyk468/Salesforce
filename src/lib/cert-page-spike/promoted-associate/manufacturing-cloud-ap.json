@@ -165,19 +165,19 @@
       ]
     },
     {
-      "question": "What can a sales agreement help a manufacturer compare?",
+      "question": "A sales agreement can go through one of several approval flows. How many autolaunched flow approval processes can the Winter '27 Request Approvals component offer on one record page?",
       "options": [
-        "Forecasts from separate sales regions",
-        "Open customer cases against industry averages",
-        "Planned quantities with actual orders",
-        "Product list price with manufacturing cost"
+        "Only 1",
+        "Up to 10",
+        "Up to 3",
+        "No limit"
       ],
-      "correctAnswer": 2,
-      "explanation": "Agreement terms provide planned quantities that can be compared with actual order data over the term.",
+      "correctAnswer": 1,
+      "explanation": "The Request Approvals component can offer up to 10 autolaunched flow approval processes on one record page.",
       "whyWrong": [
-        "Regional forecast comparison is a separate analysis.",
-        "Service cases track support work rather than purchase commitments.",
-        "Planned quantity compared with actual orders shows agreement attainment."
+        "Offering several processes is the point of the change.",
+        "The limit is 10, not 3.",
+        "There is a limit of 10."
       ]
     },
     {

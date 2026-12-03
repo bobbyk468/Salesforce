@@ -226,19 +226,19 @@
       ]
     },
     {
-      "question": "A team’s emails go to spam at one email provider. The DNS has SPF but no DKIM record. What should they do first?",
+      "question": "Which statement about the Winter '27 Marketing Cloud Engagement MCP tools is true?",
       "options": [
-        "Remove the unsubscribe link to reduce complaints",
-        "Publish a DKIM record for the sending domain",
-        "Mark every send as transactional",
-        "Increase sending volume to build a stronger reputation"
+        "They remove the need for subscriber consent",
+        "They let an AI agent manage campaigns and get email tracking events",
+        "They replace Email Studio",
+        "They work only in sandboxes"
       ],
       "correctAnswer": 1,
-      "explanation": "DKIM signs the message so the receiving provider can check that it came from an approved sender and was not changed in transit. Missing DKIM can cause filtering, even when SPF passes.",
+      "explanation": "The 40 new MCP tools let an AI agent manage campaigns, get email tracking events, query data extensions and run Automation Studio activities.",
       "whyWrong": [
-        "Removing the unsubscribe link breaks anti-spam rules and can lead to more complaints.",
-        "Marking commercial email as transactional is a compliance problem, not a solution.",
-        "Sending more email when reputation is poor can lead to more filtering."
+        "Consent rules still apply.",
+        "Email Studio is still used; the tools add AI access.",
+        "Nothing limits them to sandboxes."
       ]
     },
     {

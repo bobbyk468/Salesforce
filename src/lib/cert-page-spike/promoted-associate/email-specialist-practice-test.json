@@ -189,19 +189,19 @@
       ]
     },
     {
-      "question": "Why segment a large mailing list instead of sending to everyone?",
+      "question": "Winter '27 adds 40 Marketing Cloud Engagement MCP tools. What can an AI agent now do with them?",
       "options": [
-        "You cannot report on a send to the full list in standard tracking views",
-        "Segmented sends arrive faster than one large send",
-        "The platform has a strict limit on the number of subscribers in a send",
-        "More relevant email can increase engagement and reduce complaints"
+        "Run Automation Studio activities and query data extensions in plain language",
+        "Send email to people who have not given consent",
+        "Skip sender authentication for every send",
+        "Turn off email tracking for the whole account"
       ],
-      "correctAnswer": 3,
-      "explanation": "People are more likely to open and click messages that match their interests. They are also less likely to report them as spam, which helps protect your sending reputation.",
+      "correctAnswer": 0,
+      "explanation": "The new MCP tools let an AI agent run Automation Studio activities, manage campaigns, query data extensions and get email tracking events when asked in plain language.",
       "whyWrong": [
-        "Standard tracking works for both segmented and full-list sends.",
-        "Delivery speed is not the reason to segment a list.",
-        "There is no practical subscriber limit like this."
+        "Consent rules still apply; the tools do not change them.",
+        "Sender authentication is still needed; the tools do not remove it.",
+        "The tools can read tracking events; they do not switch tracking off."
       ]
     },
     {

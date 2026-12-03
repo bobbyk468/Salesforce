@@ -246,19 +246,19 @@
       ]
     },
     {
-      "question": "A technician uses a spare part on a job. How should they record it so inventory stays accurate?",
+      "question": "A dispatcher selects several work orders in a list view and wants one screen flow to update them all. What does Winter '27 allow?",
       "options": [
-        "Record it as a Product Consumed item on the work order",
-        "Delete the product item",
-        "Add the part to the work type’s required products",
-        "Create a Product Request"
+        "A mass quick action that launches a screen flow with every selected record ID",
+        "A record-triggered flow that runs on one record only",
+        "Editing each work order one at a time in the console",
+        "A report subscription that emails the selected records"
       ],
       "correctAnswer": 0,
-      "explanation": "A Product Consumed record tracks the part used and reduces the stock at the technician’s location.",
+      "explanation": "In Winter '27, a mass quick action on a list view or related list can launch a screen flow that receives the IDs of all selected records.",
       "whyWrong": [
-        "Deleting the product item removes its inventory records.",
-        "Required Products say what a job needs; they do not record what was used.",
-        "A Product Request asks for more stock; it does not record usage."
+        "A record-triggered flow runs on save of a single record; it is not started from a selection.",
+        "Editing one at a time is what the new action avoids.",
+        "A report subscription sends results by email; it does not update records."
       ]
     },
     {

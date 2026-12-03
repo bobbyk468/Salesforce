@@ -182,19 +182,19 @@
       ]
     },
     {
-      "question": "Why do complete, accurate catalog attributes improve recommendations?",
+      "question": "A retailer uses Personalization on a storefront that also runs Shopper Agent. Which search does Winter '27 make standard for Shopper Agent customers?",
       "options": [
-        "The number of attributes decides how many campaigns can run at one time",
-        "Recommendations can only use attributes that exist",
-        "Attributes determine how quickly each web page will load for the visitor",
-        "Attributes are required before any email can be sent to a known visitor"
+        "Keyword search with fixed synonyms",
+        "A third-party search plugin",
+        "Agentic Commerce Search",
+        "Search by product ID only"
       ],
-      "correctAnswer": 1,
-      "explanation": "Strategies can only filter and rank using available attributes, so gaps or inconsistent values limit relevance.",
+      "correctAnswer": 2,
+      "explanation": "Agentic Commerce Search, a natural-language product search trained on the merchant's catalog, is standard for all Shopper Agent customers in Winter '27.",
       "whyWrong": [
-        "Campaign capacity is not a function of attribute count.",
-        "Attribute data does not drive page load performance.",
-        "Email sending does not depend on catalog attributes."
+        "Fixed keyword search is what the new search improves on.",
+        "The feature is built in, so no plugin is needed.",
+        "Shoppers can search in natural language, not only by ID."
       ]
     },
     {

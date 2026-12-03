@@ -167,19 +167,19 @@
       ]
     },
     {
-      "question": "A scenario requires customer data to remain in the EU. The proposed design puts it in a US-hosted system and does not address the requirement. What is the main issue?",
+      "question": "During a territory realignment, many account owners change. Which Winter '27 setting can stop manual shares from being lost?",
       "options": [
-        "Only the project cost may change",
-        "The design ignores a stated constraint",
-        "The evaluator must ask before it matters",
-        "Data location is solely an infrastructure team concern"
+        "A new sharing rule for each account",
+        "An org-level option to keep manual shares when the owner changes",
+        "Turning off org-wide defaults",
+        "Adding every user to a public group"
       ],
       "correctAnswer": 1,
-      "explanation": "Scenario constraints are requirements. Ignoring a data-residency requirement is a serious design gap.",
+      "explanation": "Admins can now choose, at the org level, to keep manual shares when a record's owner changes.",
       "whyWrong": [
-        "The issue is compliance and requirement coverage, not just cost.",
-        "The candidate should address stated constraints without waiting for a prompt.",
-        "Data residency is an architecture decision that must be handled in the design."
+        "One rule per account is hard to maintain and is not the new option.",
+        "Org-wide defaults cannot be turned off.",
+        "One big public group gives far too much access."
       ]
     },
     {

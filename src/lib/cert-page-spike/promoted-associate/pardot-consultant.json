@@ -147,19 +147,19 @@
   ],
   "sampleQuestions": [
     {
-      "question": "A sales team ignores prospect scores because many high-scoring prospects are poor fits. What should the consultant review first?",
+      "question": "A company has a front-door agent and a separate agent built to answer lead-scoring questions. Which Winter '27 feature lets the first agent hand work to the second?",
       "options": [
-        "Check whether the scoring model matches sales qualification",
-        "Whether sales users have completed a product navigation course",
-        "Whether the client needs more nurture-program licenses",
-        "How often the connector checks for new prospect activity"
+        "Engagement Studio",
+        "Scoring categories",
+        "Completion actions",
+        "Multi-Agent Orchestration, with the scoring agent as a subagent"
       ],
-      "correctAnswer": 0,
-      "explanation": "The scoring and grading design should reflect the signals sales uses to qualify prospects.",
+      "correctAnswer": 3,
+      "explanation": "Multi-Agent Orchestration lets an orchestrator agent hand a request to a specialist agent connected as a subagent.",
       "whyWrong": [
-        "Training on navigation does not fix scores that fail to identify useful prospects.",
-        "The issue is whether the qualification model is useful, not the number of licenses.",
-        "A sync schedule does not make the scoring criteria more relevant."
+        "Engagement Studio runs nurture programs; it does not route between agents.",
+        "Scoring categories score prospects; they do not connect agents.",
+        "Completion actions run after a form or email action, not between agents."
       ]
     },
     {

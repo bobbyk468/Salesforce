@@ -187,19 +187,19 @@
   ],
   "sampleQuestions": [
     {
-      "question": "Which Slack tool do developers use to lay out interactive parts of an app, such as buttons and menus?",
+      "question": "A developer adds an Agentforce agent as a tool on a custom Salesforce MCP server in Winter '27. What can then call the agent?",
       "options": [
-        "Block Kit",
-        "The Slack Web API",
-        "Web API method endpoints",
-        "Events API subscriptions"
+        "Only Apex triggers",
+        "Only Slack workflows",
+        "MCP clients such as Claude or ChatGPT",
+        "Only Salesforce reports"
       ],
-      "correctAnswer": 0,
-      "explanation": "Block Kit defines interactive layouts, including buttons and menus, in Slack app messages and views.",
+      "correctAnswer": 2,
+      "explanation": "Once an agent is a tool on a custom Salesforce MCP server, MCP clients such as Claude or ChatGPT can call it, running as the signed-in user.",
       "whyWrong": [
-        "This is the UI framework used to build the interactive components.",
-        "The Web API lets apps call Slack methods; it does not define the layout of buttons and menus.",
-        "Method endpoints perform API actions, but do not define the app’s interactive layout."
+        "Triggers are not MCP clients.",
+        "The point is that outside MCP clients can call it, not only Slack.",
+        "Reports do not call agents."
       ]
     },
     {

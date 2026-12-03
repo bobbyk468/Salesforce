@@ -186,19 +186,19 @@
       ]
     },
     {
-      "question": "Which OmniStudio component displays a compact, card-style summary of record data?",
+      "question": "A developer wants to edit Apex and build SOQL queries in the browser with nothing to install. Which Winter '27 tool fits?",
       "options": [
-        "FlexCard",
-        "Integration Procedure",
-        "Data Mapper",
-        "OmniScript"
+        "OmniStudio Designer",
+        "Data Loader",
+        "A Data Mapper",
+        "Web Console, opened from Setup"
       ],
-      "correctAnswer": 0,
-      "explanation": "A FlexCard displays data in a compact card layout and can offer actions.",
+      "correctAnswer": 3,
+      "explanation": "Web Console is a browser-based IDE built on VS Code for Web. It opens from Setup and lets you edit Apex, run anonymous Apex and build SOQL queries.",
       "whyWrong": [
-        "This is the component used for compact card-style displays.",
-        "An Integration Procedure runs server-side logic.",
-        "A Data Mapper reads, transforms, or writes data."
+        "OmniStudio Designer builds OmniStudio components, not Apex.",
+        "Data Loader is an installed tool for moving data.",
+        "A Data Mapper maps data; it does not edit Apex."
       ]
     },
     {

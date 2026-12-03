@@ -146,19 +146,19 @@
   ],
   "sampleQuestions": [
     {
-      "question": "How should a utility model a customer relationship, the service location and separately metered connections?",
+      "question": "A utility customer wants to share a screenshot of their usage page with a Service agent. What does Winter '27 add?",
       "options": [
-        "One account for the customer and the service location",
-        "Store the location as an account address",
-        "Create separate customer, premise and service-point records",
-        "Put meter details in a contact note"
+        "Agents read text only, so the screenshot is dropped",
+        "Service agents can accept uploads such as screenshots, receipts and PDFs",
+        "The screenshot must be emailed to a field technician",
+        "The customer must install a separate mobile app"
       ],
-      "correctAnswer": 2,
-      "explanation": "Create separate customer, premise and service-point records is the best fit because the customer or billing account represents the commercial relationship; the premise represents the location, and a service point represents an individually metered service connection. These are related records with separate roles.",
+      "correctAnswer": 1,
+      "explanation": "In Winter '27, Service and Employee agents can take files such as screenshots, receipts and PDFs inside the conversation.",
       "whyWrong": [
-        "One account for the customer and the service location is not the best choice because one account does not represent the separate physical location and service connections.",
-        "Store the location as an account address is not the best choice because address fields alone do not model the relationship between premises and service points.",
-        "Put meter details in a contact note is not the best choice because a note cannot represent a service connection as a structured record."
+        "Agents can now accept files, not only text.",
+        "No email step is needed; the file goes into the conversation.",
+        "No extra app is needed to upload a file."
       ]
     },
     {

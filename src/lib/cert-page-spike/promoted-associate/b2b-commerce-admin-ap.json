@@ -149,19 +149,19 @@
   ],
   "sampleQuestions": [
     {
-      "question": "A buyer signs in but cannot see a new product line. The products are in the catalog. What should the admin check first?",
+      "question": "Agentic Commerce Search is standard in Winter '27 for Shopper Agent customers. How does it find products?",
       "options": [
-        "Check the entitlement policy for the buyer group",
-        "Check the buyer’s password",
-        "Check the store’s color theme",
-        "Check the length of the product description field"
+        "It matches exact SKU numbers only",
+        "It uses natural-language search trained on the merchant's own catalog",
+        "It copies results from a public search engine",
+        "It shows only products that are on promotion"
       ],
-      "correctAnswer": 0,
-      "explanation": "Entitlement policies control which products a buyer group can see. Add the product to the right policy.",
+      "correctAnswer": 1,
+      "explanation": "Agentic Commerce Search understands natural-language requests and is trained on each merchant's own catalog.",
       "whyWrong": [
-        "A wrong password would stop the buyer from signing in.",
-        "The store theme changes its appearance, not product access.",
-        "Description length does not control product visibility."
+        "It is built for natural language, not only exact SKU matches.",
+        "It is trained on the merchant's catalog, not on public search results.",
+        "It searches the whole catalog, not only promoted products."
       ]
     },
     {

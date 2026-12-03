@@ -194,19 +194,19 @@
       ]
     },
     {
-      "question": "A new object should keep records private by default, with access opened only when needed. Which setting defines that starting point?",
+      "question": "In Winter '27, an admin needs to see who changed a user's Manager field and what the old value was. What should they use?",
       "options": [
-        "Organization-wide defaults, which set baseline record access",
-        "Field-level security, which controls which fields a user can see",
-        "Permission sets, which grant extra permissions",
-        "Profiles, which set object permissions for users"
+        "Login History",
+        "A validation rule on the User object",
+        "Field history tracking on the User object",
+        "A debug log"
       ],
-      "correctAnswer": 0,
-      "explanation": "The object’s OWD establishes baseline record access, such as Private or Public Read/Write. Sharing rules, the role hierarchy, or manual sharing can then extend access.",
+      "correctAnswer": 2,
+      "explanation": "Winter '27 makes field history tracking on the User object generally available. It records the old value, new value, time and who made the change for up to 20 User fields.",
       "whyWrong": [
-        "Field-level security controls fields, not baseline record access.",
-        "Permission sets grant permissions to users; they do not set the default record access for an object.",
-        "Profiles control object and field permissions, not the default sharing of records."
+        "Login History shows when users signed in, not field changes.",
+        "A validation rule blocks bad saves; it does not keep a history of changes.",
+        "A debug log records code running for a short time, not a lasting history of field values."
       ]
     },
     {

@@ -369,19 +369,19 @@
       ]
     },
     {
-      "question": "When is a Lookup relationship better than Master-Detail?",
+      "question": "Which flow API version is needed to use the Winter '27 run context User Context—Enforces User Permissions?",
       "options": [
-        "When the child must inherit access from the parent",
-        "When the child must exist without the parent",
-        "When the parent needs standard roll-up summaries",
-        "When deleting the parent must delete its children"
+        "58.0 or later",
+        "68.0 or later",
+        "60.0 only",
+        "Any version"
       ],
       "correctAnswer": 1,
-      "explanation": "Lookup is a better fit when the child record must be able to exist independently.",
+      "explanation": "The run context is available on flow API version 68.0 or later.",
       "whyWrong": [
-        "Inherited access is a master-detail behaviour.",
-        "Standard roll-up summaries require master-detail.",
-        "Cascade delete is a master-detail behaviour."
+        "58.0 is too early for this run context.",
+        "60.0 is too early, and the rule is a minimum, not one version.",
+        "Older versions do not have this run context."
       ]
     },
     {

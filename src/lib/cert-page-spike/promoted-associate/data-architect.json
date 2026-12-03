@@ -231,19 +231,19 @@
       ]
     },
     {
-      "question": "What is a Salesforce Big Object designed to support?",
+      "question": "A data architect tests a retriever for RAG in the Winter '27 Retriever Playground (Advanced Mode). What does a low context precision score mean?",
       "options": [
-        "A standard CRM record with a large set of page layouts",
-        "High-volume, append-oriented historical data",
-        "A report type for joined dashboard data",
-        "A dashboard with very many widgets"
+        "Relevant chunks are not ranked well above irrelevant ones",
+        "A data stream failed to refresh",
+        "The data model has too many objects",
+        "Identity resolution merged too many profiles"
       ],
-      "correctAnswer": 1,
-      "explanation": "Big Objects support large volumes of data, commonly for historical or archival use cases.",
+      "correctAnswer": 0,
+      "explanation": "Context precision measures how well a retriever ranks relevant chunks above irrelevant ones. A low score means relevant chunks are not near the top.",
       "whyWrong": [
-        "Big Objects are not standard CRM objects configured with page layouts.",
-        "Report types are a separate reporting feature.",
-        "Dashboard size is unrelated to Big Objects."
+        "Data stream refresh is not measured by this score.",
+        "The number of objects is not part of the score.",
+        "Identity resolution is separate from retriever quality."
       ]
     },
     {

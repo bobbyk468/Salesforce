@@ -218,19 +218,19 @@
       ]
     },
     {
-      "question": "A warehouse needs changes to Opportunity records without custom code sending each update. Which Salesforce capability fits?",
+      "question": "An integration logs in with the SOAP API login() call and starts failing after December 1, 2026. What is the most likely fix?",
       "options": [
-        "An Apex trigger that calls REST for every change",
-        "A scheduled report emailed to the warehouse",
-        "A custom Platform Event published from Flow",
-        "Change Data Capture for Opportunity"
+        "Give the integration user the Use Any API Auth permission",
+        "Raise the Apex heap limit",
+        "Switch the org to Salesforce Classic",
+        "Turn on field history tracking"
       ],
-      "correctAnswer": 3,
-      "explanation": "Change Data Capture publishes record changes for subscribed systems, including the changed fields.",
+      "correctAnswer": 0,
+      "explanation": "From December 1, 2026, users who log in with login() need the Use Any API Auth user permission.",
       "whyWrong": [
-        "This sends an individual callout for every update and adds custom code.",
-        "A scheduled report does not publish record changes to the warehouse.",
-        "A custom event requires the team to build the publishing logic."
+        "Heap limits are about memory in Apex, not login.",
+        "The user interface has nothing to do with API login.",
+        "Field history tracks changes; it does not affect login."
       ]
     },
     {

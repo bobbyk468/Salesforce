@@ -330,7 +330,7 @@
       ]
     },
     {
-      "question": "A manual share gives a colleague access to an Opportunity. The record later changes owners. What happens to the share?",
+      "question": "A manual share gives a colleague access to an Opportunity. The record later changes owners, and the org uses the default setting. What happens to the share?",
       "options": [
         "It transfers to the new owner",
         "It stays only if the users share a role",
@@ -338,7 +338,7 @@
         "It is removed"
       ],
       "correctAnswer": 3,
-      "explanation": "Manual shares are removed when record ownership changes. Apex managed sharing with a custom reason can preserve a programmed share.",
+      "explanation": "By default, manual shares are removed when record ownership changes. Winter '27 adds an org-level option to keep them, and Apex managed sharing with a custom reason can also preserve a programmed share.",
       "whyWrong": [
         "Manual shares do not transfer automatically.",
         "The colleague’s role does not preserve the manual share.",

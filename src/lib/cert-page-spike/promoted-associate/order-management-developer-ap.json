@@ -166,19 +166,19 @@
       ]
     },
     {
-      "question": "What does a fulfillment order represent in Salesforce Order Management?",
+      "question": "An autolaunched flow that updates order summaries sometimes fails with UNABLE_TO_LOCK_ROW right as it starts. What does Winter '27 do about this?",
       "options": [
-        "A customer invoice for goods that have arrived",
-        "A payment authorization created when the order is submitted",
-        "A request to return goods after delivery",
-        "The items that one fulfillment location must process"
+        "Rolls back every order in the org",
+        "Turns the flow off",
+        "Waits 10 seconds and retries the flow automatically",
+        "Converts the flow to Apex"
       ],
-      "correctAnswer": 3,
-      "explanation": "A fulfillment order groups the items that a location is responsible for fulfilling.",
+      "correctAnswer": 2,
+      "explanation": "When a flow hits a record lock error as its transaction starts, Winter '27 waits 10 seconds and tries again on its own.",
       "whyWrong": [
-        "An invoice is a separate financial document.",
-        "Payment authorization is a payment step, not a fulfillment record.",
-        "A return uses return-related records and processes."
+        "Only the failed transaction is affected, never every order.",
+        "The flow stays active; it is retried.",
+        "Flows are never converted to Apex automatically."
       ]
     },
     {

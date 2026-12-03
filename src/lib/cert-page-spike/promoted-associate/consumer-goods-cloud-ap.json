@@ -229,19 +229,19 @@
       ]
     },
     {
-      "question": "Why might a consumer goods team measure its share of shelf?",
+      "question": "A sales manager selects several retail store visits from a related list and needs to reschedule them in one step. Which Winter '27 feature fits?",
       "options": [
-        "Retailers must publish the figure each quarter",
-        "It sets the supplier's payment terms",
-        "It determines the approved field headcount",
-        "Shelf space can influence what shoppers buy"
+        "A visit template",
+        "A mass quick action that opens a screen flow with all selected record IDs",
+        "A territory assignment rule",
+        "A KPI dashboard"
       ],
-      "correctAnswer": 3,
-      "explanation": "The amount and placement of shelf space can affect product visibility and sales, so teams track it as an execution measure.",
+      "correctAnswer": 1,
+      "explanation": "A mass quick action on a related list can now launch a screen flow that receives every selected record ID, so one flow can reschedule all the visits.",
       "whyWrong": [
-        "There is no general rule requiring retailers to publish this figure quarterly.",
-        "Payment terms are negotiated separately from shelf placement.",
-        "Staffing levels are an internal decision, not calculated from shelf share alone."
+        "A visit template defines tasks for a visit; it does not update many visits at once.",
+        "Territory rules decide who owns stores, not visit dates.",
+        "A dashboard shows results; it does not change records."
       ]
     },
     {

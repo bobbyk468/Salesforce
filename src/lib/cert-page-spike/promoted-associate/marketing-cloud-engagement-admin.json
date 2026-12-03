@@ -150,19 +150,19 @@
   ],
   "sampleQuestions": [
     {
-      "question": "A marketing user needs to create and send email but must not change account settings. What access should the admin assign?",
+      "question": "An admin wants an AI agent to pull email tracking events for a send. What added this in Winter '27?",
       "options": [
-        "A role with content and send permissions only",
-        "The Administrator role for the user’s Business Unit",
-        "A new Business Unit with the user as administrator",
-        "A shared administrator login"
+        "New Marketing Cloud Engagement MCP tools",
+        "A new Email Studio tab",
+        "A new IP warming plan",
+        "A new reply mail management rule"
       ],
       "correctAnswer": 0,
-      "explanation": "A role limited to content and sending lets the user do the job without account-level administration.",
+      "explanation": "The 40 new Marketing Cloud Engagement MCP tools let an AI agent get email tracking events, run Automation Studio activities and more.",
       "whyWrong": [
-        "Administrator access includes the settings that should remain restricted.",
-        "Creating another unit and giving administrator access still grants excessive rights.",
-        "Shared accounts remove user-level accountability."
+        "Winter '27 did not add a new Email Studio tab for this.",
+        "IP warming affects sending reputation, not AI access.",
+        "Reply mail management handles replies, not agent access."
       ]
     },
     {

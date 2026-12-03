@@ -195,19 +195,19 @@
       ]
     },
     {
-      "question": "What does a Triggered Send definition let an integration do?",
+      "question": "Which task is one of the new Winter '27 Marketing Cloud Engagement MCP tools?",
       "options": [
-        "A reusable configuration for sending one message on demand",
-        "A journey entry source that evaluates a data extension every hour",
-        "A report showing which subscribers received a particular email send",
-        "A schedule that causes an email to be sent at a fixed time each day"
+        "Retrieving email tracking events",
+        "Writing AMPscript into every email automatically",
+        "Changing the sender domain's DNS records",
+        "Deleting all subscribers"
       ],
       "correctAnswer": 0,
-      "explanation": "Triggered sends are set up once and then invoked, usually via the API, to send a single message to one subscriber immediately.",
+      "explanation": "The new MCP tools let an AI agent get email tracking events, query data extensions, run Automation Studio activities and manage campaigns.",
       "whyWrong": [
-        "Entry source evaluation is a Journey Builder setting.",
-        "Send reporting is produced by tracking.",
-        "Scheduled sending is configured in Automation Studio."
+        "The tools do not write AMPscript into emails.",
+        "DNS records are managed outside Marketing Cloud.",
+        "Bulk deleting subscribers is not one of the listed tools."
       ]
     },
     {

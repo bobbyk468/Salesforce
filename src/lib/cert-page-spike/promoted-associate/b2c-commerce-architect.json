@@ -214,19 +214,19 @@
       ]
     },
     {
-      "question": "A new headless storefront needs shopper sign-in and tokens for calls to the Shopper APIs. Which service should it use?",
+      "question": "An architect plans product search for a B2C store that uses Shopper Agent. What does Winter '27 make standard?",
       "options": [
-        "Shopper Login and API Access Service (SLAS)",
-        "Business Manager employee accounts",
-        "A shared API key stored in the front end",
-        "Basic authentication on every shopper request"
+        "Keyword search with no ranking",
+        "A third-party search plugin",
+        "Manual product tagging only",
+        "Agentic Commerce Search, a natural-language search trained on the store's catalog"
       ],
-      "correctAnswer": 0,
-      "explanation": "SLAS handles shopper login and token access for headless B2C Commerce storefronts.",
+      "correctAnswer": 3,
+      "explanation": "Agentic Commerce Search is standard for all Shopper Agent customers in Winter '27 and is trained on each merchant's own catalog.",
       "whyWrong": [
-        "Business Manager accounts are for administrators and staff, not shopper authentication.",
-        "A secret embedded in front-end code can be exposed and is not a shopper login solution.",
-        "Basic authentication on each request is not the intended shopper token flow."
+        "Plain keyword search is what the new search improves on.",
+        "It is built in, so no plugin is needed.",
+        "Tagging can still help, but it is not the new standard search."
       ]
     },
     {

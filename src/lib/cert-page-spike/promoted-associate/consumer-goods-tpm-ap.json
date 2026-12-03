@@ -246,19 +246,19 @@
       ]
     },
     {
-      "question": "Where does a company's shipment, or sell-in, data usually originate?",
+      "question": "Trade promotions need different approval paths for small and large spend. In Winter '27, how can a planner pick the right one on the record page?",
       "options": [
-        "The fund record",
-        "The account plan",
-        "The retailer's promotional flyer",
-        "The company's ERP"
+        "Create a separate record page for every path",
+        "Use one approval process with no entry criteria",
+        "Email the approver directly",
+        "Use the Request Approvals component, which can offer up to 10 flow approval processes"
       ],
       "correctAnswer": 3,
-      "explanation": "Shipments and invoices are recorded in the ERP and loaded into TPM.",
+      "explanation": "The Request Approvals component can offer up to 10 autolaunched flow approval processes on one record page, and the person submitting picks the right one.",
       "whyWrong": [
-        "Funds hold budgets.",
-        "Account plans hold targets.",
-        "The flyer is a promotion activity."
+        "Extra record pages add upkeep and are not needed for this.",
+        "One process with no criteria cannot tell small spend from large spend.",
+        "Email leaves no tracked approval on the record."
       ]
     },
     {

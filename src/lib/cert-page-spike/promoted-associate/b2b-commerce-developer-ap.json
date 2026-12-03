@@ -166,19 +166,19 @@
       ]
     },
     {
-      "question": "A developer wants admins to drag a custom LWC onto store pages in Experience Builder. What must they do?",
+      "question": "A B2B Commerce cart calculator written in synchronous Apex builds a large list in memory. What is the synchronous Apex heap limit in Winter '27?",
       "options": [
-        "Add it to a record page layout",
-        "Expose the component and set Experience Builder targets in its metadata",
-        "Rewrite it in Visualforce",
-        "Deploy it only as a static resource and reference it from the store's head markup"
+        "6 MB",
+        "12 MB",
+        "25 MB",
+        "10 MB"
       ],
-      "correctAnswer": 1,
-      "explanation": "Expose the LWC and add the needed targets in its js-meta.xml file so it appears in Experience Builder.",
+      "correctAnswer": 3,
+      "explanation": "Winter '27 raises the synchronous Apex heap limit from 6 MB to 10 MB.",
       "whyWrong": [
-        "Record page layouts are not how admins add components to store pages.",
-        "Visualforce is not needed to build a store LWC.",
-        "A static resource is not a Lightning component."
+        "6 MB was the synchronous limit before Winter '27.",
+        "12 MB was the old asynchronous limit.",
+        "25 MB is the new asynchronous limit, not the synchronous one."
       ]
     },
     {

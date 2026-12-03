@@ -234,19 +234,19 @@
       ]
     },
     {
-      "question": "A price rule must set a field before CPQ calculates prices. Which evaluation event should it use?",
+      "question": "Quotes with large discounts need finance approval, and others need manager approval. On the quote record page, what can the Winter '27 Request Approvals component do?",
       "options": [
-        "On Save",
-        "On Initialization",
-        "After Calculate",
-        "Before Calculate"
+        "Apply the discount with no approval",
+        "Offer several autolaunched flow approval processes so the submitter picks the right one",
+        "Change the quote's price book",
+        "Lock the quote so no one can edit it"
       ],
-      "correctAnswer": 3,
-      "explanation": "Before Calculate runs before the pricing calculation, allowing the rule to set the field in time.",
+      "correctAnswer": 1,
+      "explanation": "The component can offer up to 10 autolaunched flow approval processes on one record page, and the submitter chooses one.",
       "whyWrong": [
-        "On Save is not a CPQ price rule evaluation event for this purpose.",
-        "On Initialization runs when the editor initializes, not immediately before a calculation.",
-        "After Calculate occurs after the pricing calculation has completed."
+        "The component starts approvals; it does not skip them.",
+        "Price books are not changed by an approval request.",
+        "Locking during approval depends on the process, not on this component."
       ]
     },
     {

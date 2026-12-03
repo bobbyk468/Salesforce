@@ -154,19 +154,19 @@
   ],
   "sampleQuestions": [
     {
-      "question": "A team must performance-test a release with data volumes close to production. Which sandbox should it use?",
+      "question": "A CI script reads the access token from the output of sf org display. Why does it break with the Winter '27 Salesforce CLI?",
       "options": [
-        "A Full sandbox",
-        "A Partial Copy sandbox",
-        "A scratch org",
-        "A Developer sandbox"
+        "The command was removed",
+        "The CLI now needs Java",
+        "The command no longer prints access tokens",
+        "org display now works only in sandboxes"
       ],
-      "correctAnswer": 0,
-      "explanation": "A Full sandbox copies production data and metadata, making it the best fit for realistic performance testing.",
+      "correctAnswer": 2,
+      "explanation": "Commands such as org display no longer print access tokens, so scripts must ask for secrets explicitly.",
       "whyWrong": [
-        "A Full sandbox is intended for testing with a production-like copy.",
-        "A Partial Copy uses a selected sample rather than all production data.",
-        "A scratch org is temporary and is not a full production data copy."
+        "The command still exists; it just hides the token.",
+        "The CLI needs Node.js 22 or later, not Java.",
+        "org display works in any org."
       ]
     },
     {

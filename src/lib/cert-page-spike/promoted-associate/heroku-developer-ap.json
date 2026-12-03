@@ -215,19 +215,19 @@
       ]
     },
     {
-      "question": "How can an app query Salesforce Contacts in Postgres without calling Salesforce on every request?",
+      "question": "A Heroku deploy script also runs the Salesforce CLI. What does the CLI need in Winter '27?",
       "options": [
-        "Read-only Connect mapping",
-        "Call Salesforce on every request",
-        "Store Contacts in config vars",
-        "Upload a weekly CSV"
+        "Node.js 22 or later",
+        "Node.js 14 or later",
+        "Java 8",
+        "Python 2"
       ],
       "correctAnswer": 0,
-      "explanation": "Read-only Connect mapping is the best fit because heroku Connect copies Salesforce records into Postgres, so the app can query them with SQL.",
+      "explanation": "The Winter '27 Salesforce CLI needs Node.js 22 or later.",
       "whyWrong": [
-        "Call Salesforce on every request is not the best choice because it does not meet the scenario as directly as Use a read-only Heroku Connect mapping to Postgres.",
-        "Store Contacts in config vars is not the best choice because config vars are for settings, not records.",
-        "Upload a weekly CSV is not the best choice because a weekly file goes out of date."
+        "Node.js 14 is too old for the current CLI.",
+        "The CLI runs on Node.js, not Java.",
+        "The CLI runs on Node.js, not Python."
       ]
     },
     {

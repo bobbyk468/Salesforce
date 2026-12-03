@@ -151,19 +151,19 @@
   ],
   "sampleQuestions": [
     {
-      "question": "An agency needs to work with a company in shared Slack channels. It does not want the company’s users added to its own workspace. What should it use?",
+      "question": "An employee shares a receipt in a conversation with an Employee agent. What changed in Winter '27?",
       "options": [
-        "Create a separate Slack workspace for the outside agency.",
-        "Give each agency worker a guest account in the company workspace.",
-        "Use Slack Connect to share channels between workspaces.",
-        "Set up one shared email inbox for both organizations."
+        "The agent ignores the file",
+        "Employee agents can accept files such as receipts, screenshots and PDFs",
+        "The receipt is posted to every channel",
+        "The employee must open a ticket first"
       ],
-      "correctAnswer": 2,
-      "explanation": "Slack Connect lets organizations share channels while each keeps its own workspace and admin controls.",
+      "correctAnswer": 1,
+      "explanation": "In Winter '27, Service and Employee agents can take screenshots, receipts and PDFs inside a conversation.",
       "whyWrong": [
-        "A separate workspace would split the conversation and add setup work.",
-        "Guest accounts place outside users in the company workspace and require extra administration.",
-        "This is the feature for shared channels across separate organizations."
+        "Agents can now use uploaded files.",
+        "Files stay in the conversation; they are not posted everywhere.",
+        "No ticket is needed to send a file."
       ]
     },
     {

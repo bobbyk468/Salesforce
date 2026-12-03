@@ -230,19 +230,19 @@
       ]
     },
     {
-      "question": "A new employee should receive a Salesforce user account during their first SSO login. What feature supports this?",
+      "question": "A system architect wants admins to run anonymous Apex and build SOQL queries without installing anything. Which Winter '27 tool fits?",
       "options": [
-        "A login flow",
-        "Just-in-time provisioning",
-        "Delegated authentication",
-        "A permission set group"
+        "The Salesforce CLI on each laptop",
+        "A local VS Code install",
+        "Web Console, a browser IDE opened from Setup",
+        "A sandbox refresh"
       ],
-      "correctAnswer": 1,
-      "explanation": "Just-in-time provisioning uses identity information in the SAML assertion to create or update a user on first login.",
+      "correctAnswer": 2,
+      "explanation": "Web Console is now generally available. It is built on VS Code for Web, opens from Setup and needs nothing installed.",
       "whyWrong": [
-        "Login flows add steps after authentication; they do not create the user account.",
-        "Delegated authentication checks credentials against another system but does not provision users.",
-        "Permission set groups grant permissions to users who already exist."
+        "The CLI must be installed on each machine.",
+        "A local VS Code install is something to install.",
+        "A sandbox refresh copies an org; it is not a tool for running Apex."
       ]
     },
     {

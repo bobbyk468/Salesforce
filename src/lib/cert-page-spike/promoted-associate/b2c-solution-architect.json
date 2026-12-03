@@ -178,19 +178,19 @@
       ]
     },
     {
-      "question": "A company needs a consumer storefront, campaign engagement and customer support. Which Salesforce capabilities best match those needs?",
+      "question": "Agentic Commerce Search in Winter '27 learns from which data?",
       "options": [
-        "Sales Cloud, Tableau and Slack",
-        "Service Cloud and Heroku alone",
-        "Commerce, Marketing and Service",
-        "Experience Cloud and Revenue Cloud only"
+        "Each merchant's own catalog",
+        "All merchants' catalogs combined",
+        "Public social media posts",
+        "Only the last 10 orders"
       ],
-      "correctAnswer": 2,
-      "explanation": "Commerce supports the storefront, Marketing Cloud supports customer engagement, and Service Cloud supports service.",
+      "correctAnswer": 0,
+      "explanation": "Agentic Commerce Search is trained on each merchant's own catalog.",
       "whyWrong": [
-        "Sales Cloud, Tableau and Slack does not fit because it addresses a different need than B2C Commerce, Marketing Cloud and Service Cloud.",
-        "Service Cloud and Heroku alone does not fit because it addresses a different need than B2C Commerce, Marketing Cloud and Service Cloud.",
-        "Experience Cloud and Revenue Cloud only does not fit because it addresses a different need than B2C Commerce, Marketing Cloud and Service Cloud."
+        "Catalogs are not pooled across merchants.",
+        "Social media is not its training source.",
+        "It uses the full catalog, not a handful of orders."
       ]
     },
     {

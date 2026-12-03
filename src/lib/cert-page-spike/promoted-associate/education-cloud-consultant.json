@@ -150,19 +150,19 @@
   ],
   "sampleQuestions": [
     {
-      "question": "In the described education data model, where is a prospective student with no organization affiliation represented?",
+      "question": "A student wants to send a screenshot of an error on the application portal to a Service agent. What does Winter '27 support?",
       "options": [
-        "As an org user with a portal license",
-        "As a contact under a placeholder account",
-        "As a lead until the student accepts an offer",
-        "As a person account"
+        "Text messages only",
+        "File uploads that are always blocked",
+        "Service agents accepting screenshots, receipts and PDFs",
+        "Uploads only through Email-to-Case"
       ],
-      "correctAnswer": 3,
-      "explanation": "The study example represents an unaffiliated person as a person account. Confirm the model used by the institution before applying this pattern.",
+      "correctAnswer": 2,
+      "explanation": "In Winter '27, Service and Employee agents can take screenshots, receipts and PDFs in a conversation.",
       "whyWrong": [
-        "An applicant does not need an internal Salesforce user record merely to be represented as a person.",
-        "A placeholder account is not the model choice described in this example.",
-        "A lead may suit some processes, but it is not the answer in this specific study scenario."
+        "Agents now accept files, not only text.",
+        "Uploads are on by default (auto), not always blocked.",
+        "The upload happens in the agent conversation, not by email."
       ]
     },
     {

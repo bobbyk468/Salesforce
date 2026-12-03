@@ -246,19 +246,19 @@
       ]
     },
     {
-      "question": "An agent must follow a guided set of steps to move a customer’s service to a new address. Which tool fits?",
+      "question": "A telecom company has a general service agent and a billing specialist agent. With Winter '27 Multi-Agent Orchestration, how are billing questions handled?",
       "options": [
-        "A compatibility rule",
-        "A price list",
-        "An OmniScript",
-        "A Data Mapper"
+        "The customer must start a new chat with the billing agent",
+        "Both agents answer every question at the same time",
+        "The orchestrator agent hands the request to the billing agent, which is connected as a subagent",
+        "Billing questions always go to a human queue"
       ],
       "correctAnswer": 2,
-      "explanation": "OmniScripts guide users through a multi-step task such as a service move.",
+      "explanation": "Multi-Agent Orchestration lets an orchestrator agent pass a request to a specialist agent connected as a subagent, so each agent does the work it is built for.",
       "whyWrong": [
-        "Compatibility rules validate product combinations in a cart.",
-        "Price lists hold product prices, not agent workflow steps.",
-        "Data Mappers move and transform data; they do not guide the user through the process."
+        "The hand-off happens inside the same conversation; the customer does not restart.",
+        "Requests go to the agent built for them, not to every agent at once.",
+        "The feature routes work between agents; it does not force a human hand-off."
       ]
     },
     {

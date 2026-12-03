@@ -314,19 +314,19 @@
       ]
     },
     {
-      "question": "How can a team assess whether a redesign delivered value?",
+      "question": "In discovery, users say they update many records one by one from a list view. Which Winter '27 capability should a designer consider?",
       "options": [
-        "Ask each project member whether they like the new design",
-        "Include field workers in research to learn their needs",
-        "Record how long the project took",
-        "Count how many screens were added"
+        "A mass quick action that launches a screen flow for all selected records",
+        "A new app logo",
+        "A longer page layout",
+        "A separate tab for each record"
       ],
-      "correctAnswer": 1,
-      "explanation": "Measures tied to goals and defined before release show whether the change had the intended effect.",
+      "correctAnswer": 0,
+      "explanation": "A mass quick action on a list view or related list can now launch a screen flow that gets every selected record ID, so users act on many records at once.",
       "whyWrong": [
-        "Team preference alone does not measure impact.",
-        "Project duration does not show whether business outcomes improved.",
-        "The number of screens does not indicate value."
+        "A logo does not change how records are updated.",
+        "A longer layout still means editing one record at a time.",
+        "More tabs add clicks instead of removing them."
       ]
     },
     {

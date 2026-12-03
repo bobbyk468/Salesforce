@@ -170,19 +170,19 @@
       ]
     },
     {
-      "question": "Where do admins usually manage Slack settings for the whole organization?",
+      "question": "In a Slack workspace, an orchestrator agent receives an HR question, and an HR specialist agent is connected to it as a subagent. What does Winter '27 Multi-Agent Orchestration do?",
       "options": [
-        "Salesforce Setup",
-        "Slack Admin or Org settings",
-        "Each channel separately",
-        "Email Studio"
+        "Blocks the question",
+        "Posts the question to every channel",
+        "Hands the request to the HR subagent",
+        "Asks the user to install another app"
       ],
-      "correctAnswer": 1,
-      "explanation": "Admins use Slack Admin or Org settings for workspace and organization-wide controls.",
+      "correctAnswer": 2,
+      "explanation": "Multi-Agent Orchestration lets the orchestrator agent pass the request to the specialist agent connected as a subagent.",
       "whyWrong": [
-        "Salesforce settings control Salesforce, not Slack.",
-        "Channel settings do not control the whole organization.",
-        "Email Studio is part of Marketing Cloud, not Slack administration."
+        "The question is routed, not blocked.",
+        "Routing happens between agents, not across channels.",
+        "No extra app is needed."
       ]
     },
     {

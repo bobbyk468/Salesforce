@@ -198,19 +198,19 @@
       ]
     },
     {
-      "question": "What can move reporting queries off the primary Heroku Postgres database?",
+      "question": "A Heroku app calls Salesforce APIs. Which API version ships with Winter '27?",
       "options": [
-        "Create an empty database on another app",
-        "Fork the database daily",
-        "Add more web dynos",
-        "Postgres follower for reporting"
+        "58.0",
+        "62.0",
+        "66.0",
+        "68.0"
       ],
       "correctAnswer": 3,
-      "explanation": "Postgres follower for reporting is the best fit because a follower is a read-only copy that stays in sync. Reports can run on it without slowing the main database.",
+      "explanation": "Winter '27 ships API version 68.0.",
       "whyWrong": [
-        "Create an empty database on another app is not the best choice because a fork is a one-time copy that quickly goes out of date.",
-        "Fork the database daily is not the best choice because it does not meet the scenario as directly as Add a read-only Postgres follower for reports.",
-        "Add more web dynos is not the best choice because more web dynos don't reduce database load."
+        "58.0 is several releases old.",
+        "62.0 is an older release.",
+        "66.0 is an older release."
       ]
     },
     {

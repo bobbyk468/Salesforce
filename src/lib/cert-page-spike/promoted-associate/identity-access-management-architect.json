@@ -234,19 +234,19 @@
       ]
     },
     {
-      "question": "In SAML single sign-on, what does the identity provider do?",
+      "question": "From December 1, 2026, which user permission do users need to log in with the SOAP API login() call?",
       "options": [
-        "Assigns permission sets",
-        "Authenticates the user",
-        "Defines the Salesforce profile",
-        "Hosts Salesforce reports"
+        "API Only User",
+        "Use Any API Auth",
+        "Modify All Data",
+        "Manage Connected Apps"
       ],
       "correctAnswer": 1,
-      "explanation": "The identity provider authenticates the user and sends an assertion the service provider can validate.",
+      "explanation": "From December 1, 2026, users who log in with the SOAP API login() call need the Use Any API Auth user permission.",
       "whyWrong": [
-        "Permission assignment is authorization, not the IdP’s authentication function.",
-        "A profile is Salesforce authorization configuration.",
-        "Report hosting is not part of SAML identity exchange."
+        "API Only User limits a user to the API; it is not the new requirement.",
+        "Modify All Data is far too broad and is not what login() checks.",
+        "Manage Connected Apps is for admins managing apps, not for login()."
       ]
     },
     {

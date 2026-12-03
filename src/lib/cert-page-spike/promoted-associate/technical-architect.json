@@ -154,19 +154,19 @@
   ],
   "sampleQuestions": [
     {
-      "question": "Which two credentials are required before beginning the CTA assessment?",
+      "question": "An Apex class running in system context calls an autolaunched flow, but the flow must respect the running user's permissions. Which Winter '27 option fits?",
       "options": [
-        "Administrator and Advanced Administrator",
-        "Sales Cloud Consultant and Service Cloud Consultant",
-        "Application Architect and System Architect",
-        "Platform Developer II and JavaScript Developer I"
+        "System Context Without Sharing",
+        "Running the flow as the Automated Process user",
+        "The User Context—Enforces User Permissions run context on flow API version 68.0 or later",
+        "A permission set group on the Apex class"
       ],
       "correctAnswer": 2,
-      "explanation": "Candidates must hold both role-based architect credentials. Together, their requirements cover seven distinct exams.",
+      "explanation": "The new run context makes a screen or autolaunched flow enforce the running user's permissions even when its caller runs in system context.",
       "whyWrong": [
-        "Administrator credentials do not qualify a candidate for CTA.",
-        "Consultant credentials belong to a different path.",
-        "These developer credentials are not the two CTA prerequisites."
+        "System context ignores the user's permissions.",
+        "The Automated Process user is not the running user.",
+        "Permission set groups are assigned to users, not to Apex classes."
       ]
     },
     {

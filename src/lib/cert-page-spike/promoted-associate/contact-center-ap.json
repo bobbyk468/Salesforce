@@ -310,19 +310,19 @@
       ]
     },
     {
-      "question": "Which measure shows how often customers leave before an agent answers?",
+      "question": "The same return policy appears in 50 Knowledge articles. With Winter '27 Knowledge Blocks, how is it updated?",
       "options": [
-        "First Contact Resolution",
-        "Knowledge article count",
-        "Abandonment rate",
-        "Average handle time"
+        "Edit each article one by one",
+        "Archive all 50 articles",
+        "Update the block once, and every article that uses it changes",
+        "Create a new article type"
       ],
       "correctAnswer": 2,
-      "explanation": "Abandonment rate measures contacts that end before an agent answers.",
+      "explanation": "Knowledge Blocks hold reusable, read-only content that is added to many articles and updated in one place.",
       "whyWrong": [
-        "First Contact Resolution measures issues solved on the first contact.",
-        "Article count is not a contact outcome measure.",
-        "Average handle time measures how long an agent spends on a contact."
+        "Editing each article is the work Knowledge Blocks remove.",
+        "Archiving hides the articles; it does not update them.",
+        "A new article type does not share text across articles."
       ]
     },
     {

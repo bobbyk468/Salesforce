@@ -291,19 +291,19 @@
       ]
     },
     {
-      "question": "Which relationship record can link a client with their accountant?",
+      "question": "A client's account moves to a new financial advisor. Before Winter '27, what happened to the manual shares on that account?",
       "options": [
-        "A household",
-        "Contact relationship",
-        "A Financial Holding",
-        "A Financial Account Role"
+        "They were copied to the new owner",
+        "They were kept for one week",
+        "They were deleted when the owner changed",
+        "They turned into sharing rules"
       ],
-      "correctAnswer": 1,
-      "explanation": "Contact relationship is the best fit because contact-contact relationships link people, such as a client and their adviser or accountant.",
+      "correctAnswer": 2,
+      "explanation": "Changing a record's owner used to delete every manual share on it. Winter '27 lets admins choose, at the org level, to keep them.",
       "whyWrong": [
-        "A household is not the best choice because holdings are investments.",
-        "A Financial Holding is not the best choice because it does not meet the scenario as directly as A Contact-to-Contact Relationship.",
-        "A Financial Account Role is not the best choice because financial account roles link people to accounts."
+        "Manual shares were removed, not copied.",
+        "There was no grace period; they were removed straight away.",
+        "Manual shares never turn into sharing rules."
       ]
     },
     {

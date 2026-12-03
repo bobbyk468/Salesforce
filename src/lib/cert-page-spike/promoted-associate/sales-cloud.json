@@ -327,19 +327,19 @@
       ]
     },
     {
-      "question": "A company sells in several currencies and needs closed deals to keep the exchange rate from their close date. What should the consultant enable?",
+      "question": "A sales rep leaves and their accounts move to a new owner. In Winter '27, what can admins choose for the manual shares on those accounts?",
       "options": [
-        "A separate price book for each currency the company uses",
-        "Advanced currency management with dated exchange rates",
-        "A formula field that converts each amount at today's rate",
-        "A custom Opportunity record type for each sales region"
+        "Turn them into territories",
+        "Move them to a public group",
+        "Keep them when the owner changes",
+        "Email them to the old owner"
       ],
-      "correctAnswer": 1,
-      "explanation": "Advanced currency management adds dated exchange rates, so an Opportunity is converted at the rate that applied on its close date.",
+      "correctAnswer": 2,
+      "explanation": "Changing an owner used to delete every manual share. Winter '27 lets admins choose, at the org level, to keep them.",
       "whyWrong": [
-        "Price books hold prices; they do not preserve the exchange rate that applied on a close date.",
-        "A formula at today's rate would change historical amounts whenever the rate moves.",
-        "Record types control processes and layouts, not currency conversion."
+        "Manual shares do not become territories.",
+        "Shares are not moved into groups.",
+        "Shares are access settings, not something to email."
       ]
     },
     {

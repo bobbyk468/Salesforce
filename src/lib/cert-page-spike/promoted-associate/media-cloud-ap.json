@@ -210,19 +210,19 @@
       ]
     },
     {
-      "question": "What does churn measure in a subscription business?",
+      "question": "An ad sales team needs different approvals for standard and custom ad orders. Which Winter '27 feature lets the submitter choose the right approval on one record page?",
       "options": [
-        "The share or rate of subscribers who cancel",
-        "Campaign impressions that were not delivered",
-        "Unsold advertising inventory",
-        "Repeated programs in a broadcast schedule"
+        "The Request Approvals component with several flow approval processes",
+        "A single legacy approval process",
+        "A rate card",
+        "A media plan template"
       ],
       "correctAnswer": 0,
-      "explanation": "Churn tracks subscribers leaving the service over a defined period.",
+      "explanation": "The Request Approvals component can offer up to 10 autolaunched flow approval processes on a record page, and the submitter picks one.",
       "whyWrong": [
-        "Campaign impressions that were not delivered is not the best choice because the scenario calls for The share or rate of subscribers who cancel.",
-        "Unsold advertising inventory is not the best choice because the scenario calls for The share or rate of subscribers who cancel.",
-        "Repeated programs in a broadcast schedule is not the best choice because the scenario calls for The share or rate of subscribers who cancel."
+        "One legacy process does not let the submitter choose between paths.",
+        "A rate card holds prices, not approvals.",
+        "A media plan template does not route approvals."
       ]
     },
     {

@@ -305,19 +305,19 @@
       ]
     },
     {
-      "question": "Which records track parts planned for or used on work orders?",
+      "question": "A dispatcher selects several service appointments from a related list on a work order. What can a Winter '27 mass quick action launch?",
       "options": [
-        "Service Resource records for each worker",
-        "Work Type records for common job templates",
-        "Product Required / Product Consumed",
-        "Service Territory records for dispatch areas"
+        "A dispatcher console filter",
+        "A screen flow that receives every selected record ID",
+        "A Gantt chart",
+        "A scheduling optimization job"
       ],
-      "correctAnswer": 2,
-      "explanation": "Product Required / Product Consumed is the best fit because product Required and Product Consumed track parts on work orders.",
+      "correctAnswer": 1,
+      "explanation": "A mass quick action on a list view or related list can now launch a screen flow that gets all the selected record IDs.",
       "whyWrong": [
-        "Service Resource records for each worker is not the best choice because service Resource represents the technician, not the parts-tracking object.",
-        "Work Type records for common job templates is not the best choice because work Type defines the job template, not the specific parts-tracking object.",
-        "Service Territory records for dispatch areas is not the best choice because service Territory defines a geographic area, unrelated to tracking parts."
+        "A console filter changes the view; it is not launched by the action.",
+        "The Gantt chart is a view, not something a quick action launches.",
+        "Optimization is a separate scheduling process."
       ]
     },
     {

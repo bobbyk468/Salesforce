@@ -191,19 +191,19 @@
       ]
     },
     {
-      "question": "A supporter gives £20 every month by direct debit. How should this be set up?",
+      "question": "A fundraiser selects 30 donors in a list view and wants one screen flow to log thank-you calls for all of them. What does Winter '27 allow?",
       "options": [
-        "As a single annual opportunity for £240 with a note describing the schedule",
-        "As a recurring donation that generates the instalments",
-        "As twelve separate opportunities created by hand at the start of each year",
-        "As a campaign with the supporter added as a member once every month"
+        "A mass quick action that launches a screen flow and passes every selected record ID",
+        "A Data Import Wizard job",
+        "A separate flow for each donor",
+        "A rollup summary field"
       ],
-      "correctAnswer": 1,
-      "explanation": "Recurring donations hold the schedule and generate the individual gift records, so the commitment and the instalments are both visible.",
+      "correctAnswer": 0,
+      "explanation": "In Winter '27, a mass quick action on a list view can launch a screen flow that receives all selected record IDs.",
       "whyWrong": [
-        "One annual figure hides whether each instalment was actually received.",
-        "Manual creation is laborious and breaks when the gift changes.",
-        "Campaign membership does not record money received."
+        "The Data Import Wizard loads files; it does not act on selected records.",
+        "One flow per donor is the extra work the new action removes.",
+        "A rollup summary field totals values; it does not log calls."
       ]
     },
     {

@@ -214,19 +214,19 @@
       ]
     },
     {
-      "question": "Which capability organizes products and bundles with categories and classifications?",
+      "question": "A quote can follow one of several flow approval processes. In Winter '27, who picks the right one on the record page?",
       "options": [
-        "Invoice payment processing only",
-        "Product Catalog Management",
-        "Setup Audit Trail",
-        "Email Studio"
+        "The submitter, using the Request Approvals component",
+        "The system, at random",
+        "Only the admin",
+        "The customer"
       ],
-      "correctAnswer": 1,
-      "explanation": "Product Catalog Management organizes product and bundle information using categories and classifications.",
+      "correctAnswer": 0,
+      "explanation": "The Request Approvals component can show up to 10 autolaunched flow approval processes on a record page, and the submitter chooses one.",
       "whyWrong": [
-        "Payment processing is a later billing activity.",
-        "Setup Audit Trail logs administrative configuration changes.",
-        "Email Studio is unrelated to the product catalog."
+        "Approvals are never chosen at random.",
+        "The submitter chooses, so the admin does not have to.",
+        "Customers do not submit internal approvals."
       ]
     },
     {

@@ -183,19 +183,19 @@
       ]
     },
     {
-      "question": "A customer upgrades during a contract and should pay only for the remaining term. What supports the adjusted charge?",
+      "question": "A billing flow starts while another job is updating the same invoice, and the flow gets UNABLE_TO_LOCK_ROW as its transaction starts. What happens in Winter '27?",
       "options": [
-        "Proration on the amendment",
-        "A replacement contract starting at the original date",
-        "A manual finance adjustment on a future invoice",
-        "A credit note for the full original annual amount"
+        "The flow waits 10 seconds and tries again on its own",
+        "The invoice is deleted and created again",
+        "The flow fails and an admin must rerun it every time",
+        "The lock is ignored and both updates are saved"
       ],
       "correctAnswer": 0,
-      "explanation": "Proration on an amendment adjusts the charge to account for the remaining contract period.",
+      "explanation": "In Winter '27, a flow that hits a record lock error as its transaction starts waits 10 seconds and retries automatically.",
       "whyWrong": [
-        "A replacement contract is not needed to adjust a mid-term change.",
-        "A manual adjustment bypasses the amendment and proration process.",
-        "Crediting the full annual amount would not reflect the value of the upgrade."
+        "Salesforce never deletes a record because of a lock.",
+        "Manual reruns are what the automatic retry avoids.",
+        "Locks are never ignored; that would risk losing data."
       ]
     },
     {

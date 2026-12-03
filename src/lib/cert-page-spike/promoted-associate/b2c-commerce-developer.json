@@ -186,19 +186,19 @@
       ]
     },
     {
-      "question": "A developer needs to change checkout behavior without editing base code. What should they do?",
+      "question": "Which Winter '27 feature gives Shopper Agent customers natural-language product search as standard?",
       "options": [
-        "Use an earlier custom cartridge",
-        "Copy and rename the entire base cartridge",
-        "Remove the base cartridge and rebuild checkout",
-        "Edit the base cartridge and document the changes"
+        "Einstein Search for Setup",
+        "Agentic Commerce Search",
+        "Page Designer",
+        "SCAPI hooks"
       ],
-      "correctAnswer": 0,
-      "explanation": "A custom cartridge earlier in the path can override selected behavior while leaving the base cartridge available for upgrades.",
+      "correctAnswer": 1,
+      "explanation": "Agentic Commerce Search, trained on each merchant's catalog, is standard for all Shopper Agent customers.",
       "whyWrong": [
-        "Copying the whole base creates unnecessary maintenance work and diverges from the extension pattern.",
-        "Removing the base cartridge may remove standard features that the storefront depends on.",
-        "Direct edits to base code are hard to maintain through upgrades."
+        "Einstein Search for Setup helps admins find settings, not products.",
+        "Page Designer builds storefront pages.",
+        "SCAPI hooks customize API behavior; they are not the new search."
       ]
     },
     {

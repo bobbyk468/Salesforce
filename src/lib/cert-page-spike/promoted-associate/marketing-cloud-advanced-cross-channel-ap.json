@@ -182,19 +182,19 @@
       ]
     },
     {
-      "question": "Why use one contact key across channels?",
+      "question": "A marketer asks an AI agent, in plain language, to run an Automation Studio activity. What makes this possible in Winter '27?",
       "options": [
-        "It sets the journey wait time",
-        "It connects the same person’s channel records",
-        "It determines the order of journey activities",
-        "It selects the sending business unit"
+        "A new Journey Builder canvas",
+        "A Contact Builder attribute group",
+        "A new sender profile",
+        "New Marketing Cloud Engagement MCP tools"
       ],
-      "correctAnswer": 1,
-      "explanation": "A shared contact key links the person’s email, mobile, push, and other channel records.",
+      "correctAnswer": 3,
+      "explanation": "Winter '27 adds 40 Marketing Cloud Engagement MCP tools, so an AI agent can run Automation Studio activities and more from plain-language requests.",
       "whyWrong": [
-        "Wait and time-zone behavior use separate settings.",
-        "The canvas defines activity order.",
-        "Business unit access is configured separately."
+        "Journey Builder builds journeys; it does not let an AI agent run activities.",
+        "Attribute groups organize data; they do not connect AI agents.",
+        "A sender profile sets the From name and address."
       ]
     },
     {

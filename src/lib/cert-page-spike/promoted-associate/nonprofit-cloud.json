@@ -186,19 +186,19 @@
       ]
     },
     {
-      "question": "A fundraising team wants to tailor donor outreach using philanthropic research. Which capability should it consider?",
+      "question": "Grant applications need different approval paths by amount. On the record page, the Winter '27 Request Approvals component lets the submitter do what?",
       "options": [
-        "Participant Management Agent while following the program review process",
-        "Volunteer Management Agent",
-        "Philanthropic Research subagents",
-        "Donor Support Agent while following the program review process"
+        "Approve the grant themselves",
+        "Skip approval for large grants",
+        "Pick from up to 10 autolaunched flow approval processes",
+        "Send the grant to every user"
       ],
       "correctAnswer": 2,
-      "explanation": "Philanthropic Research subagents can inform personalized donor outreach and engagement strategies.",
+      "explanation": "The Request Approvals component can offer up to 10 autolaunched flow approval processes, and the submitter picks the right one.",
       "whyWrong": [
-        "Participant Management supports program participant tracking.",
-        "Volunteer Management streamlines volunteer shift coordination.",
-        "Donor Support handles changes to recurring gift commitments."
+        "Submitters do not approve their own requests.",
+        "The component starts approvals; it does not skip them.",
+        "Approvals go to the approvers in the chosen process, not to everyone."
       ]
     },
     {

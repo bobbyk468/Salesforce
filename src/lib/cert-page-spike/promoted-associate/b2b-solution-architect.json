@@ -182,19 +182,19 @@
       ]
     },
     {
-      "question": "While preparing a quote, a rep must check current ERP stock before promising a delivery date. Which integration pattern fits?",
+      "question": "A B2B buyer account gets a new owner, and partner managers had manual shares on it. What can admins now choose in Winter '27?",
       "options": [
-        "Real-time ERP stock check",
-        "Publish a Platform Event after the quote is saved",
-        "Use the previous night’s stock batch",
-        "Send a weekly stock export to Salesforce"
+        "Nothing, because the shares are always deleted",
+        "Keep the manual shares when the owner changes",
+        "Make the account public read/write",
+        "Copy the shares to a new account"
       ],
-      "correctAnswer": 0,
-      "explanation": "The rep needs current stock before making a commitment, so a synchronous request and response fits the decision.",
+      "correctAnswer": 1,
+      "explanation": "Winter '27 adds an org-level option to keep manual shares when a record's owner changes.",
       "whyWrong": [
-        "An event after saving the quote does not return stock while the rep is making the decision.",
-        "Nightly data may be too old for a live availability check.",
-        "A weekly export is even less current and cannot answer the immediate question."
+        "Deleting the shares was the behavior before Winter '27.",
+        "Opening the account to everyone is far wider than the old shares.",
+        "Shares stay on the same record; they are not copied to another one."
       ]
     },
     {

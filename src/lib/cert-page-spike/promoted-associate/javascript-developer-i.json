@@ -214,19 +214,19 @@
       ]
     },
     {
-      "question": "Which LWC decorator exposes a public component property to its parent?",
+      "question": "Which framework joins React in Salesforce Multi-Framework in Winter '27?",
       "options": [
-        "@api",
-        "@invocable",
-        "@track",
-        "@wire"
+        "Angular",
+        "Vue",
+        "Svelte",
+        "jQuery"
       ],
       "correctAnswer": 0,
-      "explanation": "The @api decorator marks a property or method as part of the component’s public interface.",
+      "explanation": "Winter '27 adds Angular, so you can build web apps in Angular or React that run on the Salesforce Platform with its data, security and sharing.",
       "whyWrong": [
-        "@api exposes a property or method publicly.",
-        "@invocable is not the LWC public-property decorator.",
-        "@track is not the decorator for exposing a property to a parent."
+        "Vue was not added in Winter '27.",
+        "Svelte was not added in Winter '27.",
+        "jQuery is a library, not one of the supported frameworks."
       ]
     },
     {

@@ -197,19 +197,19 @@
       ]
     },
     {
-      "question": "A customer wants a refund for an item that has already shipped. What should the agent use?",
+      "question": "A support lead selects several order summaries in a list view and wants one guided screen to cancel them. What does Winter '27 support?",
       "options": [
-        "A Return Order with its line items.",
-        "Delete the Order Item Summary from the order.",
-        "Edit the original Order record.",
-        "Create a Change Order to cancel the shipped item."
+        "Running a separate flow for each record",
+        "A scheduled flow only",
+        "An Apex trigger",
+        "A mass quick action that launches a screen flow with all selected record IDs"
       ],
-      "correctAnswer": 0,
-      "explanation": "A Return Order and its line items record items being sent back after shipment.",
+      "correctAnswer": 3,
+      "explanation": "A mass quick action on a list view can now launch a screen flow that receives every selected record ID.",
       "whyWrong": [
-        "This is the process for a return after shipment.",
-        "Deleting the summary removes history instead of recording a return.",
-        "The original Order records what was submitted and should not be edited to handle a return."
+        "Running one flow per record is the slow way the new action replaces.",
+        "A scheduled flow runs in the background with no screen for the user.",
+        "A trigger needs code and has no guided screen."
       ]
     },
     {

@@ -150,19 +150,19 @@
   ],
   "sampleQuestions": [
     {
-      "question": "Which Health Cloud feature lists the people involved in a patient’s care and their roles?",
+      "question": "A patient wants to give a Service agent a PDF of their insurance card. In Winter '27, what is the default setting for how agents handle uploads?",
       "options": [
-        "Care Team",
-        "An Opportunity Team",
-        "The patient’s household",
-        "A Price Book"
+        "Disabled",
+        "Error",
+        "Managed",
+        "Auto"
       ],
-      "correctAnswer": 0,
-      "explanation": "Care Team is the best fit because the care team lists the people involved in a patient's care, each with their role.",
+      "correctAnswer": 3,
+      "explanation": "Agent upload handling can be set to auto, managed, disabled or error. Auto is the default.",
       "whyWrong": [
-        "An Opportunity Team is not the best choice because opportunity teams are for sales deals.",
-        "The patient’s household is not the best choice because households group people who share finances, not care roles.",
-        "A Price Book is not the best choice because price books hold product prices."
+        "Disabled is an option, but it is not the default.",
+        "Error is an option, but it is not the default.",
+        "Managed is an option, but it is not the default."
       ]
     },
     {

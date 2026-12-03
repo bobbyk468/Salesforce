@@ -276,19 +276,19 @@
       ]
     },
     {
-      "question": "How is the delivered count in an email tracking report calculated?",
+      "question": "With the Winter '27 Marketing Cloud Engagement MCP tools, what can a marketer ask an AI agent to do in plain language?",
       "options": [
-        "Sent minus bounces",
-        "Sent minus unsubscribes",
-        "Audience size before exclusions",
-        "Opens plus clicks"
+        "Change the account's billing plan",
+        "Remove unsubscribe links",
+        "Query a data extension",
+        "Turn off email tracking"
       ],
-      "correctAnswer": 0,
-      "explanation": "Delivered is the number sent minus messages that bounced.",
+      "correctAnswer": 2,
+      "explanation": "The new MCP tools let an AI agent query data extensions, run Automation Studio activities, manage campaigns and get email tracking events.",
       "whyWrong": [
-        "Unsubscribes are tracked separately.",
-        "The audience may be larger than the final sent count.",
-        "Opens and clicks are engagement actions, not deliveries."
+        "Billing plans are not managed by these tools.",
+        "Unsubscribe links are required and cannot be removed.",
+        "The tools can read tracking events; they do not turn tracking off."
       ]
     },
     {

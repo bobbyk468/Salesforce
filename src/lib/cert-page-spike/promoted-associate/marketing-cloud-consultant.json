@@ -226,19 +226,19 @@
       ]
     },
     {
-      "question": "When should a client consider separate Business Units?",
+      "question": "How many new Marketing Cloud Engagement MCP tools did Winter '27 add?",
       "options": [
-        "When two emails use different colors",
-        "When two automations run at different times",
-        "When reports measure different metrics",
-        "Separate units for data boundaries"
+        "4",
+        "10",
+        "100",
+        "40"
       ],
       "correctAnswer": 3,
-      "explanation": "Business Units provide a boundary for users and data, which fits the need to separate brand information.",
+      "explanation": "Winter '27 adds 40 Marketing Cloud Engagement MCP tools for AI agents.",
       "whyWrong": [
-        "Different styling is a content design choice.",
-        "Automation schedules can differ within one unit.",
-        "Reports can use different metrics without separate units."
+        "The release added 40, not 4.",
+        "The release added 40, not 10.",
+        "The release added 40, not 100."
       ]
     },
     {
