@@ -1,15 +1,15 @@
-workstream	site	dr	page	why_it_fits	pitch	status
-warm	planetcert.com	25	ADM-201 Practice Exam: Turn Wrong Answers Into a Pass Plan	Already cites our admin figures	Thank-you + 2027 report for future articles	not contacted
-warm	certificationplanner.com	18	Salesforce Business Analyst Certification Training	Already links our BA page	Same	not contacted
-career-guide	cirrusinsight.com	77	https://www.cirrusinsight.com/blog/salesforce-admin-guide	Lists study resources incl. Focus on Force	Free alternative: admin practice exam + 2027 cost data	not contacted
-career-guide	walkme.com	78	https://www.walkme.com/blog/salesforce-administrator/	Lists study resources incl. Focus on Force	Same	not contacted
-contributed	salesforceben.com	77	Contributor program	Takes contributed articles	Article built on 2027 report data	not started
-nonprofit	salesforce.com/workforce-development		Trailblazer Workforce Partner Directory	Salesforce's own list of workforce partners, many fully free; use it to find each partner's resource page	Source list, not a pitch	to mine
-nonprofit	climbhire.co		Tech-career training, no degree required	Exists (checked 2026-12-03); resource page not yet found	Free practice library for its Salesforce learners	to research
-nonprofit	Talent Stacker		Salesforce Workforce Development Partner (named by Salesforce)	Resource page not yet found	Same	to research
-nonprofit	Merivis		Veteran transition into Salesforce careers (named by Salesforce)	Resource page not yet found	Same	to research
-partner-blog	(to verify)		Salesforce partner/ISV blogs, DR 25-65, with 2027 cert guides	Update guides in Dec-Jan	2027 report stat	to research
-github	github.com/mailtoharshit/awesome-salesforce		PR #104	Open since 2026-11-08, no response; lists closed to outside PRs	None further	stalled
-passed-blogger	dev.to/hailports		https://dev.to/hailports/how-to-pass-your-salesforce-admin-certification-on-the-first-try-4mf4	Admin "pass first try" post; lists study resources	Comment or note offering the free admin practice exam	not contacted
-passed-blogger	dev.to/orgdocdev		https://dev.to/orgdocdev/how-to-pass-your-salesforce-admin-certification-on-the-first-try-12h0	Same topic, different author	Same	not contacted
-profile	crunchbase.com	91	Company profile	Discoverability (nofollow)	Owner creates profile	not started
+workstream	site	dr	page	why_it_fits	pitch	status	contact	link_type	target_page	sent_date	followup_date
+warm	planetcert.com	25	ADM-201 Practice Exam: Turn Wrong Answers Into a Pass Plan	Already cites our admin figures	Thank-you + 2027 report for future articles	not contacted					
+warm	certificationplanner.com	18	Salesforce Business Analyst Certification Training	Already links our BA page	Same	not contacted					
+career-guide	cirrusinsight.com	77	https://www.cirrusinsight.com/blog/salesforce-admin-guide	Lists study resources incl. Focus on Force	Free companion to Focus on Force: admin practice exam + 2027 cost data	not contacted					
+career-guide	walkme.com	78	https://www.walkme.com/blog/salesforce-administrator/	Lists study resources incl. Focus on Force	Free companion to Focus on Force: admin practice exam + 2027 cost data	not contacted					
+contributed	salesforceben.com	77	Contributor program	Takes contributed articles	Article built on 2027 report data	not started					
+nonprofit	salesforce.com/workforce-development		Trailblazer Workforce Partner Directory	Salesforce's own list of workforce partners, many fully free; use it to find each partner's resource page	Source list, not a pitch	to mine					
+nonprofit	climbhire.co		Tech-career training, no degree required	Exists (checked 2026-12-03); resource page not yet found	Free practice library for its Salesforce learners	to research					
+bootcamp	Talent Stacker		For-profit Salesforce career program (a Salesforce Workforce Development Partner)	Resource page not yet found	Free companion to paid prep, not an alternative	to research					
+nonprofit	Merivis		Veteran transition into Salesforce careers (named by Salesforce)	Resource page not yet found	Same	to research					
+partner-blog	(to verify)		Salesforce partner/ISV blogs, DR 25-65, with 2027 cert guides	Update guides in Dec-Jan	2027 report stat	to research					
+github	github.com/mailtoharshit/awesome-salesforce		PR #104	Open since 2026-11-08, no response; lists closed to outside PRs	None further	stalled					
+profile	crunchbase.com	91	Company profile	Discoverability (nofollow)	Owner creates profile	not started					
+passed-blogger	(to find)		Independent "how I passed" blogs and podcast show notes	Each own domain = one new followed referring domain	Free practice library for the cert they passed	to research					
+university	(to find)		Salesforce student clubs, university career-center resource pages	Free study tools fit student budgets; .edu pages	Free alternative to Focus on Force	to research					

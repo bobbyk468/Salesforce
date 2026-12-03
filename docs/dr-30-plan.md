@@ -1,6 +1,7 @@
 # Plan: Ahrefs Domain Rating 2.5 → 30
 
-Started 2026-12-03. Revised the same day after an independent Gemini review.
+Started 2026-12-03. Revised the same day after an independent Gemini review,
+then approved by Gemini with the changes marked "(review 2)".
 Prospects live in `docs/dr-30-prospects.tsv`.
 
 ## Where we are
@@ -35,10 +36,14 @@ Prospects live in `docs/dr-30-prospects.tsv`.
 
 ## Our angle
 
-**The free alternative to Focus on Force.** Free practice questions with
-explanations for 96 certifications, current to Winter '27. That matters most to
-people who send learners to free resources: workforce nonprofits, bootcamps,
-university clubs, and "how I passed" bloggers.
+Free practice questions with explanations for 96 certifications, current to
+Winter '27. Pitch it two ways (review 2):
+
+- **"The free alternative to Focus on Force"** only to nonprofits, university
+  clubs and career centers, whose learners can't pay.
+- **"A free companion to Focus on Force"** to commercial blogs, YouTubers and
+  for-profit bootcamps. Many earn Focus on Force affiliate commissions or sell
+  paid prep; "alternative" reads as a threat to that.
 
 ## Out of bounds
 
@@ -49,7 +54,11 @@ Salesforce" wording visible.
 
 ## Workstreams, in order
 
-1. **Publish the 2027 Salesforce Certification Report** (December 2026), with
+1. **Done 2026-12-03: the 2027 Salesforce Certification Report** is live at
+   `/salesforce-certification-report`. Still to add (review 2): numbers only we
+   have, since Trailhead already publishes fees and pass marks. Year-on-year
+   fee and retirement changes, total cost per role track, and 1–2 embeddable
+   charts. Original brief: published with
    genuinely citable data: 96 certifications, fees and retake costs, Winter '27
    changes, new and retiring credentials (AIforce Foundations), question counts
    and pass marks, with the CSV/JSON download and "Cite this report" block.
@@ -61,10 +70,18 @@ Salesforce" wording visible.
    - Sites that already cite us (planetcert.com, certificationplanner.com):
      warm, not cold.
    - "How I passed [cert]" bloggers, YouTubers, newsletters and podcast show
-     notes.
+     notes, on their own domains. Not dev.to or Medium comments: those are
+     nofollow, and every post there counts as one referring domain (review 2).
+   - University Salesforce student clubs and career-center resource pages
+     (review 2).
+   - Cold pitches to partner blogs lead with one specific fix to their guide:
+     a retired cert, a stale fee, or a missing Winter '27 change, with our
+     report as the source. Not a generic "please add our link" (review 2).
 3. **Contributed articles with original data** for Salesforce blogs that take
    contributors (SalesforceBen and partner blogs). Far likelier than asking to
-   be added to an existing list.
+   be added to an existing list. They want unpublished copy, so pitch the best
+   2027 data angles here first, before syndicating anything from
+   `docs/outreach/articles/` (review 2).
 4. **GitHub**: already tried. PR
    [mailtoharshit/awesome-salesforce#104](https://github.com/mailtoharshit/awesome-salesforce/pull/104)
    has been open since 2026-11-08 with no response, and the November audit
@@ -93,6 +110,15 @@ articles), low-DR guest-blog sites.
   is built on the 2026 report and needs the 2027 figures before it goes out.
 - `docs/outreach/github-pages-repo/`: the dataset repo, regenerated with
   `npm run outreach:directory`.
+
+## Outreach rules (review 2)
+
+- Don't start cold outreach until the prospect list has 40+ verified rows:
+  a real page URL, a named contact, the link type checked (follow or
+  nofollow), and which of our pages it should point to.
+- One follow-up per cold email, 5–7 business days after sending. No more.
+- Log each send in the TSV (`contact`, `sent_date`, `followup_date`,
+  `link_type`, `target_page`).
 
 ## What only the owner can do
 
