@@ -228,6 +228,29 @@ a{color:var(--accent)}
 </section>
 
 <section>
+  <div class="sec-head"><span class="sec-num">9</span><h2>Re-check on 3 December, after the fixes</h2></div>
+  <p><b>Shipped on 3 Dec:</b> "Practice Exam" is back in 66 of 97 cert titles, the release label is Winter '27, the dumps jump link and phrase lists are gone, and the cost page description states the real fees. Every cert page now has a Winter '27 "What's new" block, driven from one table (<code>src/lib/release-changes.ts</code>) of 20 generally available changes, each citing the Salesforce source. 13 practice questions were replaced or updated with Winter '27 facts. Six wrong answer keys were fixed, and the two near-duplicate questions are gone. The three long-standing verifier failures are fixed: all 6,478 checks pass.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Check</th><th>2 Dec</th><th>3 Dec</th><th>Reading</th></tr></thead>
+    <tbody>
+      <tr><td>1. Backlinks (DR / referring domains)</td><td class="n">2.5 / 680</td><td class="n">2.5 / 680</td><td>Unchanged. Only outreach moves this.</td></tr>
+      <tr><td>2. Organic keywords (total / top 3)</td><td class="n">53 / 25</td><td class="n">53 / 24</td><td>Flat. Google hasn't recrawled the new titles yet.</td></tr>
+      <tr><td>3. Site Audit health</td><td class="n">100%, 0 errors</td><td class="n">0 errors</td><td>14 notices, none needing a code fix (below).</td></tr>
+      <tr><td>4. Keyword research (Search Console)</td><td colspan="2">Search Console data lags 2–3 days</td><td>Re-run from 6 December.</td></tr>
+      <tr><td>5. Competitors</td><td colspan="2">Unchanged</td><td>Same set, same DRs.</td></tr>
+    </tbody></table></div>
+  <h3>The 14 Site Audit notices</h3>
+  <ul>
+    <li><b>Title tag changed (110), H1 changed (34), meta description changed (4), SERP title changed (1), page and SERP titles don't match (8):</b> the bundle working as intended. They clear as Google recrawls.</li>
+    <li><b>Changed pages not submitted to IndexNow (174): false positive.</b> Both deploys sent all 175 sitemap URLs to api.indexnow.org with a 200 OK. Ahrefs only counts submissions made through its own IndexNow integration.</li>
+    <li><b>Slow page (7):</b> 1.0–1.3 s to the first byte, because the crawl started minutes after a deploy cleared the Cloudflare cache. Re-measured at 0.4–0.9 s with cache HITs. The response doesn't vary by user agent. Left open on purpose.</li>
+    <li><b>Noindex (2), 3XX (1), HTTP→HTTPS (1), one-inlink non-indexable page (1):</b> the intended utility pages and redirects.</li>
+    <li><b>Pages dropped from top 10 (5), organic traffic dropped (2):</b> the ranking loss this review is about, not a site defect.</li>
+  </ul>
+  <p class="small muted">Next re-run: a new crawl and the Search Console comparison after 6 December, then weekly while the December core update rolls out.</p>
+</section>
+
+<section>
   <h2 style="font-size:1.1rem">What this review couldn't check</h2>
   <ul class="small muted">
     <li>Ahrefs' free public tools (Backlink Checker, Website Authority Checker, Keyword Generator) now require a human-verification check, so the logged-in Ahrefs Webmaster Tools account was used instead.</li>
