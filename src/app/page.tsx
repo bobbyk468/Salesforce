@@ -365,8 +365,8 @@ export default async function Home() {
 
           <p className="mt-4 rounded-xl border border-gray-200 bg-gray-50 p-4 text-gray-800">
             <strong className="font-semibold">Want the figures as data?</strong> The{' '}
-            <Link href="/salesforce-certification-report-2026" className="font-semibold text-salesforce-blue hover:underline">
-              2026 Salesforce Certification Benchmark Report
+            <Link href="/salesforce-certification-report" className="font-semibold text-salesforce-blue hover:underline">
+              2027 Salesforce Certification Benchmark Report
             </Link>{' '}
             totals the exam fees, questions and exam hours for every role track, tracks
             the renames, and publishes the whole table as JSON and CSV under CC BY 4.0 for

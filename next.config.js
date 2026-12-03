@@ -138,6 +138,23 @@ const nextConfig = {
         destination: '/certifications/integration-architect',
         permanent: true,
       },
+      // The benchmark report moved to an evergreen address for its 2027
+      // edition, so links it earns keep counting in later years.
+      {
+        source: '/salesforce-certification-report-2026',
+        destination: '/salesforce-certification-report',
+        permanent: true,
+      },
+      {
+        source: '/datasets/salesforce-certifications-2026.json',
+        destination: '/datasets/salesforce-certifications.json',
+        permanent: true,
+      },
+      {
+        source: '/datasets/salesforce-certifications-2026.csv',
+        destination: '/datasets/salesforce-certifications.csv',
+        permanent: true,
+      },
       {
         source: '/certifications/javascript-developer-1',
         destination: '/certifications/javascript-developer-i',

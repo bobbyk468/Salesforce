@@ -4,8 +4,8 @@ import { useState } from 'react'
 import { Check, Copy } from 'lucide-react'
 
 const SITE = 'https://www.trailblazeprep.com'
-const URL = `${SITE}/salesforce-certification-report-2026`
-const TITLE = '2026 Salesforce Certification Benchmark Report'
+const URL = `${SITE}/salesforce-certification-report`
+const TITLE = '2027 Salesforce Certification Benchmark Report'
 const PUBLISHER = 'Trailblaze Prep'
 
 /**
@@ -37,7 +37,7 @@ export default function CiteReport({ generated }: { generated: string }) {
     {
       key: 'apa',
       label: 'APA',
-      value: `${PUBLISHER}. (2026). ${TITLE}. ${PUBLISHER}. ${URL}`,
+      value: `${PUBLISHER}. (${generated.slice(0, 4)}). ${TITLE}. ${PUBLISHER}. ${URL}`,
     },
   ]
 

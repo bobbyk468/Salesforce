@@ -2,9 +2,10 @@ import { getCertificationGrid, type GridCert } from '@/lib/certification-grid-da
 import { CERT_NAME_ALIASES } from '@/lib/cert-name-aliases'
 import { getCredentialStatus } from '@/lib/credential-status'
 import { EXAM_WEIGHTAGE } from '@/lib/exam-weightage-data'
+import { RELEASE_HIGHLIGHTS, getReleaseHighlights, type ReleaseHighlightId } from '@/lib/release-changes'
 
 /**
- * Figures for the 2026 benchmark report.
+ * Figures for the Salesforce certification benchmark report (2027 edition).
  *
  * Everything here is derived from the same data the certification pages
  * render. Nothing is estimated, rounded up, or carried over from a previous
@@ -244,4 +245,55 @@ export function getNonSalesforceCount(): number {
   return getCertificationGrid()
     .filter((category) => NON_SALESFORCE_TRACKS.has(category.slug))
     .reduce((n, category) => n + category.certs.length, 0)
+}
+
+/* ---------------------------------------------------------------------------
+ * 2027 edition: what changes in the year ahead.
+ * ------------------------------------------------------------------------- */
+
+const UNBOOKABLE = new Set(['retired', 'exam-closed', 'transitioned'])
+
+/** Salesforce credentials whose exam can still be booked. */
+export function getBookableCount(): number {
+  return getSalesforceGrid()
+    .flatMap((c) => c.certs)
+    .filter((cert) => !UNBOOKABLE.has(String(getCredentialStatus(cert.slug)?.kind ?? ''))).length
+}
+
+export type RetiringTrack = { slug: string; name: string; certs: { slug: string; name: string; href: string }[] }
+
+/**
+ * Credentials on Salesforce's 1 February 2027 retirement list, by role track.
+ * Matched on the status label rather than the kind alone, so a credential
+ * closed for any other reason is never counted as part of this list.
+ */
+export function getRetiringFeb2027(): RetiringTrack[] {
+  return getSalesforceGrid()
+    .map((category) => ({
+      slug: category.slug,
+      name: category.name,
+      certs: category.certs
+        .filter((cert) => /February 1, 2027/.test(getCredentialStatus(cert.slug)?.label ?? ''))
+        .map((cert) => ({ slug: cert.slug, name: cert.name, href: cert.href })),
+    }))
+    .filter((track) => track.certs.length > 0)
+    .sort((a, b) => b.certs.length - a.certs.length)
+}
+
+/**
+ * How many bookable exams each Winter '27 change appears on, from the
+ * per-exam "What's new" notes the certification pages show. This is our own
+ * editorial mapping of release features to exams, not a Salesforce figure.
+ */
+export function getReleaseCoverage(): { id: string; title: string; exams: number }[] {
+  const counts = new Map<string, number>()
+  for (const cert of getSalesforceGrid().flatMap((c) => c.certs)) {
+    if (UNBOOKABLE.has(String(getCredentialStatus(cert.slug)?.kind ?? ''))) continue
+    const highlights = getReleaseHighlights(cert.slug)
+    if (highlights.kind !== 'items') continue
+    for (const item of highlights.items) counts.set(item.id, (counts.get(item.id) ?? 0) + 1)
+  }
+  return [...counts.entries()]
+    .map(([id, exams]) => ({ id, title: RELEASE_HIGHLIGHTS[id as ReleaseHighlightId].title, exams }))
+    .sort((a, b) => b.exams - a.exams)
 }

@@ -61,7 +61,7 @@ const html = `<!doctype html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2026 Open Salesforce Certification Directory &amp; Section Weightage Reference</title>
 <meta name="description" content="Every current Salesforce certification with exam fee, duration, question count, pass mark and official section weightings. Open data, CC BY 4.0.">
-<link rel="canonical" href="${SITE}/salesforce-certification-report-2026">
+<link rel="canonical" href="${SITE}/salesforce-certification-report">
 <style>
   :root { --ink:#111827; --muted:#6b7280; --line:#e5e7eb; --accent:#0176d3; --bg:#fff; --card:#f9fafb; }
   @media (prefers-color-scheme: dark) {
@@ -99,9 +99,9 @@ const html = `<!doctype html>
 
   <div class="row">
     <a class="btn" href="${SITE}/">Free practice questions &amp; study guides</a>
-    <a class="btn alt" href="${SITE}/salesforce-certification-report-2026">2026 Benchmark Report</a>
+    <a class="btn alt" href="${SITE}/salesforce-certification-report">2027 Benchmark Report</a>
     <a class="btn alt" href="${SITE}/tools/score-calculator">Exam score calculator</a>
-    <a class="btn alt" href="${SITE}/datasets/salesforce-certifications-2026.csv">Dataset (CSV)</a>
+    <a class="btn alt" href="${SITE}/datasets/salesforce-certifications.csv">Dataset (CSV)</a>
   </div>
 
   <p><strong>An empty cell means Salesforce does not publish that figure</strong> &mdash; it is not a zero.
@@ -117,8 +117,8 @@ ${grid.map((c) => `      <li><a href="#${c.slug}">${esc(c.name)} (${c.certs.leng
 ${sections}
 
   <footer>
-    Data: <a href="${SITE}/datasets/salesforce-certifications-2026.json">JSON</a> &middot;
-    <a href="${SITE}/datasets/salesforce-certifications-2026.csv">CSV</a> &middot;
+    Data: <a href="${SITE}/datasets/salesforce-certifications.json">JSON</a> &middot;
+    <a href="${SITE}/datasets/salesforce-certifications.csv">CSV</a> &middot;
     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
     Compiled by <a href="${SITE}/">Trailblaze Prep</a> from each credential's own Salesforce page.
     Independent; not affiliated with Salesforce. Salesforce, Trailblazer and Trailhead are trademarks of

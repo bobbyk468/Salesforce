@@ -3,7 +3,10 @@ import Link from '@/components/AppLink'
 import LastUpdated from '@/components/LastUpdated'
 import CiteReport from '@/components/CiteReport'
 import {
+  getBookableCount,
   getNonSalesforceCount,
+  getReleaseCoverage,
+  getRetiringFeb2027,
   getRenamedCertifications,
   getReportSummary,
   getStatusChanges,
@@ -13,10 +16,10 @@ import {
 import { getBreadcrumbListJsonLd, getWebPageJsonLd } from '@/lib/schema-data'
 
 const siteUrl = 'https://www.trailblazeprep.com'
-const path = '/salesforce-certification-report-2026'
-const shareTitle = '2026 Salesforce Certification Exam Benchmark Report'
+const path = '/salesforce-certification-report'
+const shareTitle = '2027 Salesforce Certification Exam Benchmark Report'
 const shareDescription =
-  'Compare Salesforce exam costs, durations, and prerequisites using the 2026 benchmark, retirement tracker, and CC BY 4.0 dataset.'
+  'Salesforce exam costs, durations and question counts for 2027, the 24 credentials retiring February 1, 2027, and a free CC BY 4.0 dataset.'
 const shareImage = `${siteUrl}/og?t=${encodeURIComponent(shareTitle)}`
 
 export const metadata: Metadata = {
@@ -66,43 +69,47 @@ export default function BenchmarkReportPage() {
   const spreads = getTrackSpreads().sort((a, b) => b.certifications - a.certifications)
   const nonSalesforce = getNonSalesforceCount()
   const totalRetired = spreads.reduce((n, t) => n + t.retired, 0)
+  const bookable = getBookableCount()
+  const retiring = getRetiringFeb2027()
+  const retiringCount = retiring.reduce((n, t) => n + t.certs.length, 0)
+  const releaseCoverage = getReleaseCoverage().slice(0, 8)
 
   const breadcrumb = [
     { name: 'Home', url: '/' },
-    { name: '2026 Certification Benchmark Report', url: path },
+    { name: '2027 Certification Benchmark Report', url: path },
   ]
 
   const datasetJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Dataset',
-    name: 'Salesforce Certification Dataset 2026',
+    name: 'Salesforce Certification Dataset 2027',
     description: shareDescription,
     url: `${siteUrl}${path}`,
     license: 'https://creativecommons.org/licenses/by/4.0/',
     isAccessibleForFree: true,
     creator: { '@type': 'Organization', name: 'Trailblaze Prep', url: siteUrl },
     distribution: [
-      { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${siteUrl}/datasets/salesforce-certifications-2026.json` },
-      { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${siteUrl}/datasets/salesforce-certifications-2026.csv` },
+      { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${siteUrl}/datasets/salesforce-certifications.json` },
+      { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${siteUrl}/datasets/salesforce-certifications.csv` },
     ],
   }
 
   return (
     <div className="px-4 py-12">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getWebPageJsonLd({ name: '2026 Salesforce Certification Benchmark Report', description: shareDescription, path, breadcrumbItems: breadcrumb })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getWebPageJsonLd({ name: '2027 Salesforce Certification Benchmark Report', description: shareDescription, path, breadcrumbItems: breadcrumb })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getBreadcrumbListJsonLd(breadcrumb)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(datasetJsonLd) }} />
 
       <div className="mx-auto max-w-4xl">
         <h1 className="text-3xl font-bold text-gray-900 md:text-4xl">
-          2026 Salesforce Certification Benchmark Report: Exam Costs, Question Counts &amp; Track Breakdown
+          2027 Salesforce Certification Benchmark Report: Exam Costs, Retirements &amp; Track Breakdown
         </h1>
         <LastUpdated />
         <p className="mt-2 text-lg text-gray-700">
-          This report estimates the exam fees and time for each Salesforce certification
-          track in 2026. It uses published exam details for{' '}
-          {summary.totalCertifications} certifications across {summary.trackCount} role
-          tracks, and free to reuse.
+          This report sets out the exam fees and time for each Salesforce certification
+          track going into 2027, and what changes during the year. It uses published exam
+          details for {summary.totalCertifications} certifications across{' '}
+          {summary.trackCount} role tracks, and it is free to reuse.
         </p>
         <p className="mt-3 text-sm text-gray-600">
           This report covers Salesforce credentials only. Trailblaze Prep also covers{' '}
@@ -114,7 +121,7 @@ export default function BenchmarkReportPage() {
         <dl className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
           {[
             { label: 'Certifications covered', value: summary.totalCertifications.toString(), note: 'Salesforce credentials' },
-            { label: 'Role tracks', value: summary.trackCount.toString(), note: 'all of them' },
+            { label: 'Bookable in 2027', value: bookable.toString(), note: `of ${summary.totalCertifications}; ${retiringCount} retire Feb 1, 2027` },
             { label: 'Combined exam fees', value: money(summary.totalFeeAllTracks), note: `across ${withFee} with a published fee` },
             { label: 'Combined exam time', value: hours(summary.totalMinutesAllTracks), note: `across ${withDuration} with a published duration` },
           ].map((stat) => (
@@ -125,6 +132,95 @@ export default function BenchmarkReportPage() {
             </div>
           ))}
         </dl>
+
+        <h2 className="mt-12 text-2xl font-bold text-gray-900">What changes in 2027</h2>
+        <p className="mt-2 text-gray-700">
+          Going into 2027, <strong>{bookable}</strong> of the {summary.totalCertifications}{' '}
+          Salesforce credentials can still be booked. <strong>{retiringCount}</strong> retire
+          on February 1, 2027. Registration for those closed on July 24, 2026, and August 31,
+          2026 was the last day to sit them, so the retirement changes nothing for new
+          candidates; people who hold one keep it, marked Retired, with no further
+          maintenance. Source:{' '}
+          <a
+            href="https://help.salesforce.com/s/articleView?id=005388958&language=en_US&type=1"
+            target="_blank"
+            rel="nofollow noopener noreferrer"
+            className="font-medium text-salesforce-blue hover:underline"
+          >
+            Salesforce Certification Retirements
+          </a>
+          .
+        </p>
+
+        <h3 className="mt-6 text-lg font-semibold text-gray-900">Retiring February 1, 2027, by role track</h3>
+        <div className="mt-3 overflow-x-auto">
+          <table className="w-full min-w-[560px] border-collapse text-sm">
+            <caption className="sr-only">Salesforce credentials retiring on February 1, 2027, grouped by role track</caption>
+            <thead>
+              <tr className="border-b-2 border-gray-200 text-left">
+                <th scope="col" className="py-2.5 pr-4 font-semibold text-gray-900">Role track</th>
+                <th scope="col" className="py-2.5 pr-4 text-right font-semibold text-gray-900">Retiring</th>
+                <th scope="col" className="py-2.5 font-semibold text-gray-900">Credentials</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-100">
+              {retiring.map((t) => (
+                <tr key={t.slug} className="align-top">
+                  <td className="py-2.5 pr-4 font-medium text-gray-900">{t.name}</td>
+                  <td className="py-2.5 pr-4 text-right text-gray-800">{t.certs.length}</td>
+                  <td className="py-2.5 text-gray-700">
+                    {t.certs.map((c, i) => (
+                      <span key={c.slug}>
+                        {i > 0 && ', '}
+                        <Link href={c.href} className="text-salesforce-blue hover:underline">{c.name}</Link>
+                      </span>
+                    ))}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <h3 className="mt-8 text-lg font-semibold text-gray-900">New for 2027: AIforce Foundations (AI-102)</h3>
+        <p className="mt-2 text-gray-700">
+          The one new Salesforce credential going into 2027. 40 questions in 70 minutes,
+          65% to pass, no prerequisite and no maintenance requirement. The list fee is
+          US$75 with free retakes; Salesforce is offering US$39 for a first attempt
+          registered by March 31, 2027 and sat by April 30, 2027. Appointments start
+          December 21, 2026. See the{' '}
+          <Link href="/certifications/aiforce-foundations" className="font-semibold text-salesforce-blue hover:underline">
+            AIforce Foundations practice questions and exam guide
+          </Link>
+          .
+        </p>
+
+        <h3 className="mt-8 text-lg font-semibold text-gray-900">Winter &apos;27 changes that touch the most exams</h3>
+        <p className="mt-2 text-gray-700">
+          Each certification page lists the Winter &apos;27 features most relevant to its
+          exam. Counting those notes across the {bookable} bookable exams shows where the
+          release reaches furthest. This is our editorial mapping of features to exams,
+          not a Salesforce figure; exam guides change on their own schedule.
+        </p>
+        <div className="mt-3 overflow-x-auto">
+          <table className="w-full min-w-[480px] border-collapse text-sm">
+            <caption className="sr-only">Winter &apos;27 features by number of bookable exams they appear on</caption>
+            <thead>
+              <tr className="border-b-2 border-gray-200 text-left">
+                <th scope="col" className="py-2.5 pr-4 font-semibold text-gray-900">Winter &apos;27 change</th>
+                <th scope="col" className="py-2.5 text-right font-semibold text-gray-900">Exams</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-100">
+              {releaseCoverage.map((r) => (
+                <tr key={r.id}>
+                  <td className="py-2.5 pr-4 text-gray-800">{r.title}</td>
+                  <td className="py-2.5 text-right tabular-nums text-gray-800">{r.exams}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
 
         <h2 className="mt-12 text-2xl font-bold text-gray-900">Cost and time by role track</h2>
         <p className="mt-2 text-gray-700">
@@ -228,7 +324,7 @@ export default function BenchmarkReportPage() {
           <li>Exam fees range from <strong>{money(summary.cheapestFee)}</strong> to <strong>{money(summary.dearestFee)}</strong>.</li>
         </ul>
 
-        <h2 className="mt-12 text-2xl font-bold text-gray-900">2026 rename and retirement tracker</h2>
+        <h2 className="mt-12 text-2xl font-bold text-gray-900">Rename and status tracker</h2>
         <p className="mt-2 text-gray-700">
           Salesforce renamed <strong>{renamed.length}</strong> credentials, and{' '}
           <strong>{statusChanges.length}</strong> have a changed exam status. We list former names as well, so readers can find credentials they know by an older name.
@@ -286,10 +382,10 @@ export default function BenchmarkReportPage() {
           Salesforce does not publish that figure; it does not mean zero.
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
-          <a href="/datasets/salesforce-certifications-2026.json" className="inline-flex min-h-11 items-center rounded-lg bg-salesforce-blue px-5 text-sm font-semibold text-white hover:bg-salesforce-dark">
+          <a href="/datasets/salesforce-certifications.json" className="inline-flex min-h-11 items-center rounded-lg bg-salesforce-blue px-5 text-sm font-semibold text-white hover:bg-salesforce-dark">
             Download JSON
           </a>
-          <a href="/datasets/salesforce-certifications-2026.csv" className="inline-flex min-h-11 items-center rounded-lg border border-gray-300 bg-white px-5 text-sm font-semibold text-gray-800 hover:border-salesforce-blue hover:text-salesforce-blue">
+          <a href="/datasets/salesforce-certifications.csv" className="inline-flex min-h-11 items-center rounded-lg border border-gray-300 bg-white px-5 text-sm font-semibold text-gray-800 hover:border-salesforce-blue hover:text-salesforce-blue">
             Download CSV
           </a>
         </div>
@@ -298,7 +394,9 @@ export default function BenchmarkReportPage() {
 
         <h2 className="mt-12 text-2xl font-bold text-gray-900">Method</h2>
         <p className="mt-2 text-gray-700">
-          We collected figures from each credential&apos;s Salesforce page and checked every URL.
+          This is the 2027 edition; the 2026 edition&apos;s address now redirects here, and
+          the figures update whenever a certification page does. We collected figures from
+          each credential&apos;s Salesforce page and checked every URL.
           That review corrected two errors: the Tableau Architect question count, and the
           Tableau Server Administrator question count and duration. Salesforce did not
           list pass marks on the certification pages we checked, so those figures come

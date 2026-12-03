@@ -141,7 +141,7 @@ const coreSections: { heading: string; blurb: string; pages: { name: string; hre
       { name: 'About', href: '/about' },
       { name: 'Editorial Team', href: '/team' },
       { name: 'Editorial Policy & Exam Data Review', href: '/editorial-policy' },
-      { name: '2026 Certification Benchmark Report', href: '/salesforce-certification-report-2026' },
+      { name: '2027 Certification Benchmark Report', href: '/salesforce-certification-report' },
       { name: 'Contact', href: '/contact' },
       { name: 'Terms of Use', href: '/terms' },
       { name: 'Privacy Policy', href: '/privacy' },

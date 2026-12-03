@@ -80,11 +80,11 @@ async function run() {
     }
   }
 
-  const report = await fetchPage('/salesforce-certification-report-2026');
-  assert(report.status === 200, `/salesforce-certification-report-2026 returns HTTP 200`);
+  const report = await fetchPage('/salesforce-certification-report');
+  assert(report.status === 200, `/salesforce-certification-report returns HTTP 200`);
   const reportText = stripTags(report.html);
   assert(!reportText.includes('600,078,583,258') && !/\$[0-9]{3},[0-9]{3},[0-9]{3}/.test(reportText),
-    `/salesforce-certification-report-2026 fixed string-concatenation fee bug`);
+    `/salesforce-certification-report fixed string-concatenation fee bug`);
 
   const sitemap = await fetchPage('/html-sitemap');
   assert(sitemap.status === 200, `/html-sitemap returns HTTP 200`);

@@ -1,18 +1,11 @@
 workstream	site	dr	page	why_it_fits	pitch	status
-roundup	salesforceben.com	77	https://www.salesforceben.com/ (20 Most Popular Salesforce Admin & Developer Blogs)	Lists salesforcecodex; links to blogs it names	96-cert practice library + benchmark report as a cert-prep resource	not contacted
-roundup	apexhours.com	51	https://www.apexhours.com/salesforce-blogs/	Top Salesforce blogs list; links salesforcecodex and sfdcstop	Same	not contacted
-roundup	cyntexa.com	55	https://cyntexa.com/blog/salesforce-blogs/	Top 20 Salesforce blogs 2026	Same	not contacted
-roundup	academy.asagarwal.com	33	Best Salesforce Blogs to Follow in 2026: 25 Active Picks	Active-picks list, updated yearly	Same	not contacted
-roundup	s2-labs.com	36	https://s2-labs.com/blog/salesforce-admin-and-developer-blogs/	Top 10 admin/dev blogs 2026	Same	not contacted
-roundup	ayaninsights.com	16	Top 10 Salesforce Blogs To Follow In 2025 (guestblogs)	Accepts guest blogs	Guest post or list inclusion	not contacted
-roundup	feedly.com	91	https://feedly.com/i/top/salesforce-blogs	Ranks blogs by followers; needs an RSS feed	Needs an RSS feed first (workstream 3)	blocked: no feed
-career-guide	cirrusinsight.com	77	https://www.cirrusinsight.com/blog/salesforce-admin-guide	Cites Focus on Force as a study resource	Admin practice exam + cost/difficulty data	not contacted
+warm	planetcert.com	25	ADM-201 Practice Exam: Turn Wrong Answers Into a Pass Plan	Already cites our admin figures	Thank-you + 2027 report for future articles	not contacted
+warm	certificationplanner.com	18	Salesforce Business Analyst Certification Training	Already links our BA page	Same	not contacted
+career-guide	cirrusinsight.com	77	https://www.cirrusinsight.com/blog/salesforce-admin-guide	Lists study resources incl. Focus on Force	Free alternative: admin practice exam + 2027 cost data	not contacted
 career-guide	walkme.com	78	https://www.walkme.com/blog/salesforce-administrator/	Lists study resources incl. Focus on Force	Same	not contacted
-career-guide	cmswire.com	84	What You Need To Know About Salesforce Certifications	Cert explainer citing practice tests	Benchmark report stats	not contacted
-career-guide	career.softserveinc.com	73	What does a Salesforce developer do (ES)	Recommends practice exams	PD1 practice exam	not contacted
-career-guide	acetechnologies.com	11	Salesforce Certifications Guide 2025: Cost, Jobs & Salary	Cost guide; its 2025 figures are stale	Current cost table (salesforce-certification-cost)	not contacted
-career-guide	salesforce.com	92	https://www.salesforce.com/workforce-development/higher-education-students/	Lists Focus on Force practice exams	Long shot; free practice resource for students	not contacted
-already-cites	planetcert.com	25	ADM-201 Practice Exam: Turn Wrong Answers Into a Pass Plan	Already cites our admin figures	Thank-you + offer the benchmark report for future articles	not contacted
-already-cites	certificationplanner.com	18	Salesforce Business Analyst Certification Training	Already links our BA page	Same	not contacted
-profile	crunchbase.com	91	Company profile	Focus on Force has one	Create a Trailblaze Prep profile (owner)	not started
-profile	trailhead.salesforce.com	92	Trailblazer Community	sfdcstop is linked from topic pages	Answer cert questions, link a guide only where it answers	not started
+contributed	salesforceben.com	77	Contributor program	Takes contributed articles	Article built on 2027 report data	not started
+nonprofit	(to verify)		Salesforce workforce nonprofits and bootcamps	Link free study resources	Free practice library	to research
+partner-blog	(to verify)		Salesforce partner/ISV blogs, DR 25-65, with 2027 cert guides	Update guides in Dec-Jan	2027 report stat	to research
+github	github.com/mailtoharshit/awesome-salesforce		PR #104	Open since 2026-11-08, no response; lists closed to outside PRs	None further	stalled
+passed-blogger	(to verify)		"How I passed [cert]" posts	Link the practice tests they used	Free practice exam for that cert	to research
+profile	crunchbase.com	91	Company profile	Discoverability (nofollow)	Owner creates profile	not started

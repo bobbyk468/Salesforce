@@ -11,13 +11,13 @@ export const dynamic = 'force-static'
 export function GET() {
   const rows = getDatasetRows()
   const body = {
-    name: 'Salesforce Certification Dataset 2026',
+    name: 'Salesforce Certification Dataset 2027',
     description:
       'Exam fee, duration, scored question count, pass mark and prerequisites for every Salesforce certification covered by Trailblaze Prep.',
     license: 'CC BY 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
-    attribution: 'Trailblaze Prep — https://www.trailblazeprep.com/salesforce-certification-report-2026',
-    source: 'https://www.trailblazeprep.com/salesforce-certification-report-2026',
+    attribution: 'Trailblaze Prep — https://www.trailblazeprep.com/salesforce-certification-report',
+    source: 'https://www.trailblazeprep.com/salesforce-certification-report',
     generated: new Date().toISOString().slice(0, 10),
     recordCount: rows.length,
     fields: {
