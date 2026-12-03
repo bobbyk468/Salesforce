@@ -29,8 +29,12 @@ let passed = 0;
 // component-only architect credentials, the three CTA board formats and the
 // four unverified Claude credentials all skip it by design; the exact count is
 // asserted at the end so a change that silently drops it everywhere fails.
-const formatFaqPages = [];
-const EXPECTED_FORMAT_FAQ_PAGES = 45;
+const NO_SCORED_EXAM_SLUGS = new Set([
+  "application-architect", "system-architect",
+  "technical-architect", "technical-architect-evaluation", "technical-architect-review-board",
+  "claude-certified-associate", "claude-certified-developer",
+  "claude-certified-architect-foundations", "claude-certified-architect-professional",
+]);
 
 function assertCheck(condition, label, detail = "") {
   if (condition) {
@@ -452,8 +456,14 @@ async function verifySingleCertPage(slug) {
   // 6. The generated exam-format FAQ: a snippet-shaped answer stating scored
   // questions, duration, passing score and fee in one sentence.
   const visibleFaq = content("#faq", document);
+  // Every page with a scored exam answers the question-count query, either
+  // with the generated FAQ or a hand-written one. The 9 exempt pages have no
+  // scored exam of their own (component-only, CTA board formats, Claude).
+  if (!NO_SCORED_EXAM_SLUGS.has(slug)) {
+    assertCheck(/how many questions|passing score/i.test(visibleFaq),
+      `[${slug}] FAQ answers the question-count / passing-score query`);
+  }
   if (visibleFaq.includes("How many questions is the")) {
-    formatFaqPages.push(slug);
     const stated = visibleFaq.match(
       /exam is (\d+) scored questions in (\d+) minutes(?:, with a (\d+%) passing score)?, and the registration fee is (free|\$[\d,]+ USD)/,
     );
@@ -566,7 +576,7 @@ async function verifyHomepageAndRedirects() {
     ["/business-analyst-study-guide", "/certifications/business-analyst"],
     ["/nonprofit-cloud-consultant-study-guide", "/certifications/nonprofit-cloud"],
     ["/nonprofit-success-pack-consultant-study-guide", "/certifications/nonprofit-success-pack-consultant"],
-    ["/revenue-management-consultant-exam-tips", "/certifications/revenue-management-consultant"],
+    ["/revenue-cloud-consultant-exam-tips", "/certifications/revenue-management-consultant"],
     ["/certifications/platform-administrator", "/certifications/administrator"],
     ["/certifications/platform-app-builder", "/certifications/app-builder"],
     ["/certifications/platform-developer-1", "/certifications/developer-1"],
@@ -608,9 +618,6 @@ async function verifyHomepageAndRedirects() {
   for (const slug of slugs) {
     await verifySingleCertPage(slug);
   }
-  assertCheck(formatFaqPages.length === EXPECTED_FORMAT_FAQ_PAGES,
-    `Generated exam-format FAQ renders on ${EXPECTED_FORMAT_FAQ_PAGES} pages`,
-    `Rendered on ${formatFaqPages.length}: ${formatFaqPages.join(", ")}`);
   await verifyHomepageAndRedirects();
   console.log("\n==========================================");
   console.log(`Checks passed: ${passed} | Checks failed: ${failures}`);

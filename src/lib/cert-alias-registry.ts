@@ -26,6 +26,12 @@ export interface CertAlias {
   searchAliases?: string[]
   title?: string
   h1?: string
+  /**
+   * A shorter name the <title> may fall back to when no form of the official
+   * name fits in 60 characters with its exam code. Only for names that are
+   * too long on their own; the H1 and body keep the official name.
+   */
+  titleName?: string
 }
 
 /**
@@ -288,6 +294,7 @@ export const CERT_ALIAS_REGISTRY: Record<string, CertAlias> = {
     searchAliases: ['Salesforce Agentforce Field Service and Operations Consultant', 'Salesforce Certified Agentforce Field Service and Operations Consultant', 'Salesforce Certified Field Service Consultant', 'Field Service Lightning Consultant', 'FSL'],
     title: 'Agentforce Field Service Consultant (FS-Con-101) Exam Guide',
     h1: 'Salesforce Certified Agentforce Field Service and Operations Consultant (FS-Con-101) Study Guide',
+    titleName: 'Agentforce Field Service Consultant',
   },
   'experience-cloud': {
     bare: 'Experience Cloud Consultant',
@@ -843,8 +850,9 @@ export function buildCertTitle(options: {
   fullTitle: string
   shortTitle: string
   codes: string[]
+  titleName?: string
 }): string {
-  const { fullTitle, shortTitle, codes } = options
+  const { fullTitle, shortTitle, codes, titleName } = options
 
   // The code a candidate types is usually the short legacy one (PD1,
   // ADM-201), while the code the issuer lists is the long current one
@@ -881,7 +889,7 @@ export function buildCertTitle(options: {
     fullTitle.startsWith('Salesforce ') && !shortTitle.startsWith('Salesforce ')
       ? `Salesforce ${shortTitle}`
       : shortTitle
-  const names = [...new Set([fullTitle, brandedShortTitle, shortTitle, compactShortTitle])]
+  const names = [...new Set([fullTitle, brandedShortTitle, shortTitle, compactShortTitle, ...(titleName ? [titleName] : [])])]
   const bare = names.flatMap((name) => [...codeGroups.map((group) => `${name}${group}`), name])
   // Practice intent first (restored 2026-12-03): the September titles that
   // ranked 5-8 for "salesforce admin practice exam" carried it, and practice

@@ -913,6 +913,7 @@ function getCertMetaTitle(slug: string): string {
       fullTitle: cluster.fullTitle,
       shortTitle: cluster.shortTitle,
       codes: cluster.examCodes,
+      titleName: getCertAlias(slug)?.titleName,
     })
   }
   const registryTitle = getCertAlias(slug)?.title
