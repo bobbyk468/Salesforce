@@ -201,14 +201,19 @@ export const appBuilderCertPageBody: AppBuilderSpikeBody = {
     {
       question:
         'By default, which relationship type deletes detail records when its master is deleted?',
-      options: ['Lookup Relationship', 'Master-Detail Relationship', 'External Lookup', 'Hierarchical Relationship'],
-      correctAnswer: 1,
+      options: [
+        "Lookup Relationship",
+        "Hierarchical Relationship",
+        "External Lookup",
+        "Master-Detail Relationship",
+      ],
+      correctAnswer: 3,
       explanation:
         'Deleting a master record also deletes its related detail records. Lookup relationships normally clear the lookup value or block deletion, though some custom lookup fields can be configured for cascade deletion.',
       whyWrong: [
-        'A lookup usually clears its value or prevents the parent from being deleted. Cascade deletion is an optional setting for eligible custom lookups, not the standard behavior.',
-        'External Lookup links to data outside Salesforce and has no cascade delete behavior on internal records.',
-        'Hierarchical Relationship is a special lookup limited to the User object; it does not cascade delete.',
+        "A lookup usually clears its value or prevents the parent from being deleted. Cascade deletion is an optional setting for eligible custom lookups, not the standard behavior.",
+        "Hierarchical Relationship is a special lookup limited to the User object; it does not cascade delete.",
+        "External Lookup links to data outside Salesforce and has no cascade delete behavior on internal records.",
       ],
     },
     {
@@ -225,14 +230,19 @@ export const appBuilderCertPageBody: AppBuilderSpikeBody = {
     {
       question:
         'A user wants to display different page layouts based on the record type. What should be configured?',
-      options: ['Profile Assignment', 'Page Layout Assignment', 'Record Type Assignment', 'Permission Set'],
-      correctAnswer: 1,
+      options: [
+        "Profile Assignment",
+        "Record Type Assignment",
+        "Page Layout Assignment",
+        "Permission Set",
+      ],
+      correctAnswer: 2,
       explanation:
         'Page Layout Assignment allows you to assign different page layouts to different record types and profiles.',
       whyWrong: [
-        'Profile Assignment alone controls object/field access, not which page layout displays per record type.',
-        'Record Type Assignment controls which record types a profile can use, but the layout itself is set via Page Layout Assignment.',
-        'Permission Set grants additional access, it doesn’t control which page layout is shown for a record type.',
+        "Profile Assignment alone controls object/field access, not which page layout displays per record type.",
+        "Record Type Assignment controls which record types a profile can use, but the layout itself is set via Page Layout Assignment.",
+        "Permission Set grants additional access, it doesn’t control which page layout is shown for a record type.",
       ],
     },
     {
@@ -251,18 +261,18 @@ export const appBuilderCertPageBody: AppBuilderSpikeBody = {
     {
       question: 'Why would you create a Junction Object?',
       options: [
-        'Create a one-to-many relationship',
-        'Create a many-to-many relationship',
-        'Store historical data',
-        'Connect external systems',
+        "Create a one-to-many relationship",
+        "Connect external systems",
+        "Store historical data",
+        "Create a many-to-many relationship",
       ],
-      correctAnswer: 1,
+      correctAnswer: 3,
       explanation:
         'A Junction Object uses two master-detail relationships to connect records in a many-to-many relationship.',
       whyWrong: [
-        'A single master-detail or lookup relationship already handles a one-to-many relationship, no junction object is needed for that.',
-        'Storing historical data is a different concept (e.g., field history tracking), unrelated to junction objects.',
-        'Linking external systems is handled by external objects/integration tools, not a junction object, which connects two internal Salesforce objects.',
+        "A single master-detail or lookup relationship already handles a one-to-many relationship, no junction object is needed for that.",
+        "Linking external systems is handled by external objects/integration tools, not a junction object, which connects two internal Salesforce objects.",
+        "Storing historical data is a different concept (e.g., field history tracking), unrelated to junction objects.",
       ],
     },
     {
@@ -280,44 +290,54 @@ export const appBuilderCertPageBody: AppBuilderSpikeBody = {
     {
       question:
         'Which Lightning App Builder component displays all related lists on a record page?',
-      options: ['Related Lists', 'Related Record', 'Record Detail', 'List View'],
-      correctAnswer: 0,
+      options: [
+        "Record Detail",
+        "Related Record",
+        "Related Lists",
+        "List View",
+      ],
+      correctAnswer: 2,
       explanation:
         'The Related Lists component displays the related lists included on the record page. For example, it can show Contacts or Opportunities on an Account page.',
       whyWrong: [
-        'Related Record shows a single linked record\'s fields, not a list of multiple related child records.',
-        'Record Detail displays the current record\'s own fields, not related child records.',
-        'List View shows a filtered list of records on a tab or app page, not related records embedded within a specific record page.',
+        "Record Detail displays the current record's own fields, not related child records.",
+        "Related Record shows a single linked record's fields, not a list of multiple related child records.",
+        "List View shows a filtered list of records on a tab or app page, not related records embedded within a specific record page.",
       ],
     },
     {
       question:
         'A developer needs a read-only field that calculates a value from other fields. Which type should they choose?',
-      options: ['Formula', 'Auto Number', 'Text', 'Number'],
-      correctAnswer: 0,
+      options: [
+        "Number",
+        "Auto Number",
+        "Text",
+        "Formula",
+      ],
+      correctAnswer: 3,
       explanation:
         'Formula fields automatically calculate values based on other fields, expressions, or functions. They are read-only and recalculate whenever referenced fields change.',
       whyWrong: [
-        'Auto Number generates a sequential unique value on record creation, it doesn’t calculate values from other fields.',
-        'A plain Text field stores manually entered or set text; it has no built-in calculation capability.',
-        'A plain Number field stores a value directly; it can’t automatically derive that value from other fields.',
+        "A plain Number field stores a value directly; it can’t automatically derive that value from other fields.",
+        "Auto Number generates a sequential unique value on record creation, it doesn’t calculate values from other fields.",
+        "A plain Text field stores manually entered or set text; it has no built-in calculation capability.",
       ],
     },
     {
       question: 'Besides page layout assignment, what can Record Types control on the same object?',
       options: [
-        'Field-level security settings',
-        'Different business processes and picklist values',
-        'Record-level access to records',
-        'Automatic record creation',
+        "Field-level security settings",
+        "Record-level access to records",
+        "Different business processes and picklist values",
+        "Automatic record creation",
       ],
-      correctAnswer: 1,
+      correctAnswer: 2,
       explanation:
         'Record Types can provide different business processes and picklist values for the same object. Page layouts can also be assigned by record type and profile.',
       whyWrong: [
-        'Field-level security is controlled with profiles and permission sets, not Record Types.',
-        'Record-level access is controlled with organization-wide defaults, roles, and sharing, not Record Types.',
-        'Automating record creation is handled by Flow or other automation tools, not Record Types.',
+        "Field-level security is controlled with profiles and permission sets, not Record Types.",
+        "Record-level access is controlled with organization-wide defaults, roles, and sharing, not Record Types.",
+        "Automating record creation is handled by Flow or other automation tools, not Record Types.",
       ],
     },
     {
@@ -348,18 +368,18 @@ export const appBuilderCertPageBody: AppBuilderSpikeBody = {
     {
       question: 'Which feature is supported by a master-detail relationship but not a standard lookup relationship?',
       options: [
-        'Lookup supports roll-up summaries, but master-detail does not',
-        'Master-detail supports roll-up summary fields; lookup does not',
-        'There is no difference',
-        'Lookup is only for standard objects',
+        "Lookup supports roll-up summaries, but master-detail does not",
+        "Lookup is only for standard objects",
+        "There is no difference",
+        "Master-detail supports roll-up summary fields; lookup does not",
       ],
-      correctAnswer: 1,
+      correctAnswer: 3,
       explanation:
         "A master-detail relationship supports roll-up summary fields on the master. A standard lookup relationship does not.",
       whyWrong: [
         "This reverses the roll-up summary behavior of these relationship types.",
-        "There is a real, meaningful difference between the two relationship types, this option denies it entirely.",
         "Lookup relationships can be used on both standard and custom objects, they aren't restricted to standard objects only.",
+        "There is a real, meaningful difference between the two relationship types, this option denies it entirely.",
       ],
     },
     {
