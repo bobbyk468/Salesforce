@@ -4,6 +4,7 @@
 // VERIFY_BASE_URL or argv[2] override PORT; the default matches the other two
 // verify scripts, which also target :3100.
 
+import { readFileSync } from "node:fs";
 import { parseDocument, DomUtils } from "htmlparser2";
 import { selectAll, selectOne } from "css-select";
 
@@ -495,8 +496,10 @@ async function verifyHomepageAndRedirects() {
   const homepage = parseDocument(homeHtml);
   const cards = selectAll('section[id^="certification-track-"] li > div', homepage);
   assertCheck(cards.length === 96, "[Homepage] 96 certification cards", `Found ${cards.length}`);
-  assertCheck(selectAll("main time", homepage).some((node) => DomUtils.textContent(node) === "14 November 2026"),
-    "[Homepage] Last updated 14 November 2026");
+  // The visible date must match the git-derived date in public/page-dates.json.
+  const homeModified = JSON.parse(readFileSync(new URL("../public/page-dates.json", import.meta.url), "utf8"))["/"].modified.slice(0, 10);
+  assertCheck(selectAll("main time", homepage).some((node) => node.attribs?.datetime === homeModified),
+    `[Homepage] Last updated ${homeModified}`);
   const retirementCards = cards.filter((card) => /retires Feb 1, 2027/.test(DomUtils.textContent(card)));
   assertCheck(retirementCards.length === 24, "[Homepage] 24 retirement badges",
     `Found ${retirementCards.length}`);
