@@ -34,16 +34,14 @@ function withOrderedTail(
   faqAboveRelated: boolean,
 ) {
   if (sections.length === 0) return sections
-  const dumps = sections.find((s) => s.id === 'practice-vs-dumps') ?? {
-    id: 'practice-vs-dumps',
-    title: 'Practice vs Dumps',
-  }
   const faq = sections.find((s) => s.id === 'faq')
   const related = sections.find((s) => s.id === 'related-certs')
   const head = sections.filter(
     (s) => !['practice-vs-dumps', 'faq', 'related-certs'].includes(s.id),
   )
-  const pair = [dumps, ...(faq ? [faq] : [])]
+  // The dumps section has no jump link (removed 2026-12-03): the page should
+  // not advertise itself for "dumps" queries in its navigation or sitelinks.
+  const pair = faq ? [faq] : []
   return faqAboveRelated
     ? [...head, ...pair, ...(related ? [related] : [])]
     : [...head, ...(related ? [related] : []), ...pair]

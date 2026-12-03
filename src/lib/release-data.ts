@@ -3,8 +3,8 @@
  * Update when a new release is generally available and exam outlines align.
  */
 
-export const RELEASE_CURRENT = "Summer '26"
-export const RELEASE_PREVIOUS = "Spring '26"
+export const RELEASE_CURRENT = "Winter '27"
+export const RELEASE_PREVIOUS = "Summer '26"
 
 /** Calendar year of the current release, used in page titles and content. Update alongside RELEASE_CURRENT. */
 export const RELEASE_YEAR = '2026'

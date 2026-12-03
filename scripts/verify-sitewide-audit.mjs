@@ -64,13 +64,11 @@ async function run() {
     const title = (page.html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '').trim();
     assert(title.length <= 60 && !/Study Guide|Study Notes|Questions/i.test(title), `${cert.path} <title> is <= 60 chars with no filler words ("${title}")`);
     const text = stripTags(page.html).toLowerCase();
-    const required = [
-      cert.full, `${cert.full} dumps`, `${cert.full} questions`,
-      `${cert.short} dumps`, `${cert.short} questions`,
-      ...cert.codes.flatMap((c) => [`${c} dumps`, `${c} questions`]),
-    ];
-    for (const phrase of required) {
-      assert(text.includes(phrase), `${cert.path} contains exact phrase: "${phrase}"`);
+    // The "<name> dumps" / "<name> questions" phrase lists were removed on
+    // 2026-12-03; pages no longer target dumps queries.
+    assert(text.includes(cert.full), `${cert.path} contains exact phrase: "${cert.full}"`);
+    for (const phrase of [`${cert.short} dumps`, ...cert.codes.map((c) => `${c} dumps`)]) {
+      assert(!text.includes(phrase), `${cert.path} does not list the phrase: "${phrase}"`);
     }
     assert(!text.includes('seles map'), `${cert.path} has no garbled OCR text ("seles map")`);
     assert(!text.includes('not been independently verified'), `${cert.path} has no unverified repository disclaimer`);

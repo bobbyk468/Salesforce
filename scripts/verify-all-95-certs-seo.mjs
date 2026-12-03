@@ -152,7 +152,7 @@ const PAGE_SPECS = {
   "mulesoft-integration-foundations": { title: ["MuleSoft Integration Foundations", "Mule-101"], must: ["Mule-101", "70%", "$75", "20%", "18%"], forbid: ["Integration Concepts and Anypoint Platform are 70%", "$200 fee"] },
 
   // Track 2: Administrator (#5 - #12)
-  "administrator": { title: ["Salesforce Certified Platform Administrator", "ADM-201"], must: ["Plat-Admn-201", "ADM-201", "68%", "Pearson VUE", "Trailhead Academy"], forbid: ["Webassessor/Kryterion"] },
+  "administrator": { title: ["Salesforce Platform Administrator", "ADM-201", "Practice Exam"], must: ["Plat-Admn-201", "ADM-201", "68%", "Pearson VUE", "Trailhead Academy"], forbid: ["Webassessor/Kryterion"] },
   "advanced-administrator": { title: ["Platform Administrator II", "ADM-211"], must: ["Plat-Admn-301", "ADM-211", "65%", "Security and Access", "Process Automation"], forbid: ["Security and Organization Setup are heavily weighted"] },
   "app-builder": { title: ["Platform App Builder", "DEV-402"], must: ["Plat-Admn-202", "DEV-402", "73%", "32%", "Agentforce", "three times a year"], forbid: ["once a year on Trailhead"] },
   "agentforce-specialist": { title: ["Agentforce Specialist", "AI-201"], must: ["AI-201", "Agent Force Specialist", "72%", "35%", "Agent Script", "Model Context Protocol", "Agent-to-Agent"], forbid: ["3-Week Agentforce Specialist Study Plan"] },
@@ -344,8 +344,6 @@ async function verifySingleCertPage(slug) {
   const vendor = cluster.vendor.toLowerCase();
   assertCheck(lowerHtml.includes(`${bare} certification`), `[${slug}] Includes "${cluster.bare} certification"`);
   assertCheck(lowerHtml.includes(`${vendor} ${bare}`), `[${slug}] Includes "${cluster.vendor} ${cluster.bare}"`);
-  assertCheck(lowerHtml.includes(`${bare} dumps`), `[${slug}] Includes "${cluster.bare} dumps"`);
-  assertCheck(lowerHtml.includes(`${vendor} ${bare} dumps`), `[${slug}] Includes "${cluster.vendor} ${cluster.bare} dumps"`);
   for (const alias of cluster.aliases) {
     assertCheck(lowerHtml.includes(alias.toLowerCase()), `[${slug}] Includes alias "${alias}"`);
   }
@@ -354,20 +352,19 @@ async function verifySingleCertPage(slug) {
   assertCheck(Boolean(dumpsSection), `[${slug}] Renders the practice-vs-dumps section`);
   if (dumpsSection) {
     const sectionText = DomUtils.textContent(dumpsSection).replace(/\s+/g, " ").toLowerCase();
-    assertCheck(sectionText.includes(`${bare} dumps`), `[${slug}] Dumps section names "${cluster.bare} dumps"`);
-    assertCheck(sectionText.includes(`${vendor} ${bare} dumps`), `[${slug}] Dumps section names "${cluster.vendor} ${cluster.bare} dumps"`);
+    assertCheck(!sectionText.includes(`${bare} dumps`), `[${slug}] Dumps section does not list "${cluster.bare} dumps" phrasings`);
     assertCheck(selectAll("tbody tr", dumpsSection).length >= 4, `[${slug}] Dumps comparison table has 4+ rows`);
     assertCheck(/code of conduct/i.test(DomUtils.textContent(selectOne("h2", dumpsSection) ?? dumpsSection)),
       `[${slug}] Dumps section H2 cites the exam code of conduct`);
   }
   const faqSectionText = content("#faq", document).toLowerCase();
-  assertCheck(faqSectionText.includes(`instead of ${bare} dumps`), `[${slug}] Visible FAQ answers the dumps question`);
+  assertCheck(faqSectionText.includes(`instead of exam dumps`), `[${slug}] Visible FAQ answers the dumps question`);
   const faqSchema = selectAll('script[type="application/ld+json"]', document)
     .map((node) => DomUtils.textContent(node))
     .filter((text) => text.includes('"FAQPage"'))
     .join(" ")
     .toLowerCase();
-  assertCheck(faqSchema.includes(`instead of ${bare} dumps`), `[${slug}] FAQPage JSON-LD carries the dumps question`);
+  assertCheck(faqSchema.includes(`instead of exam dumps`), `[${slug}] FAQPage JSON-LD carries the dumps question`);
   // Naming-variant disambiguation lead near the top of the page.
   const namingLead = content("[data-cert-naming-lead]", document).toLowerCase();
   assertCheck(namingLead.includes(`${vendor} ${bare} certification`),
@@ -382,12 +379,11 @@ async function verifySingleCertPage(slug) {
   assertCheck(h1Index !== -1 && leadIndex > h1Index && leadIndex - h1Index < MAX_GAP,
     `[${slug}] Naming lead sits directly under the H1`,
     `h1 at ${h1Index}, lead at ${leadIndex}, gap ${leadIndex - h1Index} (max ${MAX_GAP})`);
-  // Jump link for the dumps section, so it can earn a SERP sitelink and
-  // readers can reach it from the table of contents.
+  // No jump link for the dumps section (removed 2026-12-03).
   const tocLinks = selectAll('nav[aria-label="Table of contents"] a[href^="#"]', document)
     .map((a) => a.attribs.href.slice(1));
-  assertCheck(tocLinks.includes("practice-vs-dumps"),
-    `[${slug}] Table of contents links to #practice-vs-dumps`);
+  assertCheck(!tocLinks.includes("practice-vs-dumps"),
+    `[${slug}] Table of contents has no #practice-vs-dumps link`);
   // The table of contents must list sections in the order the page renders
   // them, or the scroll-spy highlights the wrong entry. CertTableOfContents
   // picks its tail order from a proxy (whether the page has a FAQ entry); this
@@ -408,9 +404,9 @@ async function verifySingleCertPage(slug) {
     `[${slug}] Renders the shared disambiguation intro`);
   assertCheck(!textOnly.includes("New to this track? Our"),
     `[${slug}] No generic "New to this track?" banner`);
-  assertCheck(textOnly.includes("Official Exam Code of Conduct: Practice Questions vs. Unofficial"),
+  assertCheck(textOnly.includes("Official Exam Code of Conduct: Practice Questions vs. Exam Dumps"),
     `[${slug}] Renders the dumps code-of-conduct section`);
-  assertCheck(textOnly.includes("Why should I use practice questions instead of"),
+  assertCheck(textOnly.includes("practice questions instead of exam dumps?"),
     `[${slug}] Renders the dumps FAQ question`);
   const headings = selectAll("main h2, main h3", document)
     .map((h) => DomUtils.textContent(h).replace(/\s+/g, " ").trim().toLowerCase())

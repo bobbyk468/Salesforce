@@ -11,7 +11,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.trailblazeprep.
 
 const pageTitle = `Salesforce Cert Cost (${RELEASE_CURRENT}): Exam Fees & Retake Prices`
 const ogImageUrl = `${siteUrl}/og?t=${encodeURIComponent(pageTitle)}`
-const pageDescription = `Salesforce exam fees for ${RELEASE_CURRENT}: compare typical prices, architect and AP fees, retakes, and available exam bundles.`
+const pageDescription = `Salesforce exam fees: $200 for most certs ($100 retake), $250 Tableau, $400 architect, $150 AP, $75 Foundations, $6,000 CTA.`
 
 export const metadata: Metadata = {
   title: { absolute: pageTitle },

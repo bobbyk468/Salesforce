@@ -333,28 +333,19 @@ export function listNames(names: string[]): string {
 export function getDumpsFaqItem(slug: string): { question: string; answer: string } | undefined {
   const cluster = getCertKeywordCluster(slug)
   if (!cluster) return undefined
-  const { shortTitle, fullTitle, examCodes, vendor, searchedName } = cluster
+  const { shortTitle, vendor } = cluster
   const issuer = vendor === 'Anthropic' ? 'Anthropic' : 'Salesforce'
-  // Both halves of the query cluster, named once each: "<name> dumps" and
-  // "<name> questions", for the short name, the full official credential name
-  // and every active and legacy exam code.
-  const codeDumps = examCodes.map((code) => `${code} dumps`)
-  const codeQuestions = examCodes.map((code) => `${code} questions`)
-  const dumpList = listNames([
-    ...new Set([`${searchedName} dumps`, `${shortTitle} dumps`, `${fullTitle} dumps`, ...codeDumps]),
-  ])
-  const questionList = listNames([
-    ...new Set([`${shortTitle} questions`, `${fullTitle} questions`, ...codeQuestions]),
-  ])
+  // Plain wording since 2026-12-03. The answer used to list every
+  // "<name> dumps" phrasing to rank for those queries; they brought almost no
+  // clicks and put the page in a braindump neighbourhood.
   return {
-    question: `Why should I use practice questions instead of ${searchedName} dumps or ${fullTitle} dumps?`,
+    question: `Why use ${shortTitle} practice questions instead of exam dumps?`,
     answer:
-      `Searches for ${dumpList} lead to recalled exam content. Using it violates the ` +
-      `certification non-disclosure agreement (NDA) you accept with ${issuer} when you register, and ` +
-      `can result in permanent credential revocation; braindumps also carry outdated answers from ` +
-      `older release cycles. Searches for ${questionList} are a different thing entirely, and they ` +
-      `are what this page answers: original, scenario-based items written from the published exam ` +
-      `outline, each with a worked explanation, which is what prepares you for the live proctored ` +
+      `Exam dumps are recalled live exam content. Using them violates the certification ` +
+      `non-disclosure agreement (NDA) you accept with ${issuer} when you register, and can lead to ` +
+      `permanent credential revocation. Dumps also carry stale answers from older release cycles. ` +
+      `The questions on this page are original, scenario-based items written from the published ` +
+      `exam outline, each with a worked explanation, which prepares you for the live proctored ` +
       `exam safely.`,
   }
 }

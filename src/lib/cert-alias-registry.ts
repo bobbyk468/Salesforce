@@ -35,6 +35,9 @@ export interface CertAlias {
  */
 export const MAX_CERT_TITLE_LENGTH = 60
 
+/** Search-intent suffix every cert <title> carries when it fits. */
+export const PRACTICE_TITLE_SUFFIX = 'Practice Exam'
+
 export const CERT_ALIAS_REGISTRY: Record<string, CertAlias> = {
   // Associate and Foundations
   'platform-foundations': {
@@ -871,8 +874,20 @@ export function buildCertTitle(options: {
     .replace(/\s{2,}/g, ' ')
     .trim()
 
-  const names = [...new Set([fullTitle, shortTitle, compactShortTitle])]
-  const candidates = names.flatMap((name) => [...codeGroups.map((group) => `${name}${group}`), name])
+  // "Salesforce Platform Administrator" sits between the full official name
+  // (usually too long once "Practice Exam" is added) and the bare name, so the
+  // brand word candidates search with survives where it can.
+  const brandedShortTitle =
+    fullTitle.startsWith('Salesforce ') && !shortTitle.startsWith('Salesforce ')
+      ? `Salesforce ${shortTitle}`
+      : shortTitle
+  const names = [...new Set([fullTitle, brandedShortTitle, shortTitle, compactShortTitle])]
+  const bare = names.flatMap((name) => [...codeGroups.map((group) => `${name}${group}`), name])
+  // Practice intent first (restored 2026-12-03): the September titles that
+  // ranked 5-8 for "salesforce admin practice exam" carried it, and practice
+  // queries lost 88% of their clicks after it was removed. A title falls back
+  // to the bare form only when "Practice Exam" will not fit in 60 characters.
+  const candidates = [...bare.map((title) => `${title} ${PRACTICE_TITLE_SUFFIX}`), ...bare]
   const fits = candidates.filter((title) => title.length <= MAX_CERT_TITLE_LENGTH)
 
   // `shortTitle` has to be present: where the issuer puts "Certified" inside

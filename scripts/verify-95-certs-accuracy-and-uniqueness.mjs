@@ -781,16 +781,10 @@ async function run() {
 
     if (res.status !== 200) pageErrors.push(`HTTP ${res.status}`);
 
-    const phrases = [
-      cert.full.toLowerCase(),
-      `${cert.full.toLowerCase()} dumps`,
-      `${cert.full.toLowerCase()} questions`,
-      `${cert.short.toLowerCase()} dumps`,
-      `${cert.short.toLowerCase()} questions`,
-      ...cert.codes.flatMap((c) => [`${c.toLowerCase()} dumps`, `${c.toLowerCase()} questions`]),
-    ];
-    for (const p of phrases) {
-      if (!text.includes(p)) pageErrors.push(`Missing phrase: "${p}"`);
+    if (!text.includes(cert.full.toLowerCase())) pageErrors.push(`Missing phrase: "${cert.full.toLowerCase()}"`);
+    // "<name> dumps" phrase lists were removed on 2026-12-03.
+    for (const p of [`${cert.short.toLowerCase()} dumps`, ...cert.codes.map((c) => `${c.toLowerCase()} dumps`)]) {
+      if (text.includes(p)) pageErrors.push(`Still lists dumps phrase: "${p}"`);
     }
 
     // No placeholder or self-referential exam code in the Quick Facts table.
