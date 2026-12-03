@@ -10,6 +10,7 @@ import { getRoleSlugForCert, getCategoryBySlug } from '@/lib/certifications-data
 import { getArticleJsonLd, getFaqPageJsonLd, getLearningResourceJsonLd } from '@/lib/schema-data'
 import { getCertKeywordCluster, getDumpsFaqItem } from '@/lib/cert-keyword-clusters'
 import CertDumpsComparison from '@/components/CertDumpsComparison'
+import CertReleaseHighlights from '@/components/CertReleaseHighlights'
 
 /** Schema and visible FAQ use the same slice. */
 const VISIBLE_FAQ_COUNT = 5
@@ -130,6 +131,7 @@ export function CertPageFaq({ slug, certTitle }: CertPageSeoProps) {
 
   return (
     <>
+    <CertReleaseHighlights slug={slug} />
     <CertDumpsComparison slug={slug} />
     <section id="faq" className="mt-12 rounded-xl border border-gray-100 bg-gray-50/50 p-6 scroll-mt-24" aria-labelledby="cert-faq-heading">
       <h2 id="cert-faq-heading" className="text-xl font-bold text-gray-900 mb-4">

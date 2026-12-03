@@ -452,19 +452,19 @@
       ]
     },
     {
-      "question": "Agents should answer phone calls inside Salesforce and see the caller's record appear. A third-party phone system is already in place. What should the consultant consider?",
+      "question": "The same legal disclaimer appears in hundreds of Knowledge articles. In Winter '27, how can the team update it in one place?",
       "options": [
-        "Web-to-Case forms that capture each caller's phone details",
-        "Email-to-Case with a dedicated routing address",
-        "A Knowledge data category for phone questions",
-        "Open CTI to connect the phone system to Salesforce"
+        "Add it to each article as a Knowledge Block",
+        "Put the disclaimer in a data category",
+        "Create a new article version for each article",
+        "Use a macro to paste the disclaimer"
       ],
-      "correctAnswer": 3,
-      "explanation": "Open CTI lets a third-party telephony system work inside Salesforce, including a softphone and screen pops for the caller's record.",
+      "correctAnswer": 0,
+      "explanation": "Knowledge Blocks hold reusable, read-only content. Add the block to many articles, and when it changes you update it once.",
       "whyWrong": [
-        "Web-to-Case handles website forms, not phone calls.",
-        "Email-to-Case handles email, not phone calls.",
-        "Data categories classify articles; they do not connect a phone system."
+        "Data categories group articles. They do not hold shared text.",
+        "New versions for every article is the manual work Knowledge Blocks remove.",
+        "A macro pastes text once. Later changes still need every article edited."
       ]
     }
   ]

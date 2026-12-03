@@ -213,19 +213,19 @@
     ]
   },
   {
-    "question": "A release manager wants to validate a change set in production ahead of the scheduled release. What should the manager do?",
+    "question": "A record-triggered flow sometimes fails with UNABLE_TO_LOCK_ROW because two processes update the same record at once. What happens in Winter '27 when the flow hits this error as its transaction starts?",
     "options": [
-      "Activate the new components in production first",
-      "Refresh the source sandbox after uploading it",
-      "Deploy it during a peak production window",
-      "Run the target validation before deployment"
+      "The flow switches to system context",
+      "The admin must add a Pause element",
+      "The flow waits 10 seconds and tries again on its own",
+      "The other process is cancelled"
     ],
-    "correctAnswer": 3,
-    "explanation": "Validation checks metadata and applicable tests in the target without deploying the change set.",
+    "correctAnswer": 2,
+    "explanation": "Flows now retry automatically when they hit a record lock error during transaction start. The flow waits 10 seconds so the lock can be released.",
     "whyWrong": [
-      "Activation would change production without a validation pass.",
-      "A sandbox refresh does not validate metadata against production.",
-      "A production deployment applies changes rather than performing a validation-only run."
+      "Run context controls permissions, not record locks.",
+      "No extra element is needed. The retry is automatic.",
+      "Salesforce does not cancel the other process."
     ]
   },
   {

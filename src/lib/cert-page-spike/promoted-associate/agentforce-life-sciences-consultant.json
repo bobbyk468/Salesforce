@@ -333,7 +333,7 @@
         "Check Lightning page and field visibility",
         "Review API version and integration settings"
       ],
-      "correctAnswer": 2,
+      "correctAnswer": 1,
       "explanation": "Territory assignments and sharing rules determine whether the rep can see those records.",
       "whyWrong": [
         "Storage limits do not control record visibility.",

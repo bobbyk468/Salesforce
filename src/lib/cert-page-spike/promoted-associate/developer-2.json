@@ -332,18 +332,18 @@
       ]
     },
     {
-      "question": "Which heap-size limits apply to Apex?",
+      "question": "In Winter '27, what are the Apex heap size limits?",
       "options": [
-        "1 MB",
-        "6 MB for synchronous Apex, with no separate asynchronous limit",
-        "There is no heap limit",
-        "About 6 MB for synchronous and 12 MB for asynchronous Apex"
+        "6 MB for synchronous and 12 MB for asynchronous Apex",
+        "10 MB for synchronous and 25 MB for asynchronous Apex",
+        "1 MB for all Apex",
+        "There is no heap limit"
       ],
-      "correctAnswer": 3,
-      "explanation": "Apex has a heap limit of about 6 MB for synchronous code and 12 MB for asynchronous code.",
+      "correctAnswer": 1,
+      "explanation": "Winter '27 raised the heap limit from 6 MB to 10 MB for synchronous Apex and from 12 MB to 25 MB for asynchronous Apex.",
       "whyWrong": [
-        "1 MB is below the synchronous heap limit.",
-        "6 MB is the synchronous limit; asynchronous Apex has a higher limit.",
+        "6 MB and 12 MB were the limits before Winter '27.",
+        "1 MB is far below either limit.",
         "Salesforce enforces heap limits to protect the shared platform."
       ]
     },
@@ -444,19 +444,19 @@
       ]
     },
     {
-      "question": "A scheduled calculation must be tested without depending on the current date. How should the date be supplied?",
+      "question": "From December 1, 2026, which user permission does a user need to log in with the SOAP API login() call?",
       "options": [
-        "Fetch the date from the running user",
-        "Read the date from a global constant",
-        "Pass a date into the calculation",
-        "Read the date in every helper method"
+        "Modify All Data",
+        "Use Any API Auth",
+        "Author Apex",
+        "View Setup and Configuration"
       ],
-      "correctAnswer": 0,
-      "explanation": "Passing the date lets production use its clock while tests exercise a fixed date and boundary cases.",
+      "correctAnswer": 1,
+      "explanation": "Starting December 1, 2026, every user who authenticates with SOAP API login() needs the Use Any API Auth user permission. Users without it get an error.",
       "whyWrong": [
-        "The running user does not make time deterministic.",
-        "A global fixed date would affect production behavior.",
-        "Each helper still depends on a changing clock."
+        "Modify All Data is about data access, not API login.",
+        "Author Apex lets a user write Apex. It does not control SOAP login.",
+        "View Setup and Configuration does not control API authentication."
       ]
     },
     {
@@ -483,7 +483,7 @@
         "Make the interface methods static",
         "Add a test flag to the implementation"
       ],
-      "correctAnswer": 2,
+      "correctAnswer": 1,
       "explanation": "Inject either implementation through the interface and replace it with a test double when isolating callers.",
       "whyWrong": [
         "Static methods do not give each consumer a configurable instance.",

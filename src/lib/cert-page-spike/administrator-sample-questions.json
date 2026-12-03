@@ -1,19 +1,20 @@
 [
   {
-    "question": "A sales manager wants to know which reps logged the most calls this month. Which report type should they use?",
+    "question": "A Create Records element in a flow is missing a required field. In Winter '27, when does Flow Builder catch this?",
     "options": [
-      "Tasks and Events",
-      "Activities with Accounts",
-      "Accounts with Activities",
-      "Activity History"
+      "Only when a user runs the flow and it fails",
+      "When the admin saves the flow",
+      "When the flow is deleted",
+      "Never. The admin must test every path"
     ],
-    "correctAnswer": 0,
-    "explanation": "Use Tasks and Events. It pulls calls, meetings, and tasks for everyone in the org, so the manager can see call counts by rep.",
+    "correctAnswer": 1,
+    "explanation": "Flow Builder now flags a Create Records element with an unmapped required field when you save, so the error never reaches users at runtime.",
     "whyWrong": [
-      "Activities with Accounts and Accounts with Activities are about account-level activity, not calls per rep.",
-      "Activity History is just a list on a record page. It isn't a report type you can build this report from."
+      "Runtime failure is what happened before Winter '27.",
+      "Deleting a flow does not check its elements.",
+      "Testing is still good practice, but Flow Builder now catches this case on save."
     ],
-    "examDomain": "Data and Analytics Management"
+    "examDomain": "Automation"
   },
   {
     "question": "With standard field history tracking, how many fields can an administrator track per object?",
@@ -150,21 +151,21 @@
     "examDomain": "Service and Support Applications"
   },
   {
-    "question": "Which records provide the product catalog and pricing that can be added to an opportunity?",
+    "question": "A record page needs to offer three different approval processes, and the submitter should pick the right one. What does Winter '27 let the admin use?",
     "options": [
-      "Lead",
-      "Campaign",
-      "Opportunity",
-      "Product and Price Book"
+      "A separate record page for each approval process",
+      "The Request Approvals component, which can offer up to 10 autolaunched flow approval processes",
+      "A validation rule that picks the process",
+      "A report that lists the approval processes"
     ],
-    "correctAnswer": 3,
-    "explanation": "Products define what the company sells. Price books and their entries set the prices you can actually use on an opportunity.",
+    "correctAnswer": 1,
+    "explanation": "In Winter '27 the Request Approvals component supports up to 10 autolaunched flow approval processes on one record page. The submitter sees the options and picks one.",
     "whyWrong": [
-      "Leads matter earlier in the sales process, but they don't carry product or price book data.",
-      "Campaigns track marketing activity. You don't need one to add products and pricing to an opportunity.",
-      "Opportunities are where products and price books get used, but they aren't the source of the product data itself."
+      "Separate record pages are the old workaround that this change removes.",
+      "Validation rules check data. They do not choose an approval process.",
+      "A report shows data. It cannot submit a record for approval."
     ],
-    "examDomain": "Sales and Marketing Applications"
+    "examDomain": "Automation"
   },
   {
     "question": "Which report format groups data by both rows and columns, with subtotals where they meet?",

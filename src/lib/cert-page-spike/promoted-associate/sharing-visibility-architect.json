@@ -394,19 +394,19 @@
       ]
     },
     {
-      "question": "An auditor asks why a user can open one Account. Where should the admin check first?",
+      "question": "A sharing design relies on manual shares, but they disappear whenever a record's owner changes. What does Winter '27 add?",
       "options": [
-        "The Sharing details on that Account",
-        "A report showing the user’s profile",
-        "Every sharing rule exported for the org",
-        "The user’s login history"
+        "An org-level choice to keep manual shares when the owner changes",
+        "Automatic conversion of manual shares into sharing rules",
+        "A block on owner changes while manual shares exist",
+        "Manual shares that follow the new owner's role"
       ],
       "correctAnswer": 0,
-      "explanation": "The record’s Sharing view shows who has access and the reason, such as a rule, team, or ownership.",
+      "explanation": "Salesforce used to delete every manual share when a record's owner changed. In Winter '27, admins can choose at the org level to keep them.",
       "whyWrong": [
-        "A profile report shows object permissions, not why this record is visible.",
-        "Reading every rule is slow and may miss teams and manual shares.",
-        "Login history does not explain record access."
+        "Manual shares are not converted into sharing rules.",
+        "Owner changes are not blocked.",
+        "Manual shares do not move to the new owner's role."
       ]
     }
   ]

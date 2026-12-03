@@ -221,12 +221,12 @@
         "Service Cloud Voice",
         "A dashboard"
       ],
-      "correctAnswer": 3,
+      "correctAnswer": 2,
       "explanation": "Service Cloud Voice brings calls into the Service Console with customer information and transcription.",
       "whyWrong": [
         "Email-to-Case handles email messages.",
         "Web-to-Lead captures leads from a website form.",
-        ""
+        "A dashboard summarizes data. It does not connect calls or show a live transcript."
       ]
     },
     {

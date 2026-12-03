@@ -442,14 +442,19 @@ export const appBuilderCertPageBody: AppBuilderSpikeBody = {
       ],
     },
     {
-      question: "A team needs to import 200,000 Account records from a CSV file using a repeatable, schedulable process. Which tool fits?",
-      options: ["Data Loader", "Import Wizard", "Report Builder", "Schema Builder"],
-      correctAnswer: 0,
-      explanation: "Data Loader handles bulk operations on any object, has no 50,000-record cap, and can run from the command line, which supports scheduling.",
+      question: "Users want to select 10 records in a list view and update them all through one screen flow. What does Winter '27 let the app builder set up?",
+      options: [
+        "A record-triggered flow on each record",
+        "A mass quick action on the list view that launches the screen flow",
+        "A Lightning record page for each record",
+        "A scheduled flow that runs every night"
+      ],
+      correctAnswer: 1,
+      explanation: "In Winter '27, a mass quick action on a list view or related list can launch a screen flow. The flow receives the IDs of every selected record.",
       whyWrong: [
-        "Import Wizard supports standard objects and some custom objects but caps out at 50,000 records and has no command-line or scheduling option.",
-        "Report Builder creates and filters reports, it doesn't import data.",
-        "Schema Builder visualizes and edits the data model, it isn't a data-loading tool."
+        "A record-triggered flow runs when a record changes. Users cannot launch it on selected records.",
+        "Record pages show one record at a time.",
+        "A scheduled flow runs on a timer, not on the records a user picks."
       ],
     },
     {

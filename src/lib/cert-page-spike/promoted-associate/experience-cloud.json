@@ -471,19 +471,19 @@
       ]
     },
     {
-      "question": "A business wants a lightweight, simple landing page experience rather than a full-featured portal with cases and knowledge. Which template type best fits?",
+      "question": "An admin worries that unauthenticated guest users of an Experience Cloud site can see personal data. Which Winter '27 tool flags fields that may expose it?",
       "options": [
-        "Microsite",
-        "Customer Service (Napili)",
-        "Partner Central",
-        "Help Centre"
+        "Login History",
+        "Field Audit Trail",
+        "Health Check",
+        "The Guest User Sharing Rule Access Report"
       ],
-      "correctAnswer": 0,
-      "explanation": "A Microsite template is designed for lightweight landing pages, not the full case-and-knowledge feature set of a support-focused template.",
+      "correctAnswer": 3,
+      "explanation": "The Guest User Sharing Rule Access Report now marks fields that may expose personal information, such as addresses or contact details, to guest users.",
       "whyWrong": [
-        "Customer Service (Napili) is built around case deflection and support, more than a simple landing page needs.",
-        "Partner Central is designed for partner relationship management, not a simple public landing page.",
-        "Help Centre is a self-service knowledge template, heavier than a simple landing page requirement."
+        "Login History shows who logged in, not what guests can see.",
+        "Field Audit Trail keeps field history longer. It does not review guest access.",
+        "Health Check scores security settings, not guest field exposure."
       ]
     }
   ]

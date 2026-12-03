@@ -319,19 +319,19 @@ const sampleQuestions = [
     ]
   },
   {
-    question: "A platform developer wants to test that a retry count stays unchanged when a validation error stops an operation. What should the test assert?",
+    question: "Winter '27 raised the Apex heap limit. What is the new limit for a synchronous transaction?",
     options: [
-      "The executing user has an active profile",
-      "The class compiles without any warnings",
-      "The stored counter equals its original value",
-      "The overall test run meets a coverage goal"
+      "6 MB",
+      "12 MB",
+      "10 MB",
+      "25 MB"
     ],
     correctAnswer: 2,
-    explanation: "Checking the counter after the failure verifies the business behavior at the transaction boundary.",
+    explanation: "The synchronous heap limit rose from 6 MB to 10 MB. The asynchronous limit rose from 12 MB to 25 MB. The new limits are on automatically.",
     whyWrong: [
-      "The user’s profile does not establish whether the retry count changed.",
-      "Compilation cannot establish the runtime outcome.",
-      "Coverage can increase without asserting the required behavior."
+      "6 MB was the synchronous limit before Winter '27.",
+      "12 MB was the old asynchronous limit.",
+      "25 MB is the new asynchronous limit, not the synchronous one."
     ]
   },
   {
@@ -519,7 +519,7 @@ export default function Developer1CertBody({ slug }: { slug: string }) {
             <div className="space-y-6 text-sm text-gray-700">
               <div>
                 <h3 className="font-semibold text-gray-900 mb-1">Apex Governor Limits &amp; the Limits Class</h3>
-                <p>Governor limits keep one transaction from using too many shared resources. Examples of synchronous limits include: <strong>100 SOQL queries</strong>, <strong>150 DML statements</strong>, <strong>50,000 records returned from queries</strong>, <strong>6 MB heap size</strong>, <strong>10 seconds CPU time</strong>. Some limits differ in asynchronous transactions; check the limit for the specific context. Use <code className="bg-gray-100 px-1 rounded">Limits.getQueries()</code> and <code className="bg-gray-100 px-1 rounded">Limits.getLimitQueries()</code> from the <code className="bg-gray-100 px-1 rounded">Limits</code> class to inspect usage while code runs. Practise choosing a fix for code that approaches a limit.</p>
+                <p>Governor limits keep one transaction from using too many shared resources. Examples of synchronous limits include: <strong>100 SOQL queries</strong>, <strong>150 DML statements</strong>, <strong>50,000 records returned from queries</strong>, <strong>10 MB heap size</strong> (raised from 6 MB in Winter &apos;27), <strong>10 seconds CPU time</strong>. Some limits differ in asynchronous transactions; check the limit for the specific context. Use <code className="bg-gray-100 px-1 rounded">Limits.getQueries()</code> and <code className="bg-gray-100 px-1 rounded">Limits.getLimitQueries()</code> from the <code className="bg-gray-100 px-1 rounded">Limits</code> class to inspect usage while code runs. Practise choosing a fix for code that approaches a limit.</p>
               </div>
               <div>
                 <h3 className="font-semibold text-gray-900 mb-1">Bulkification: Never Put SOQL or DML Inside a Loop</h3>

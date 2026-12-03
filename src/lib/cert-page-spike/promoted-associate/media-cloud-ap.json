@@ -264,7 +264,7 @@
         "Available consumer subscription tiers",
         "Published prices for advertising inventory"
       ],
-      "correctAnswer": 2,
+      "correctAnswer": 3,
       "explanation": "A rate card lists the published prices for the inventory being sold.",
       "whyWrong": [
         "The daily order of commercials is not the best choice because the scenario calls for Available consumer subscription tiers.",
@@ -280,7 +280,7 @@
         "Offer make-good inventory for the shortfall",
         "Require a second full-price booking"
       ],
-      "correctAnswer": 3,
+      "correctAnswer": 2,
       "explanation": "A make-good can provide additional inventory to address an agreed delivery shortfall.",
       "whyWrong": [
         "Lower the rate card for every advertiser is not the best choice because the scenario calls for Require a second full-price booking.",

@@ -475,19 +475,19 @@
       ]
     },
     {
-      "question": "A marketing user should be able to view Data 360 segments and insights, but not change ingestion or admin settings. Which permission set fits?",
+      "question": "In Winter '27, the Retriever Playground in Advanced Mode returns a context precision score. What does that score tell you?",
       "options": [
-        "Data 360 Marketing Viewer",
-        "Data 360 Admin",
-        "A blank profile with no permission set",
-        "System Administrator"
+        "How many records were ingested",
+        "How fast a data stream refreshes",
+        "How well the retriever ranks relevant chunks above irrelevant ones",
+        "How many segments were published"
       ],
-      "correctAnswer": 0,
-      "explanation": "A Marketing Viewer-style permission set gives read access to segments and insights without granting the broader admin and ingestion configuration rights that a Data 360 Admin permission set would include.",
+      "correctAnswer": 2,
+      "explanation": "Context precision measures how well a retriever ranks relevant chunks above irrelevant ones. A higher score means the relevant chunks are at the top.",
       "whyWrong": [
-        "Data 360 Admin grants configuration access well beyond what this user needs.",
-        "A blank profile with no permission set would leave the user without even the viewing access required.",
-        "System Administrator is far broader access than the scenario calls for, and isn't the Data 360-specific answer."
+        "Ingestion volume is not a retriever metric.",
+        "Refresh speed is about data streams, not retrieval quality.",
+        "Segments are a marketing feature, not part of RAG retrieval."
       ]
     }
   ]

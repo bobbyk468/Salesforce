@@ -18,9 +18,9 @@ export const RELEASE_DATE_DISPLAY = 'August 24, 2026'
 
 /** What's new in the current release vs previous, relevant to certification exams and study. */
 export const WHATS_NEW_CURRENT_RELEASE: string[] = [
-  'Agentforce and AI: Expanded Agentforce capabilities including multi-agent orchestration and enhanced Agent Builder tools, expect updated AI and automation objectives on Admin and Developer exams.',
-  'Data Cloud: Expanded real-time data activation and identity resolution features; Data Cloud objectives now include deeper unification and segmentation topics.',
-  'Automation & Platform: Enhanced Flow debugging, new Flow orchestration features, and platform performance improvements; Flow remains core to Admin and App Builder exams.',
-  'Tableau & Analytics: New Tableau Pulse features for proactive analytics and AI-assisted insights; Tableau certs may reference updated data storytelling objectives.',
-  'Security & Access: Updates to identity verification and access management policies; relevant for Administrator, Platform Developer, and Architect tracks.',
+  'Agentforce: Multi-Agent Orchestration is generally available, agents accept file uploads, and agents can be exposed as tools on a Salesforce MCP server.',
+  'Flow: flows retry on record lock errors, screen flows launch from list views and related lists, a new run context enforces user permissions, and Request Approvals offers up to 10 flow approval processes on one page.',
+  'Admin and security: field history tracking on the User object is generally available, and admins can keep manual shares when a record owner changes.',
+  'Developers: API version 68.0, higher Apex heap limits (10 MB synchronous, 25 MB asynchronous), Web Console in Setup, and the Use Any API Auth permission for SOAP login() from December 1, 2026.',
+  'Data 360 and Service: a context precision score for RAG retrievers, and Knowledge Blocks for reusable article content.',
 ]

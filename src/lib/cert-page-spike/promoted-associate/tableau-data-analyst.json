@@ -405,19 +405,19 @@
       ]
     },
     {
-      "question": "What does a FIXED LOD expression return?",
+      "question": "A FIXED LOD expression and a filter are both on a view. Which filter type changes the FIXED result?",
       "options": [
-        "Only table calculations, computed across the rows and columns shown in the view",
-        "Only percentages of the total",
-        "An aggregate at specified dimensions, independent of the view dimensions",
-        "Only running totals along a date axis"
+        "A dimension filter on the Filters shelf",
+        "A measure filter on the Filters shelf",
+        "A context filter",
+        "A table calculation filter"
       ],
       "correctAnswer": 2,
-      "explanation": "FIXED calculates at the dimension level you specify, independent of the view, and is affected by context filters.",
+      "explanation": "FIXED expressions are computed before dimension filters, so only context filters (and extract or data source filters) change their result.",
       "whyWrong": [
-        "FIXED is an LOD expression, not a table calculation.",
-        "It can calculate values other than percentages.",
-        "Running totals are table calculations."
+        "Dimension filters are applied after FIXED, so they do not change the FIXED value.",
+        "Measure filters are applied after FIXED expressions are computed.",
+        "Table calculation filters are applied last and only hide marks."
       ]
     }
   ]

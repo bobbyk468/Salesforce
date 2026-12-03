@@ -174,7 +174,7 @@
         "It limits unintended actions and makes behavior more predictable",
         "It guarantees shorter responses"
       ],
-      "correctAnswer": 1,
+      "correctAnswer": 2,
       "explanation": "Limiting tools reduces the actions an agent can take and makes its behavior easier to control.",
       "whyWrong": [
         "Every MCP host requires this before connection is not the best choice because the scenario calls for It removes the need for instructions.",

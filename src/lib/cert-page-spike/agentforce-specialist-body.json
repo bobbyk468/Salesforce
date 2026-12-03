@@ -488,35 +488,35 @@
       ]
     },
     {
-      "question": "An agent was built and tested in a sandbox. What should the specialist account for when moving it to production?",
+      "question": "A concierge agent should pass menu questions to a specialist agent and keep all other questions. Which generally available Winter '27 feature supports this?",
       "options": [
-        "Dependencies such as data sources, Agent User permission sets, and environment-specific settings",
-        "Nothing, because an agent built in a sandbox deploys identically to every other environment",
-        "Only the agent's API name, which must be changed to match the production naming convention in use",
-        "Whether production supports Agentforce at all, since agents can only run in sandbox orgs"
+        "Multi-Agent Orchestration with the specialist connected as a subagent",
+        "One agent with every topic copied into it",
+        "Two separate agents that users choose between",
+        "A Prompt Builder template for each question type"
       ],
       "correctAnswer": 0,
-      "explanation": "Moving an agent from sandbox to production means checking that its grounding data sources, the Agent User's access, and any environment-specific settings all exist and are correctly configured in the target org.",
+      "explanation": "Multi-Agent Orchestration is generally available in Winter '27. An orchestrator agent hands a request to a specialist agent connected as a subagent.",
       "whyWrong": [
-        "Environments differ in data, access, and configuration, so deployment isn't a simple no-op copy.",
-        "A name change alone doesn't address the real dependencies a deployment needs to carry over.",
-        "Production is a normal, supported environment for Agentforce agents."
+        "Copying every topic into one agent removes the specialist split.",
+        "Making users pick an agent is not orchestration.",
+        "Prompt templates shape a response. They do not hand work to another agent."
       ]
     },
     {
-      "question": "A company wants to prevent a specific large language model from being used by any agent in their org, for compliance reasons. Where is that controlled?",
+      "question": "A Service agent should accept screenshots and PDFs in chat, and the agent's own script should decide what to do with each file. Which upload mode fits?",
       "options": [
-        "In the instructions written for each agent Topic",
-        "Through model access management in the Trust Layer",
-        "By removing the Prompt Builder app from the org",
-        "Nowhere, since every model is always available"
+        "auto",
+        "disabled",
+        "error",
+        "managed"
       ],
-      "correctAnswer": 1,
-      "explanation": "The Trust Layer includes model access management, letting admins allow or block specific models from being used across the org's agents and prompt templates.",
+      "correctAnswer": 3,
+      "explanation": "In managed mode, uploaded files go into @system_variables.uploaded_files, so the agent's script decides how to handle them. Auto is the default.",
       "whyWrong": [
-        "Topic instructions shape agent behavior, they don't govern which underlying models are available org-wide.",
-        "Deleting Prompt Builder would break prompt template functionality entirely, it isn't a targeted model restriction.",
-        "Model access is specifically a governable setting through the Trust Layer, not an all-or-nothing default."
+        "Auto is the default, where the agent handles files itself.",
+        "Disabled turns uploads off.",
+        "Error rejects uploads with an error."
       ]
     }
   ]
