@@ -113,7 +113,8 @@ articles), low-DR guest-blog sites.
 
 ## Outreach rules (review 2)
 
-- Don't start cold outreach until the prospect list has 40+ verified rows:
+- Met 2026-12-03: 40 verified rows, 38 with followed links. The rule was:
+  don't start cold outreach until the prospect list has 40+ verified rows:
   a real page URL, a named contact, the link type checked (follow or
   nofollow), and which of our pages it should point to.
 - One follow-up per cold email, 5–7 business days after sending. No more.
