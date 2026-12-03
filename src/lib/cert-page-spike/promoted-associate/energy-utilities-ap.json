@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Energy & Utilities Accredited Professional exam for?",
     "personas": [
       {
         "label": "Utility industry implementation consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Energy & Utilities Accredited Professional Exam Hard?",
     "summary": "The exam covers utility workflows and the Energy & Utilities data model, including customer relationships, premises, service points, usage and integrations. Utility experience can help with industry terms.",
     "bullets": [
       "<strong>50 scored questions</strong> in 75 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Use practice tests to identify weak topics. Before booking, explain how accounts, premises, service points, and meters connect, and review a utility implementation or meter-to-cash process."
   },
   "examFormat": {
-    "heading": "Energy & Utilities Accredited Professional Exam Format Explained",
     "intro": "The exam is proctored online or in person. Check the current exam guide for the latest requirements and delivery details.",
     "scenarioPercent": "Scenarios describe a customer or utility process. Identify the customer relationship, premise, service point and external system involved before selecting records or a workflow.",
     "bestWayToPass": [
@@ -57,54 +54,42 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Energy and Utilities Cloud: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Energy & Utilities Cloud Data Model",
         "body": "Energy & Utilities Cloud uses an industry data model to represent customers, billing relationships, premises, service points and equipment. A premise is the physical location. A service point is where a service is delivered to that premise; separate metered services can have separate service points. Accounts and billing accounts represent customer and payment relationships, while assets can represent installed meters or other equipment."
       },
       {
-        "heading": "OmniStudio-Powered Customer Journeys",
         "body": "OmniStudio can support utility service journeys. An OmniScript can guide a customer or agent through starting service, moving, or reporting an outage. FlexCards can show useful context such as account details, bills, and service orders. Practise adapting the supplied components to a utility’s business rules."
       },
       {
-        "heading": "Field Service Integration",
         "body": "A utility can use Field Service to plan and dispatch work such as meter installation, connection, or repair. Review how a service order relates to a work order and how scheduling assigns work to a crew. Mobile workers can receive jobs and record progress in the field."
       },
       {
-        "heading": "Customer Portal and Self-Service",
         "body": "An Experience Cloud site can give customers a place to view billing information, request service changes, or report an outage. Knowledge articles can answer common questions. Plan the site around the services available to customers and the utility’s access and validation requirements."
       },
       {
-        "heading": "Billing Integration and Account Management",
         "body": "A utility may keep billing in an external system such as SAP IS-U or Oracle CC&B while using Salesforce for customer engagement. Decide which balances, usage details, and service requests must move between systems, how often to sync them, and how to handle errors or conflicting updates."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Energy & Utilities Accredited Professional Exam",
     "intro": "Identify the customer relationship, physical premise, service point and external system in each scenario.",
     "blocks": [
       {
-        "heading": "Separate place from customer",
         "body": "A premise is the physical location. Customer and billing relationships can change while the location remains."
       },
       {
-        "heading": "Read the service point carefully",
         "body": "A service point represents the entry for a service at a premise; separate metered services can have distinct points."
       },
       {
-        "heading": "Trace readings to their source",
         "body": "Check which system owns meter data and how Salesforce receives it before choosing an integration."
       },
       {
-        "heading": "Follow work into the field",
         "body": "Relate a utility service request to the appropriate field work records when a technician visit is needed."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "AP credentials pair well with core platform certifications. Consider:",
     "links": [
       {

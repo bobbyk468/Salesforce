@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the MuleSoft Platform Architect exam?",
     "personas": [
       {
         "label": "Platform architects",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the MuleSoft Platform Architect exam?",
     "summary": "The exam focuses on platform design more than writing integrations. You need to choose deployment, networking, availability, and governance designs that meet organizational constraints.",
     "bullets": [
       "<strong>60 scored questions</strong> in 120 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice selecting a deployment model from constraints and explaining how traffic reaches the application. Also explain what happens to data and scheduled work when a node or region fails. Aim for at least 80% on practice questions."
   },
   "examFormat": {
-    "heading": "MuleSoft Platform Architect exam format",
     "intro": "The exam is proctored online or at a test center. Questions describe platform constraints and ask which architecture meets them.",
     "scenarioPercent": "Scenarios may require on-premises data residency, fixed IP addresses, high availability, or delegated access across business units.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "MuleSoft Platform Architect: core concepts",
     "blocks": [
       {
-        "heading": "Control Plane and Runtime Plane",
         "body": "The control plane provides tools to design, manage, and monitor APIs and applications. The runtime plane is where Mule applications execute. In managed cloud deployments, MuleSoft operates both planes. With Runtime Fabric, the control plane can remain in Anypoint while the runtime plane runs in customer-managed infrastructure. A customer-hosted runtime gives the customer more operational responsibility. For data residency and control questions, identify where each plane and the application data will reside."
       },
       {
-        "heading": "Choosing a Deployment Model",
         "body": "CloudHub provides a managed runtime option. Runtime Fabric supports deployments to customer-managed infrastructure such as Kubernetes while retaining Anypoint Platform management. Customer-hosted runtimes suit organizations that need to manage the runtime environment themselves. Choose based on network access, data residency, operational skills, availability, and the required management model."
       },
       {
-        "heading": "Networking and Ingress",
         "body": "Anypoint VPC provides an isolated network for CloudHub applications and can connect to private infrastructure through supported VPN or peering arrangements. A load balancer can provide ingress and, depending on the option, fixed IP addresses, custom domains, and TLS configuration. Trace how requests enter the network and how the application reaches back-end systems. Avoid exposing private databases directly to the public internet."
       },
       {
-        "heading": "Availability and Disaster Recovery",
         "body": "Availability design may use replicas, clustering, redundant infrastructure, and persistent messaging. Persistent queues or Anypoint MQ can protect messages when a consumer restarts. Clustered runtimes can coordinate work such as scheduled tasks so it runs once where configured. Disaster recovery starts by setting recovery time and recovery point objectives: acceptable downtime and data loss. A second region or traffic switching plan may be needed in addition to backups."
       },
       {
-        "heading": "Governance, Security, and Monitoring",
         "body": "Business groups organize platform assets and access for teams. Environments separate lifecycle stages such as development and production. Roles and permissions control who can administer or deploy to each area. API Manager policies can enforce client identity consistently, while API Governance checks specifications against standards. Anypoint Visualizer helps show application and API dependencies, and Anypoint Monitoring supports operational dashboards and alerts."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the MuleSoft Platform Architect exam",
     "intro": "Start with the non-negotiable constraints: data location, network access, uptime, recovery, team separation, and deployment approvals. Choose the simplest platform design that meets them.",
     "blocks": [
       {
-        "heading": "Select a Deployment Model",
         "body": "Use managed cloud when it meets requirements; consider Runtime Fabric when workloads must run on customer-managed infrastructure; use customer-hosted runtimes when the customer operates the runtime."
       },
       {
-        "heading": "Design High Availability",
         "body": "Consider replicas or clusters, persistent messaging, and how scheduled work is coordinated. A backup alone does not provide a complete recovery design."
       },
       {
-        "heading": "Set Disaster Recovery Targets",
         "body": "Define acceptable downtime and data loss, then design failover and recovery procedures to meet those targets."
       },
       {
-        "heading": "Apply Platform Governance",
         "body": "Use business groups and environments for organizational separation, roles for access control, and API Governance for consistent specification standards."
       },
       {
-        "heading": "Monitor and Scale",
         "body": "Use monitoring alerts to detect error-rate or performance changes. For stateless workloads, scaling out with additional replicas may be a simple first step."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials for MuleSoft platform architects",
     "intro": "Continue with a MuleSoft integration architecture or platform operations credential.",
     "links": [
       {

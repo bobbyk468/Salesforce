@@ -62,7 +62,6 @@
     }
   ],
   "whoIsThisFor": {
-    "heading": "Who should take the Agentforce Specialist exam?",
     "personas": [
       {
         "label": "Salesforce administrators",
@@ -79,7 +78,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Agentforce Specialist exam?",
     "summary": "The exam covers Agentforce configuration and assumes familiarity with Salesforce. Salesforce recommends relevant hands-on experience, but the experience guidance is not a prerequisite.",
     "bullets": [
       "<strong>Exam length:</strong> 60 scored multiple-choice questions, with up to five unscored questions, in 105 minutes.",
@@ -90,7 +88,6 @@
     "passRateGuidance": "Use the official exam outline to plan your study. Where possible, build and test agents in a suitable environment, then practice explaining why each topic, action, grounding source, and escalation path fits its use case."
   },
   "examFormat": {
-    "heading": "Agentforce Specialist exam format",
     "intro": "The exam is proctored and can be taken online or in person. Review the current official guide for booking and delivery details.",
     "bestWayToPass": [
       "<strong>Practice with Agent Builder:</strong> Configure topics and actions, then test how the agent handles common requests and escalation.",
@@ -118,62 +115,48 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Agentforce Specialist: concepts to understand",
     "blocks": [
       {
-        "heading": "Official credential and exam details",
         "body": "The [Salesforce Certified Agentforce Specialist Exam Guide](https://help.salesforce.com/s/articleView?id=005298924&language=en_US&type=1) lists 60 multiple-choice questions, up to five unscored questions, 105 minutes, a 72% passing score, and no prerequisite. Platform Administrator and Platform App Builder are recommended credentials, not requirements. The [Salesforce credential page](https://trailhead.salesforce.com/credentials/agentforcespecialist) describes the credential as managing and optimizing Agentforce. Check [Salesforce certification pricing](https://help.salesforce.com/s/articleView?id=005298916&language=en_US&type=1) before registering."
       },
       {
-        "heading": "Topics and Actions",
         "body": "Topics and actions are core parts of agent configuration in the official exam outline. Review how standard and custom topics describe the work an agent handles, and how actions let it perform specific tasks. Consider the agent security context and select an architecture that fits the business need."
       },
       {
-        "heading": "Instructions and Guardrails",
         "body": "Instructions guide the agent’s role, tone, and scope. Guardrails set boundaries on what it should not do. In a scenario, identify whether the requirement is asking for behavior guidance or a restriction, then configure the appropriate control."
       },
       {
-        "heading": "Einstein Trust Layer",
         "body": "The Einstein Trust Layer provides security and privacy services for Agentforce, but do not assume every form of data masking is enabled for every agent. Salesforce documents that pattern-based and field-based LLM masking is disabled for agents. Salesforce also documents zero data retention for information sent to third-party LLM providers; audit and feedback handling depends on the supported service and configuration. See Salesforce Help: [Trust and Agentforce](https://help.salesforce.com/s/articleView?id=sf.copilot_trust.htm&language=en_US&type=5), [Data Masking Limitations in Agentforce](https://help.salesforce.com/s/articleView?id=ai.agent_trust_data_masking.htm&language=en_US), and [Agentforce (Default) Considerations](https://help.salesforce.com/s/articleView?id=ai.agent_default_considerations.htm&language=en_US&type=5)."
       },
       {
-        "heading": "Data Grounding and Permissions",
         "body": "Agentforce can use Salesforce CRM data according to the permissions and security context that apply to the agent. Data 360 and Agentforce Data Libraries offer additional grounding options for configured sources, such as knowledge articles, fields, uploaded files, or web sources. These options are not required for every agent data access path. Choose a source that contains the information needed and confirm access is configured. See Salesforce Help: [The Building Blocks of Agents](https://help.salesforce.com/s/articleView?id=ai.copilot_building_blocks.htm&language=en_US) and [Ground Agentforce in Data](https://help.salesforce.com/s/articleView?id=ai.agent_parent_data.htm&language=en_US&type=5)."
       },
       {
-        "heading": "Channels and Human Escalation",
         "body": "Agentforce can be deployed through supported channels such as Experience Cloud, web chat, Slack, and messaging. The Escalate to Agent standard action can hand a conversation to Omni-Channel for human routing. Learn which setup applies to the channel and when a handoff is appropriate."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Agentforce Specialist exam",
     "intro": "Expect questions that describe a business need or an agent setup and ask you to choose a suitable configuration. Learn how the parts work together so you can explain why a design fits the scenario.",
     "blocks": [
       {
-        "heading": "Route requests to a topic and action",
         "body": "A topic describes the kinds of requests an agent should handle; its description helps guide classification. Actions perform work associated with a topic, such as invoking a flow, Apex, a prompt template, or a supported standard action. Choose the action based on the task the scenario requires."
       },
       {
-        "heading": "Apply Trust Layer controls carefully",
         "body": "Do not assume the Trust Layer masks personal information in every agent request. Salesforce documents that pattern-based and field-based masking are disabled for agents. Salesforce describes zero data retention for information sent to third-party LLM providers, while audit and feedback handling depends on service and configuration. These services support security and privacy but do not guarantee a generated answer is correct. Review [Agentforce masking limitations](https://help.salesforce.com/s/articleView?id=ai.agent_trust_data_masking.htm&language=en_US) and [Trust and Agentforce](https://help.salesforce.com/s/articleView?id=sf.copilot_trust.htm&language=en_US&type=5)."
       },
       {
-        "heading": "Choose an appropriate grounding source",
         "body": "Prompt templates can use Salesforce record data through supported merge fields and grounding features. Data 360 can support broader grounding when the needed information comes from configured sources. Identify what data the response needs, where that data lives, and whether the agent has permission to use it."
       },
       {
-        "heading": "Plan channels and handoffs",
         "body": "When a scenario requires a human to take over, identify the supported escalation action and routing setup for that deployment. Check channel-specific configuration rather than assuming the same steps apply to every channel."
       },
       {
-        "heading": "Follow the current exam guide",
         "body": "Use the [official Salesforce exam guide](https://help.salesforce.com/s/articleView?id=005298924&language=en_US&type=1) for the latest objectives and format. Turn each objective into a practical review task, then revisit the areas where you need more practice."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related Salesforce credentials",
     "intro": "You can build on Agentforce study with administrator, app-building, sales, or service credentials:",
     "links": [
       {

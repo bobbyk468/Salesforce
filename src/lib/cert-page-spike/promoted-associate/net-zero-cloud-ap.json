@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Net Zero Cloud Accredited Professional exam for?",
     "personas": [
       {
         "label": "Sustainability implementers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Net Zero Cloud Accredited Professional Exam Hard?",
     "summary": "This exam combines Salesforce configuration with sustainability concepts. Review emissions scopes, data collection, and reporting as well as the platform features.",
     "bullets": [
       "<strong>55 scored questions</strong> in 75 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Before booking, aim for at least 75% on timed sets and check that you can classify an emissions source, choose a suitable factor, and explain the result. Review Scope 1, 2, and 3 mistakes separately."
   },
   "examFormat": {
-    "heading": "Net Zero Cloud Accredited Professional Exam Format Explained",
     "intro": "Use the listed exam format to plan a timed practice session, and check the official guide before booking.",
     "scenarioPercent": "For a scenario, identify the sustainability reporting need and the data available, then compare the proposed Net Zero Cloud solutions.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Net Zero Cloud AP: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Carbon Footprint Data Model",
         "body": "Net Zero Cloud uses a data model to store sustainability information. Footprint records can track greenhouse gas emissions, energy, water, and waste. Energy Use records track electricity, gas, and fuel by facility and period. Stationary Combustion and Mobile Combustion are Scope 1 sources; Purchased Electricity is a Scope 2 source. Scope 3 data can include business travel, employee commuting, and suppliers. Know how the records connect and how each source is assigned to a scope."
       },
       {
-        "heading": "Emissions Calculations & Emission Factors",
         "body": "Net Zero Cloud calculates emissions by multiplying activity data by an **emissions factor**. For example, a factor converts kilowatt-hours, liters, or miles into kilograms of CO2 equivalent. Factor libraries can provide values from sources such as EPA, IEA, and DEFRA. Companies can use custom factors for measured or supplier data. For Scope 2, location-based reporting uses a local grid average; market-based reporting uses eligible contracts or instruments such as RECs and PPAs."
       },
       {
-        "heading": "Sustainability Reporting & Disclosures",
         "body": "Net Zero Cloud can organize data for sustainability disclosures such as GRI, TCFD, and CDP. Disclosure reports can group footprint data by business unit, facility, or period. Audit trails record submissions and approvals for review. Supplier scorecards summarize supplier emissions and commitments. Targets and milestones track progress toward goals, such as cutting emissions by 50% by 2030. Know how target settings and supplier data feed into reports."
       },
       {
-        "heading": "Data Collection & Integration",
         "body": "Organizations can enter data by hand, upload a CSV, or connect utility, travel, or ERP systems. Utility Data Connections can automate energy data collection. Data quality indicators can flag missing or unusual values. Approval workflows route submissions for review before reports use them. MuleSoft and Salesforce Connect can link data from meters, building systems, and fleet tools. Be able to recognize when data is incomplete or an integration is needed."
       },
       {
-        "heading": "Goals, Targets & Climate Action Plans",
         "body": "Companies can set reduction targets at the organization, business-unit, or asset level. A **baseline year** gives a reference point for measuring progress. Science-based targets align with the 1.5°C or well-below-2°C pathways set by SBTi. Reduction levers record planned and actual actions, such as renewable energy, electric vehicles, or building upgrades. Recalculation rules can adjust baselines after acquisitions, divestitures, or method changes."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Net Zero Cloud Accredited Professional Exam",
     "intro": "Practise matching carbon accounting, emissions data, supplier information, and reporting needs to the relevant Net Zero Cloud features.",
     "blocks": [
       {
-        "heading": "Classify Emissions Sources",
         "body": "Map each activity to Scope 1, 2, or 3. Use who owns or controls the source and where the emissions occur."
       },
       {
-        "heading": "Apply Emission Factors",
         "body": "Match each activity unit to the right factor. Compare location-based and market-based Scope 2 methods."
       },
       {
-        "heading": "Check Supplier Data",
         "body": "Scope 3 data may come from suppliers and business travel. Review its source and quality before reporting."
       },
       {
-        "heading": "Track Targets and Actions",
         "body": "Connect the baseline year, target, reduction levers, and progress records so the team can see what is changing."
       },
       {
-        "heading": "Prepare Disclosures",
         "body": "Know how reports group data by site, business unit, and period, and how review records support an audit."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "Build on your sustainability knowledge with these related Salesforce credentials:",
     "links": [
       {

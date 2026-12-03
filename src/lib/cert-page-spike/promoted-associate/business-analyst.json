@@ -2,7 +2,6 @@
   "template": "associate",
   "expertInsight": "The Business Analyst exam covers stakeholder work and discovery methods as well as Salesforce. About a third of my exam tested business analysis methods, such as elicitation, user stories, acceptance criteria, and backlog priorities when stakeholders disagree. Salesforce questions asked when to use configuration or code and how to turn business needs into data model choices. Study Agile and Scrum along with the platform. The passing score is 72%, one of the highest for consultant exams.",
   "whoIsThisFor": {
-    "heading": "Who should take the Salesforce Business Analyst exam?",
     "personas": [
       {
         "label": "Business analysts",
@@ -19,7 +18,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Business Analyst exam hard?",
     "summary": "This is a moderately difficult exam with a high passing score. About half the exam covers business analysis, such as discovery and user stories. The other half tests Salesforce knowledge, including what the platform can do.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -30,7 +28,6 @@
     "passRateGuidance": "You are ready when you can plan a discovery session: who to speak with, which method to use, what to document, and how to get agreement. Aim for at least 85% on practice tests because the passing score is 72%."
   },
   "examFormat": {
-    "heading": "Business Analyst exam format",
     "intro": "You can take the exam online with a proctor or at a test center. Here is what to expect:",
     "scenarioPercent": "Most questions describe a project situation, such as stakeholders who disagree or a requirement that keeps changing. They ask what the analyst should do next.",
     "bestWayToPass": [
@@ -87,58 +84,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Business Analyst: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Discovery and Elicitation",
         "body": "You need to ask for requirements and learn how work is done. **Interviews** give you time to learn from one person, especially about sensitive topics. **Workshops** help a group discuss issues and agree on decisions. **Observation** means watching someone do the work; it can reveal steps they forget to mention. **Surveys** reach many people with simple questions, but you cannot ask follow-up questions. **Document analysis** and reviews of the current system show how work happens today. Choose the method based on whether you need detail, agreement, broad input, or evidence. Prepare questions, record decisions, and share your notes so people can correct anything you missed."
       },
       {
-        "heading": "User Stories and Acceptance Criteria",
         "body": "A **user story** states the user’s role, goal, and benefit. For example: “As a sales rep, I want to see a customer’s open cases on an opportunity so that I know about problems before a renewal call.” The benefit helps the team decide how important the story is. **Acceptance criteria** list what must be true for the story to be complete. They should be clear enough for a tester to check. Good stories are small enough for one work cycle and focus on the need, not a set design. A story about a screen layout may describe a solution before the team understands the need."
       },
       {
-        "heading": "Stakeholders and Getting Decisions Made",
         "body": "Projects often stall because people disagree. Map stakeholders by their **influence** and **interest**, then plan how to involve each group. Choose who can make decisions before conflicts come up. When people want different things, return to the business goal and what you learned during discovery; do not decide based only on job title. Keep a **RAID** record of risks, assumptions, issues, and dependencies. Write assumptions down because hidden assumptions can lead to late surprises."
       },
       {
-        "heading": "Process Mapping and Gap Analysis",
         "body": "Map the **current state** before you design a solution. The real process often differs from how people describe it. Then map the **future state**. Compare the two to complete a **gap analysis** and identify work for the backlog. Keep process maps easy to read; swimlanes can show who does each step. Note when work moves from Salesforce to email or spreadsheets, where delays and errors can occur. A map also helps explain why a step was removed."
       },
       {
-        "heading": "Requirements, Testing and Adoption",
         "body": "Separate **functional** requirements, which describe what a system must do, from **non-functional** requirements such as speed, security, accessibility, and capacity. These are easy to miss and can be costly to add later. Use **traceability** to connect each business need to a story and a test. Plan **user acceptance testing** with real users who check the solution against the acceptance criteria. Then plan training, communication, and a way to measure whether people use the solution. A solution only helps if people use it."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to pass the Salesforce Business Analyst exam",
     "intro": "Most questions ask what the analyst should do next. The best answer usually helps the team understand the need or record an agreement before building a solution.",
     "blocks": [
       {
-        "heading": "Choosing an Elicitation Technique",
         "body": "Use an interview for detail or sensitive topics, a workshop to help a group agree, observation to learn what people really do, and a survey to ask simple questions of many people."
       },
       {
-        "heading": "User Stories",
         "body": "Include the role, goal, benefit, and acceptance criteria a tester can check. If a story describes a screen instead of a need, it may jump to a solution too soon."
       },
       {
-        "heading": "Process Mapping",
         "body": "Map the current process first, then the future process, then identify the gap. Swimlanes show who does each step and where work leaves Salesforce."
       },
       {
-        "heading": "Testing",
         "body": "Users run user acceptance testing against the acceptance criteria. A project team demo is not UAT."
       },
       {
-        "heading": "Stakeholders",
         "body": "Map stakeholder influence and interest, name decision-makers early, and use business goals and discovery evidence to resolve disagreements."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Consultant Certifications",
     "intro": "Good next steps after Business Analyst:",
     "links": [
       {

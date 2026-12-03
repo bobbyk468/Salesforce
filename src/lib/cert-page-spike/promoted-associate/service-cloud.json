@@ -3,7 +3,6 @@
   "expertInsight": "Start with the support requirement in each scenario: where the case came from, who should handle it, and what response time applies. Then choose the feature that meets that need. It helps to practice how case routing, entitlements, knowledge, and the Service Console fit into one support process.",
   "practiceQuestionsIntroSuffix": ". Click on an answer to select it, then check your answer to see if you're correct.",
   "whoIsThisFor": {
-    "heading": "Who is the Agentforce Service Consultant exam for?",
     "personas": [
       {
         "label": "Customer support professionals",
@@ -20,7 +19,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Agentforce Service Consultant Exam Hard?",
     "summary": "Salesforce renamed Service Cloud Consultant to Agentforce Service Consultant. It is a moderately difficult exam with a high pass mark. Questions often present several reasonable setups and ask you to choose the one that meets the business need with the least effort.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -31,7 +29,6 @@
     "passRateGuidance": "Hands-on experience setting up a service org can help. Before booking, aim for at least 90% on practice tests and make sure you can explain when to use each routing option."
   },
   "examFormat": {
-    "heading": "Agentforce Service Consultant Exam Format Explained",
     "intro": "The Agentforce Service Consultant exam focuses on choosing and configuring features for customer support teams.",
     "scenarioPercent": "Many questions describe a customer support process and ask you to select the right setup. Look for details such as how cases arrive, how quickly they need a response, and which agents should handle them.",
     "bestWayToPass": [
@@ -62,52 +59,40 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Agentforce Service Consultant: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Case Intake, Assignment, and Escalation",
         "body": "Cases can arrive by email through **Email-to-Case**, from forms through **Web-to-Case**, or through phone, chat, messaging, and self-service sites. The **case origin** field records the channel. **Assignment rules** use case fields to send new cases to a user or queue. **Escalation rules** can move a case or alert someone when it stays open too long. **Auto-response rules** send an initial reply to the customer. Record types and support processes let different teams use different case statuses."
       },
       {
-        "heading": "Entitlements, Milestones, and Contracts",
         "body": "**Entitlements** describe the support a customer is owed, such as phone support with a four-hour response target. An **entitlement process** tracks **milestones**, such as first response or resolution, against time limits. **Milestone actions** can send a warning or escalate a case as a deadline approaches or passes. A milestone can pause while waiting for the customer if the process is configured that way. **Service contracts** can group a customer’s entitlements and link them to assets."
       },
       {
-        "heading": "Omni-Channel Routing and Agent Capacity",
         "body": "**Omni-Channel** routes work to agents who are available, instead of requiring them to pick work from a list. **Queue-based routing** offers work to queue members. **Skills-based routing** matches work to agents with skills such as a language or product area. **Omni-Channel flows** can apply routing logic. **Capacity** limits how much work an agent handles at once; each work item uses some of that capacity. **Presence statuses** show what kinds of work an agent can accept. Omni Supervisor provides a live view of queues and agents."
       },
       {
-        "heading": "Knowledge and Case Deflection",
         "body": "In Service Cloud, Knowledge supports case resolution by making approved articles available to agents and customers. Authors move articles through draft, review, and publication; data categories and channel visibility settings control which audiences can access them. Agents can attach or use suggested articles on a case, while help centers and bots support self-service. A case avoided because a customer found the answer is counted as deflection."
       },
       {
-        "heading": "Service Console Tools",
         "body": "The **Service Console** lets agents work on several cases in tabs and view related records alongside them. **Macros** run a set of steps, such as sending a reply and closing a case. **Quick Text** inserts reusable phrases. The **case feed** shows emails, calls, and updates together. AI features, including Einstein and Agentforce, can classify cases, suggest replies or articles, and summarize conversations."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Agentforce Service Consultant Exam",
     "intro": "For each question, identify the support team’s problem and choose the simplest setup that meets its requirements.",
     "blocks": [
       {
-        "heading": "Choose a Case Routing Tool",
         "body": "Use assignment rules for field-based assignment. Use Omni-Channel to push work to available agents. Use skills-based routing when cases need agents with particular skills."
       },
       {
-        "heading": "Make Knowledge Available",
         "body": "Use data categories to organize articles and control access. Publish each article to the correct audience: internal users, customers, partners, or the public."
       },
       {
-        "heading": "Track Service Targets",
         "body": "Entitlement processes define milestones and their time limits. Milestone actions can warn or escalate when a target is close or has been missed."
       },
       {
-        "heading": "Set Omni-Channel Capacity",
         "body": "Configure capacity and work item size so agents receive a manageable workload. Set presence statuses to show which work each agent can accept."
       },
       {
-        "heading": "Support Self-Service",
         "body": "Knowledge articles on help sites and answers from bots can resolve simple questions, leaving agents more time for complex issues."
       }
     ]

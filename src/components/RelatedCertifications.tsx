@@ -1,3 +1,4 @@
+import { sharedHeading } from '@/lib/cert-headings'
 import Link from '@/components/AppLink'
 import { getRelatedCerts, getStrategicInternalLinks } from '@/lib/certifications-data'
 import { SLUG_TO_EXAM_TIPS, SLUG_TO_STUDY_GUIDE, slugToDisplayName } from '@/lib/cert-seo-data'
@@ -38,7 +39,7 @@ export default function RelatedCertifications({ currentSlug }: RelatedCertificat
     <section data-nosnippet className="mt-12 rounded-xl border border-purple-100 bg-white p-6" aria-label="Related certifications and study resources">
       {(requiredPrerequisiteSlugs.length > 0 || recommendedPrerequisiteSlug) && (
         <div className="mb-6">
-          <h2 className="text-xl font-bold text-gray-900 mb-4">Prerequisite and recommended certification resources</h2>
+          <h2 className="text-xl font-bold text-gray-900 mb-4">{sharedHeading('related.prerequisites')}</h2>
           <ul className="space-y-2">
             {requiredPrerequisiteSlugs.filter((slug) => slug !== currentSlug && slug !== recommendedPrerequisiteSlug).map((slug) => (
               <li key={slug}>
@@ -60,7 +61,7 @@ export default function RelatedCertifications({ currentSlug }: RelatedCertificat
       {studyResources.length > 0 && (
         <div className="mb-6">
           <h2 className="text-xl font-bold text-gray-900 mb-4">
-            Study resources for this certification
+            {sharedHeading('related.studyResources')}
           </h2>
           <ul className="space-y-2">
             {studyResources.map((item) => (
@@ -79,7 +80,7 @@ export default function RelatedCertifications({ currentSlug }: RelatedCertificat
       {sameTrackLinks.length > 0 && (
         <div className="mb-6">
           <h2 id="related-certs-heading" className="text-xl font-bold text-gray-900 mb-4">
-            Same-track certifications
+            {sharedHeading('related.sameTrack')}
           </h2>
           <ul className="space-y-2">
             {sameTrackLinks.map((item) => (
@@ -97,7 +98,7 @@ export default function RelatedCertifications({ currentSlug }: RelatedCertificat
       )}
       {nextStepLinks.length > 0 && (
         <div className="mb-6">
-          <h2 className="text-xl font-bold text-gray-900 mb-4">Recommended next-step resources</h2>
+          <h2 className="text-xl font-bold text-gray-900 mb-4">{sharedHeading('related.nextStep')}</h2>
           <ul className="space-y-2">
             {nextStepLinks.map((item) => (
               <li key={item.href}>
@@ -110,7 +111,7 @@ export default function RelatedCertifications({ currentSlug }: RelatedCertificat
         </div>
       )}
       <div className="mt-6 border-t border-gray-100 pt-5">
-        <h2 className="text-xl font-bold text-gray-900 mb-3">Plan your next certification step</h2>
+        <h2 className="text-xl font-bold text-gray-900 mb-3">{sharedHeading('related.plan')}</h2>
         <ul className="space-y-2">
           <li>
             <Link href="/certification-path" className="text-salesforce-blue font-medium hover:underline">

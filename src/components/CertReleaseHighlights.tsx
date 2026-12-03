@@ -1,3 +1,4 @@
+import { sharedHeading } from '@/lib/cert-headings'
 import { Sparkles } from 'lucide-react'
 import { getCertKeywordCluster } from '@/lib/cert-keyword-clusters'
 import { RELEASE_CURRENT } from '@/lib/release-data'
@@ -20,7 +21,7 @@ export default function CertReleaseHighlights({ slug }: { slug: string }) {
       <div className="flex items-start gap-3 mb-3">
         <Sparkles className="h-5 w-5 text-indigo-600 mt-0.5 shrink-0" aria-hidden="true" />
         <h2 id="whats-new-heading" className="text-xl font-bold text-gray-900">
-          What&apos;s New in {RELEASE_CURRENT} for {shortTitle} Candidates
+          {sharedHeading('whatsNew.heading', { release: RELEASE_CURRENT, name: shortTitle })}
         </h2>
       </div>
       {highlights.kind === 'note' ? (

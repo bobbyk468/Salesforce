@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the UX Designer exam for?",
     "personas": [
       {
         "label": "Designers working on Salesforce projects",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the UX Designer Exam Hard?",
     "summary": "The UX Designer exam combines design practice with Salesforce configuration. Prepare for research methods, design thinking, and WCAG alongside SLDS, Lightning App Builder, and Dynamic Forms. Designers may need more platform practice; administrators may need to review research and accessibility.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice matching a research question to a method and describing what its findings can establish. Also review when Lightning App Builder, Dynamic Forms, or a compact layout addresses a page requirement."
   },
   "examFormat": {
-    "heading": "UX Designer Exam Format Explained",
     "intro": "The exam is proctored online or at a test center. It combines UX methods with Salesforce design features.",
     "scenarioPercent": "Many questions present a situation and ask you to choose a research approach, identify an accessibility issue, or select a Salesforce feature that meets a page requirement.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "UX Designer: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "The Five Phases of Design Thinking",
         "body": "The five phases are Empathise, Define, Ideate, Prototype, and Test. Empathise gathers evidence through interviews, observation, personas, and journey maps. Define turns that evidence into a focused problem statement or how-might-we question. Ideate generates possible solutions, often with sketches or affinity diagrams. Prototype makes an idea tangible for feedback; Test evaluates it with users and produces findings for the next iteration. The process can move between phases as new evidence appears."
       },
       {
-        "heading": "Choosing a Research Method",
         "body": "Choose a research method based on the question. Interviews explore motivations, contextual inquiry observes real tasks, and usability tests uncover where an interface causes difficulty. These qualitative methods help explain why. Surveys and analytics can measure how common a behavior or opinion is. Card sorting helps users group content and informs a proposed information structure; tree testing evaluates whether users can find items in an existing structure."
       },
       {
-        "heading": "Wireframes, Prototypes and Handoff",
         "body": "Choose fidelity to match the decision being made. Low-fidelity sketches and wireframes help teams agree on layout before investing in detail. High-fidelity designs communicate final visual treatment. Interactive prototypes help evaluate flows and task completion. Handoff should also describe component states, empty and error cases, validation, and responsive behavior so implementation covers more than the ideal path."
       },
       {
-        "heading": "Accessibility: WCAG 2.1 and SLDS",
         "body": "WCAG uses four principles: Perceivable, Operable, Understandable, and Robust (POUR). Provide text alternatives, captions, and adequate contrast: at least 4.5:1 for normal text and 3:1 for large text. Make interactions available from a keyboard with visible focus. Use predictable navigation, clear labels, and actionable errors. Valid markup and suitable ARIA names and roles support assistive technology. SLDS components provide an accessible baseline when their intended markup and behavior are preserved."
       },
       {
-        "heading": "Lightning App Builder, Dynamic Forms and the Tooling",
         "body": "Lightning App Builder arranges components on record pages and can show or hide components based on rules. Dynamic Forms lets admins place individual fields and set field visibility conditions. Dynamic Actions applies similar context rules to actions. Compact layouts determine the highlights panel and mobile preview content. Path guides users through a process with stage-specific fields and guidance. Match the requirement to the feature that controls that part of the page."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce UX Designer Exam",
     "intro": "This exam asks you to apply design practice inside a platform with fixed components. The design content is mostly recall; the Salesforce content needs an hour in App Builder.",
     "blocks": [
       {
-        "heading": "Phases by Their Artefacts",
         "body": "Use the artifact named in a question to identify the relevant phase, and remember that design thinking can loop back when testing reveals a new need."
       },
       {
-        "heading": "WCAG Numbers",
         "body": "Review 4.5:1 for normal text and 3:1 for large text, along with keyboard access, visible focus, and text alternatives."
       },
       {
-        "heading": "Qualitative or Quantitative",
         "body": "Use interviews and usability studies to learn why; use surveys and analytics to estimate how many people show a pattern."
       },
       {
-        "heading": "Card Sorting Versus Tree Testing",
         "body": "Card sorting helps develop a content structure. Tree testing checks whether people can navigate a structure that already exists."
       },
       {
-        "heading": "Dynamic Forms and Visibility Rules",
         "body": "Practice a field visibility rule in Lightning App Builder so you can recognize when Dynamic Forms is the right tool."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Designer Certifications",
     "intro": "Build on your UX design knowledge with these related Salesforce credentials:",
     "links": [
       {

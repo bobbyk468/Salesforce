@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Slack Administrator exam for?",
     "personas": [
       {
         "label": "IT administrators",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Slack Administrator Exam Hard?",
     "summary": "This exam covers many parts of Slack administration: workspaces and Enterprise Grid, user accounts, app approvals, security and compliance, and Workflow Builder.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "You are ready when you can explain how SSO and user provisioning work, who can create channels or invite guests, how to approve apps, and how retention works. Aim for at least 75% on practice tests before booking."
   },
   "examFormat": {
-    "heading": "Slack Administrator Exam Format Explained",
     "intro": "The exam is proctored online or at a test center. Many questions describe a company requirement and ask which Slack setting or feature meets it.",
     "scenarioPercent": "A question may ask how to keep messages for seven years or stop guests from joining private channels. Identify the requirement, then choose the setting that controls it.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Slack Administrator: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Workspaces, Channels, and Roles",
         "body": "A **workspace** is the Slack environment people use to work together. **Channels** hold conversations. Public channels are open to workspace members, private channels require an invitation, and shared channels connect to another organization. A **Primary Owner** can transfer ownership or delete the workspace. **Owners** and **Admins** manage settings; **Members** use the workspace. **Multi-channel guests** can join several assigned channels, while **single-channel guests** can join one. Admins can control who creates or archives channels, who invites guests, and which channels new members join."
       },
       {
-        "heading": "Permissions, Security, and Compliance",
         "body": "Match each security need to the right setting. **SSO** with SAML lets people sign in through the company identity provider and can be required. **SCIM provisioning** creates or deactivates accounts through that system. **Session duration** controls how often users sign in again. **Retention settings** control how long messages and files are kept. **Legal holds** preserve a person’s data for a legal matter, while **data loss prevention (DLP)** can detect sensitive content. **Enterprise Key Management** gives the company control of its encryption keys. Mobile device management controls access from phones."
       },
       {
-        "heading": "Apps and Integrations",
         "body": "Apps add features to Slack, and admins need to keep them secure while allowing useful work. Require **app approval** so an admin reviews requests before installation, and maintain an approved app list. Admins can review installed apps and the access scopes they have, then remove apps when needed. Apply the same checks to internal apps. Know whether an app is installed for one user, a workspace, or the full organization. Enterprise Grid can apply app policies across the organization."
       },
       {
-        "heading": "Enterprise Grid Administration",
         "body": "**Enterprise Grid** connects several workspaces under one organization. It suits large companies where business units need separate spaces and central administration. Settings such as SSO, retention, and app approval can be managed at the **organization level**. **Org-wide channels** can share updates across workspaces. People can join more than one workspace with the same account. Choose Grid when a company needs both separation between teams and shared control."
       },
       {
-        "heading": "Workflow Builder and Automation",
         "body": "**Workflow Builder** lets people automate simple tasks in Slack without code. A workflow can start when someone clicks a shortcut, joins a channel, or when a scheduled time arrives. Steps can post a message, collect information in a **form**, or connect to another app. Common uses include request forms, onboarding checklists, and approvals. Admins should decide who can publish workflows and review unused ones. Use a tool such as Salesforce Flow when the process needs to change data in another system or apply complex rules."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Slack Administrator Exam",
     "intro": "Questions usually state a business or security need and ask which setting meets it. Check whether the setting applies to one workspace or to the whole organization.",
     "blocks": [
       {
-        "heading": "Workspaces and Enterprise Grid",
         "body": "A single workspace fits many companies. Enterprise Grid helps when business units need separate workspaces with central administration."
       },
       {
-        "heading": "Channel Rules",
         "body": "Decide who can create or archive channels, set default channels, and use naming rules that help people find the right place."
       },
       {
-        "heading": "Apps and Security",
         "body": "Require app approval, maintain an approved list, and review each app’s access scopes."
       },
       {
-        "heading": "Retention and Compliance",
         "body": "Retention sets how long messages are kept. Legal holds preserve data for a case. DLP can detect sensitive information."
       },
       {
-        "heading": "Accounts and Sign-In",
         "body": "Use SSO for sign-in and SCIM to create or remove accounts automatically through the company identity system."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications to Consider",
     "intro": "Build on your Slack administration knowledge with these related Salesforce credentials:",
     "links": [
       {

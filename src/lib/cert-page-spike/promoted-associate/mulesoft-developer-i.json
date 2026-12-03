@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the MuleSoft Developer I exam?",
     "personas": [
       {
         "label": "Integration developers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the MuleSoft Developer I exam?",
     "summary": "The Salesforce Certified MuleSoft Developer exam covers introductory Mule 4 projects, Anypoint Platform and Studio, integrations, DataWeave, event flow, error handling, and batch processing.",
     "bullets": [
       "<strong>60 scored questions</strong> in 120 minutes, plus up to five unscored questions that do not count.",
@@ -28,7 +26,6 @@
     "passRateGuidance": "Use the official exam objectives to plan hands-on practice in Anypoint Studio, DataWeave, integration patterns, error handling, and deployment."
   },
   "examFormat": {
-    "heading": "MuleSoft Developer I exam format",
     "intro": "The proctored exam is available online or at a test centre. Prepare for questions across these topics:",
     "bestWayToPass": [
       "<strong>Practise DataWeave 2.0:</strong> Work with map, filter, reduce, and pluck until you can read and write common scripts.",
@@ -62,62 +59,48 @@
     ]
   },
   "keyConcepts": {
-    "h2": "MuleSoft Developer I: concepts to review",
     "blocks": [
       {
-        "heading": "Credential and exam information",
         "body": "Salesforce lists the credential as [Salesforce Certified MuleSoft Developer](https://trailhead.salesforce.com/credentials/mulesoftdeveloperi). The [official exam guide](https://help.salesforce.com/s/articleView?id=005298959&language=en_US&type=1) lists 60 multiple-choice questions plus up to five unscored items, a 120-minute limit, 70% passing score, a US$200 registration fee, a US$100 retake fee, and no prerequisite. The guide is aligned to Spring ’24, so verify the current exam outline and [certification pricing](https://help.salesforce.com/s/articleView?id=005298916&language=en_US&type=1) before booking. MuleSoft Developer I is a prerequisite for Developer II."
       },
       {
-        "heading": "Anypoint Platform and the development lifecycle",
         "body": "Anypoint Platform supports the integration lifecycle: design, develop, deploy, and manage. Anypoint Studio is the Eclipse-based environment for building Mule apps. Exchange is a catalog for APIs, connectors, templates, and examples. CloudHub hosts deployed Mule applications as an integration platform service. A common lifecycle is to design an API in API Designer, publish it to Exchange, implement it in Studio, deploy it to CloudHub, and manage it in Runtime Manager."
       },
       {
-        "heading": "Mule events, flows, and messages",
         "body": "A Mule event carries a message through an application. The message contains a payload and attributes; the event can also hold variables and an error when handling a failure. A flow starts with a source such as an HTTP Listener, file listener, or scheduler, then runs processors that transform, route, or call services. A subflow has no source and is called from another flow. Private flows are callable components rather than event sources. Know how the event and message change as processors run."
       },
       {
-        "heading": "DataWeave 2.0 transformations",
         "body": "DataWeave transforms, filters, and maps data. Common functions include map to transform array elements, filter to select elements, reduce to aggregate, pluck to process object entries, and groupBy to organize values by a key. Data types include String, Number, Boolean, Array, Object, Null, and Any. The header declares input and output MIME types. For example, `%dw 2.0 output application/json ---` identifies DataWeave 2 and produces JSON. Practise reading and writing common transformation scripts."
       },
       {
-        "heading": "API-first design with RAML",
         "body": "RAML 1.0 describes REST API contracts. Common parts include baseUri, version, mediaType, data types, traits, and resource types. Exchange API fragments can hold data types, traits, resource types, security schemes, and examples. In API-first work, design and mock the contract, share it for consumer feedback, and then implement it. Exchange’s Mocking Service lets consumers try the contract before implementation is complete."
       },
       {
-        "heading": "Error handling in Mule",
         "body": "Mule error handling uses Try scopes and On Error Continue or On Error Propagate handlers. On Error Continue runs the handler and lets the owning flow finish successfully with the handler’s result. On Error Propagate runs the handler and passes the error to the caller. Error types follow a hierarchy that includes ANY, CONNECTIVITY, EXPRESSION, ROUTING, and SECURITY. Choose a handler based on the error and whether the flow should succeed or return an error."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the MuleSoft Developer I exam",
     "intro": "The exam checks foundational Anypoint skills: building integrations in Studio, using connectors, transforming data with DataWeave, and deploying applications. Practise complete flows and syntax.",
     "blocks": [
       {
-        "heading": "Design Mule 4 flows",
         "body": "Understand flows with event sources, subflows called by reference, and private flows. Track how payload, attributes, and variables change as processors run."
       },
       {
-        "heading": "Work with DataWeave",
         "body": "Practise mapping, filtering, object transformations, reductions, plucking, flattening, and type coercion."
       },
       {
-        "heading": "Configure connectors",
         "body": "Review HTTP Listener and Request, Database, File/FTP, JMS/AMQP, and Salesforce connectors. Learn connection testing, pooling, and reconnection settings."
       },
       {
-        "heading": "Handle errors",
         "body": "Compare Try, On Error Continue, On Error Propagate, and global handlers. Recognize error types such as MULE:CONNECTIVITY and HTTP:UNAUTHORIZED."
       },
       {
-        "heading": "Deploy to CloudHub",
         "body": "Review CloudHub 1.0 environment selection, worker size and count, deployment properties, and application monitoring."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After Developer",
     "intro": "Build on your MuleSoft development knowledge with these related Salesforce credentials:",
     "links": [
       {

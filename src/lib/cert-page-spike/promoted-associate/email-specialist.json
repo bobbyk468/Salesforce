@@ -27,7 +27,6 @@
   ],
   "practiceQuestionsIntroSuffix": "Choose an answer, then check it to see whether it is correct and review the explanation.",
   "whoIsThisFor": {
-    "heading": "Who should take the Marketing Cloud Engagement Email Specialist exam?",
     "personas": [
       {
         "label": "Marketing Cloud email practitioners",
@@ -44,7 +43,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Email Specialist exam?",
     "summary": "The exam guide covers email planning, content creation and delivery, automation, subscriber and data management, and analytics. It tests practical choices across the Marketing Cloud email workflow.",
     "bullets": [
       "<strong>60 scored questions</strong> in 90 minutes, plus up to five unscored questions that do not count.",
@@ -55,7 +53,6 @@
     "passRateGuidance": "Use timed practice to find gaps, then return to the official exam objectives. For each question, explain why the correct feature fits and why the alternatives do not."
   },
   "examFormat": {
-    "heading": "Marketing Cloud Email Specialist exam format",
     "intro": "The exam is proctored online or in person. The official guide covers five areas of email marketing practice.",
     "scenarioPercent": "The guide does not state a scenario-question percentage. Prepare by applying the objectives to realistic audience, content, automation, deliverability, and analytics needs.",
     "bestWayToPass": [
@@ -66,7 +63,6 @@
     ]
   },
   "differentiation": {
-    "heading": "Email Specialist readiness and common traps",
     "intro": "Prepare for how Marketing Cloud behaves during real sends, not just the names of the features.",
     "commonTraps": [
       {
@@ -127,58 +123,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Email Specialist: core concepts",
     "blocks": [
       {
-        "heading": "Email Authentication and Deliverability",
         "body": "SPF identifies which sending servers are authorized for a domain. DKIM adds a cryptographic signature that receiving systems can verify with the domain’s public key. DMARC tells receivers how to handle messages that fail SPF or DKIM checks, using a policy such as none, quarantine, or reject. The Sender Authentication Package bundles key domain and sending configuration. Understand what each mechanism verifies and how reputation, complaints, and bounce handling affect delivery."
       },
       {
-        "heading": "Subscribers, Lists, and Data Extensions",
         "body": "All Subscribers holds subscriber status used across sends. Publication Lists manage preferences for particular content types. Suppression Lists exclude addresses from sends, and Auto-Suppression Lists can apply exclusions across sends. Data Extensions store structured records and custom fields for segmentation and personalization. Subscriber keys identify contacts consistently. Global unsubscribes take precedence over more specific audience selections."
       },
       {
-        "heading": "Send Classifications and Message Type",
         "body": "Send classifications combine sender and delivery settings with the commercial or transactional treatment of a send. Commercial messages require the relevant unsubscribe handling. Transactional messages must be genuinely tied to a transaction and should not be used to bypass marketing consent. Select the classification that matches the message purpose and the organization’s compliance requirements."
       },
       {
-        "heading": "AMPscript for Personalization",
         "body": "Lookup retrieves a value from a Data Extension, while LookupRows returns matching rows. AttributeValue reads a subscriber or send-context attribute, and IIF provides a conditional expression. These functions can personalize content when used with the correct data and keys. Practice following short snippets and checking how missing values are handled."
       },
       {
-        "heading": "Tracking and Email Metrics",
         "body": "Tracking reports include sends, deliveries, opens, clicks, bounces, unsubscribes, and complaints. Delivered messages are generally calculated after bounce handling. Open rate and click-to-open rate answer different questions; CTOR compares clicks with opens. Hard bounces are permanent failures and soft bounces are temporary failures. Match each metric to the business question and interpret tracking data with its known limitations."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Email Specialist exam",
     "intro": "The exam spans the full send workflow, from audience and content through delivery and reporting. Focus on the data model and the reason each send setting exists.",
     "blocks": [
       {
-        "heading": "Review Subscriber and Audience Data",
         "body": "Understand All Subscribers, Publication Lists, Suppression Lists, Data Extensions, and how status affects eligibility. Choose the audience structure that fits the data and consent needs."
       },
       {
-        "heading": "Practice Personalization",
         "body": "Read AMPscript examples using lookups, subscriber attributes, conditions, and fallback behavior. Explain the rendered result rather than memorizing function names."
       },
       {
-        "heading": "Choose Between Automation Tools",
         "body": "Use Journey Builder for customer journeys and Automation Studio for scheduled or event-driven operational work. Check which activities fit each process."
       },
       {
-        "heading": "Protect Deliverability",
         "body": "Know how authentication, IP warming, bounces, complaints, and unsubscribe handling affect delivery and reputation."
       },
       {
-        "heading": "Interpret Tests and Reports",
         "body": "Review A/B testing choices and delivery, open, click, and bounce metrics. Select measures that answer the specific campaign question."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related marketing credentials",
     "intro": "After Email Specialist, consider a related Marketing Cloud Engagement or Account Engagement credential.",
     "links": [
       {

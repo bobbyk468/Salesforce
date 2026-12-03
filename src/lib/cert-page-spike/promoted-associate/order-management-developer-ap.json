@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who was the Order Management Developer AP exam for?",
     "personas": [
       {
         "label": "Developers extending OMS",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How difficult was the Order Management Developer AP exam?",
     "summary": "Salesforce no longer offers this exam. Before registration closed, it tested hands-on Order Management development, including APIs, Apex, Flow, and integrations. Candidates needed to understand how these parts work together in a customer implementation.",
     "bullets": [
       "<strong>60 scored questions</strong> in 90 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "For future study of Order Management development, use Salesforce documentation and build small examples with Apex, Flow, and integrations. The exam is no longer available to book or take."
   },
   "examFormat": {
-    "heading": "What was the Order Management Developer AP exam format?",
     "intro": "Salesforce has ended registration and exam delivery. The official guide listed 60 scored multiple-choice questions, up to five unscored questions, 90 minutes, and a 70% passing score. The credential is scheduled to retire on February 1, 2027.",
     "scenarioPercent": "The guide covered Order Management data and domain knowledge, platform development and integration, reference implementations, Omnichannel Inventory, and advanced use cases. Questions asked candidates to apply these skills to customer requirements.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Order Management Developer AP: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Order data and APIs",
         "body": "Order Management uses related records to represent an order and its later activity. Learn how order data is imported, converted, queried, and updated. Salesforce APIs can create records in real time. Choose an API that fits the data and integration need, and handle errors so failed requests can be investigated or safely retried."
       },
       {
-        "heading": "Automation and platform development",
         "body": "Use Flow for supported low-code automation and Apex when the requirement needs custom code. Apex actions can be called from Flow and other Salesforce features. Keep automation bulk-safe, and test both successful work and failures."
       },
       {
-        "heading": "Integrations and order management design",
         "body": "An Order Management project may connect Commerce, payment, invoicing, warehouse, or other systems. Map what each system does and when it sends or receives data. Use platform features such as triggers, events, and notifications where they fit the integration."
       },
       {
-        "heading": "Reference frameworks and historical data",
         "body": "The exam guide included Salesforce reference implementations and frameworks for importing historical orders and resolving customer records. Learn what each framework supports before recommending it; a framework does not replace the need to map the customer’s data and process."
       },
       {
-        "heading": "Omnichannel Inventory and advanced cases",
         "body": "Omnichannel Inventory helps coordinate availability across locations and channels. Consider how it connects with Order Management and Commerce. The guide also covered more involved requirements such as bulk orders, fraud detection, and remorse periods."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to study Order Management development topics",
     "intro": "The exam is no longer available. These study notes follow the topics in Salesforce’s Order Management Developer exam guide.",
     "blocks": [
       {
-        "heading": "Order data and APIs",
         "body": "Practice importing historical order data and creating records through APIs. Know how to choose between available approaches and how to check the result."
       },
       {
-        "heading": "Platform development",
         "body": "Build a small Apex action that can be used from Flow. Test normal results, errors, and bulk inputs."
       },
       {
-        "heading": "Platform integration",
         "body": "Map the information that Commerce, payment, and external systems send or receive. Consider timing, error handling, and which platform feature fits each connection."
       },
       {
-        "heading": "Reference implementations",
         "body": "Review Salesforce’s listed frameworks for historical imports, customer record resolution, and B2C Commerce use cases. Be ready to explain what each one is designed to support."
       },
       {
-        "heading": "Omnichannel Inventory",
         "body": "Study how inventory availability connects to Order Management and Commerce. Match the design to the customer’s channels, locations, and order process."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "AP credentials pair well with core platform certifications. Consider:",
     "links": [
       {

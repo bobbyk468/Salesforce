@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who was the Order Management Administrator AP exam for?",
     "personas": [
       {
         "label": "Order fulfillment administrators",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Can I still take the Order Management Administrator AP exam?",
     "summary": "No. Salesforce ended registration for this exam on July 24, 2026, and the last exam date was August 31, 2026. The credential is scheduled to retire on February 1, 2027.",
     "bullets": [
       "<strong>Registration has ended.</strong> New exam bookings are no longer available.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "You cannot book this exam now. For information about an existing credential and next steps, check Salesforce’s official retirement information."
   },
   "examFormat": {
-    "heading": "What Was the Order Management Administrator AP Exam Format?",
     "intro": "Salesforce no longer offers this exam. These details describe its former format.",
     "scenarioPercent": "Questions often described an order at a certain stage, such as a partial cancellation or return, and asked which record, flow, or setting handled it.",
     "bestWayToPass": [
@@ -57,58 +54,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Order Management Admin AP: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Order Lifecycle and Order Summary",
         "body": "An order usually arrives from a commerce store or another system as an **Order**. Order Management creates an **Order Summary**, the main record for later fulfillment, changes, and returns. **Order Item Summaries** represent the products in the order. **Order Delivery Group Summaries** group items by delivery address and method. The original Order records what was submitted. Later changes are tracked against the Order Summary so teams can compare the original order with its current state."
       },
       {
-        "heading": "Fulfillment and Inventory",
         "body": "Order Management creates **Fulfillment Orders** for the locations that will ship items. A **Location** may be a warehouse or store. Routing logic, often in a flow, decides which location should fulfill each item, such as the closest location with stock. One Order Summary can be split across several Fulfillment Orders. Warehouse staff or another system updates each Fulfillment Order as items are picked, packed, and shipped. An invoice can be created and payment captured when items ship."
       },
       {
-        "heading": "Cancellations, Returns, and Refunds",
         "body": "Before an item ships, a customer can cancel it. Order Management creates a **Change Order** and updates the Order Summary totals. After an item ships, the customer can return it through a **Return Order** with **Return Order Line Items**. When the return is received, the item is marked as returned and a refund can be issued through a **credit memo**. Service agents can use built-in actions from the Order Summary. The system records the reason for the return for reporting."
       },
       {
-        "heading": "Prices, Discounts, Taxes, and Payments",
         "body": "The original order provides prices, discounts, and taxes. Order Management stores these values on the Order Summary and its item summaries. When an item is cancelled or returned, the system calculates the refund, including the item’s share of order-level discounts and tax. A goodwill discount is recorded as a price adjustment so totals stay correct. **Payment Summaries** show what was authorized, captured, or refunded."
       },
       {
-        "heading": "Commerce Integration and Omnichannel Inventory",
         "body": "**Omnichannel Inventory** tracks stock at different locations. **Location groups** let a store show availability across a set of locations, such as warehouses in one country. When a customer places an order, inventory is **reserved** so the same stock is not sold twice. The reservation moves to the location that fulfills the order. Order Management can connect to B2C or B2B Commerce and to warehouse or ERP systems through APIs and events. Failed automated steps can create **process exceptions** for agents to review."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "Order Management Administrator AP: Topics the Exam Covered",
     "intro": "Salesforce no longer offers this exam. These notes summarize the order-management topics it assessed.",
     "blocks": [
       {
-        "heading": "Understand the Main Records",
         "body": "Order stores the submitted order. Order Summary tracks its current state. Fulfillment Orders track shipping work. Change Orders track cancellations and adjustments; Return Orders track returns."
       },
       {
-        "heading": "Route Orders to Locations",
         "body": "Routing decides which location fulfills each item, often through a flow. One order can be split across locations."
       },
       {
-        "heading": "Follow the Order Lifecycle",
         "body": "The Order Summary shows the current state. Flows run many lifecycle steps and can be configured by administrators."
       },
       {
-        "heading": "Process Cancellations and Returns",
         "body": "A Change Order tracks a cancellation before shipping. A Return Order tracks a return after shipping. Refunds can use credit memos."
       },
       {
-        "heading": "Connect Commerce and Inventory",
         "body": "Commerce sends orders to Order Management. Order Management handles fulfillment, while Omnichannel Inventory tracks stock across locations."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related Commerce and Service Certifications",
     "intro": "These credentials cover related Commerce and Service topics:",
     "links": [
       {

@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Tableau Consultant exam?",
     "personas": [
       {
         "label": "Analytics consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Tableau Consultant exam?",
     "summary": "This exam covers end-to-end Tableau delivery, not only view creation. It tests how you gather needs, prepare data, build useful dashboards, and publish and govern content on Tableau Cloud or Server.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practise turning a broad request into a data source and dashboard, publishing it with suitable access, and explaining your decisions. Aim for 75% or higher on practice tests."
   },
   "examFormat": {
-    "heading": "Tableau Consultant exam format",
     "intro": "The proctored exam is available online or at a test centre. Many questions ask how to respond to a client situation.",
     "scenarioPercent": "Scenarios may describe an unused dashboard, a shared data source that performs poorly, or another client challenge. Choose the next step that addresses the stated need.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Tableau Consultant: concepts to practise",
     "blocks": [
       {
-        "heading": "Discover needs and define the solution",
         "body": "Begin by finding the decision the client needs to make. Ask who will use the result, how current the data must be, and what process they follow today. These answers shape the design: executives may need a few clear measures, while analysts may need filters and detail. Agree on measure definitions in writing to avoid disputes later. Decide whether logic belongs in the source system, Tableau Prep, a published data source, or a workbook."
       },
       {
-        "heading": "Prepare data with Tableau Prep",
         "body": "Tableau Prep Builder cleans and reshapes data before it reaches a workbook. Steps can clean values, rename or split fields, filter records, change data types, join or union tables, aggregate, and pivot columns into rows. You can output the result as an extract or publish it as a source. Doing shared preparation upstream lets multiple workbooks use the same logic. Prep flows can run on a schedule to keep outputs current."
       },
       {
-        "heading": "Publish and govern shared sources",
         "body": "A published data source on Tableau Cloud or Server can be reused by many workbooks. It can include joins, calculations, field names, descriptions, and permissions. This helps prevent different workbooks from defining a measure in different ways. Certification signals that a source is reviewed and trusted. Set refresh timing according to freshness needs; an extract reduces repeated source queries but is current only after its last refresh, while a live connection queries the source directly."
       },
       {
-        "heading": "Design dashboards for their users",
         "body": "Design for the audience and the device. Lead with the key finding, then provide breakdowns and detail. Actions can let a selection in one view filter or highlight another. Keep filters focused because they take attention and can affect performance. Size the dashboard for the screen people will use. Apply color deliberately to guide attention, and consider separate focused dashboards when audiences need different levels of detail."
       },
       {
-        "heading": "Publish, manage access, and support adoption",
         "body": "Tableau Cloud and Server organize content in projects. Manage permissions by group at the project level where possible, and decide who can view, edit, or publish. Subscriptions send a view on a schedule; data-driven alerts notify users when a measure crosses a threshold. Launch to a small group, review usage, and respond to early feedback. A dashboard that people do not use has not delivered its intended value."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Tableau Consultant exam",
     "intro": "Choose the answer that best fits the client’s audience, data, and constraints, even when other options could also work.",
     "blocks": [
       {
-        "heading": "Start with discovery",
         "body": "Identify the audience, the decision to support, required data freshness, and the current process before selecting a design."
       },
       {
-        "heading": "Place transformations for reuse",
         "body": "Prefer the source system, then Tableau Prep, then a published data source, and finally workbook logic when it must be view-specific."
       },
       {
-        "heading": "Use governed data sources",
         "body": "A shared, trusted source helps keep measures consistent across workbooks."
       },
       {
-        "heading": "Design for the audience",
         "body": "Show the key finding first, limit filters, use color with care, and size dashboards for the device viewers use."
       },
       {
-        "heading": "Check adoption",
         "body": "Subscriptions and alerts can bring users back. Start with a small launch group, review usage, and address feedback."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Tableau Certifications",
     "intro": "Good next steps after Tableau Consultant:",
     "links": [
       {

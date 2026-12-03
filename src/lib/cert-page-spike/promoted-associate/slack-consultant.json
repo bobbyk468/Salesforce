@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Slack Consultant exam for?",
     "personas": [
       {
         "label": "Implementation Consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Slack Consultant Exam Hard?",
     "summary": "This exam covers how a consultant delivers Slack for a client: discovery, Enterprise Grid design, migration, policies and settings, channel strategy, governance, and helping people learn it.",
     "bullets": [
       "<strong>60 scored questions</strong> in 90 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Hands-on experience with a Slack rollout, including training and adoption, can help. Aim for at least 80% on practice tests before booking."
   },
   "examFormat": {
-    "heading": "Slack Consultant Exam Format Explained",
     "intro": "The exam is proctored online or at a test center. Many questions describe a company situation and ask what a consultant should recommend.",
     "scenarioPercent": "Questions may cover a merger, a security requirement, or low adoption. Look for the company’s goal and constraints before choosing a recommendation.",
     "bestWayToPass": [
@@ -59,58 +56,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Slack Consultant: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Salesforce and Slack Integration",
         "body": "The **Salesforce apps for Slack** let people search, view, and update records and receive alerts without leaving Slack. **Salesforce Flow** can post to a channel or create a channel after an event, such as a large deal closing. Teams can use a channel for an account or major case so everyone can coordinate in one place. **Agentforce** and other AI features can also work in Slack. Use the simplest option that meets the need, and keep Salesforce as the system of record."
       },
       {
-        "heading": "Slack for Customer Service",
         "body": "Support teams can use **swarming** when a case is difficult: an agent brings experts into a Slack channel linked to the case so they can work on it together. Teams can send alerts about urgent cases or missed service targets to the right channel. Useful answers from these discussions may later become Knowledge articles. The goal is to help customers faster and reduce email follow-ups between agents."
       },
       {
-        "heading": "Workflow Builder and Salesforce Flow",
         "body": "**Workflow Builder** lets people create simple no-code workflows in Slack, such as a request form that posts to a channel for approval. A workflow starts with a **trigger**, such as a shortcut, a new channel member, or a schedule, then runs **steps**, which may connect to other apps. Use **Salesforce Flow** when a process changes Salesforce data or needs complex rules. It can send results to Slack. Assign owners to workflows and review them so unused workflows do not build up."
       },
       {
-        "heading": "Data Governance and Compliance",
         "body": "Admins use **retention policies** to set how long messages and files are kept. **Legal holds** and **eDiscovery** support legal requests. **Data loss prevention** can detect sensitive information, such as payment card numbers, in messages. **Enterprise Key Management** lets a company manage its encryption keys, and **data residency** keeps data in a selected region. Use **SSO** for sign-in and **SCIM** to create or remove user accounts from the company identity system. Set clear rules for channel creation and invitations to outside users."
       },
       {
-        "heading": "Adoption and Change Management",
         "body": "A Slack rollout works only when people use it. Start with clear goals and a few useful cases, such as moving project discussions out of email. Recruit **champions** in each team to help coworkers. Set **channel naming rules** and explain when to use channels or direct messages. Offer short training that relates to people’s work. Track active users, channel messages compared with DMs, and changes in internal email use. Adjust the plan based on what you learn."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Slack Consultant Exam",
     "intro": "Questions describe a company’s goals or limits. Identify the real problem first; the best answer may be a change to people or processes, not a new feature.",
     "blocks": [
       {
-        "heading": "Choose Useful First Use Cases",
         "body": "Start with a few important use cases that support business goals. Expand after teams have learned what works."
       },
       {
-        "heading": "Choose the Right Workflow Tool",
         "body": "Use Workflow Builder for simple Slack processes. Use Salesforce Flow when the process changes Salesforce data or needs complex logic."
       },
       {
-        "heading": "Connect Slack with Salesforce",
         "body": "Bring relevant records and alerts into channels where teams work, and keep Salesforce as the source of truth."
       },
       {
-        "heading": "Support Adoption",
         "body": "Use champions, training, clear channel rules, and goals you can measure. Adding features alone rarely solves low adoption."
       },
       {
-        "heading": "Set Governance Rules",
         "body": "Review retention, legal holds, data loss prevention, SSO, SCIM, channel creation, and external sharing."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Consultant Certifications",
     "intro": "Good next steps after Slack Consultant:",
     "links": [
       {

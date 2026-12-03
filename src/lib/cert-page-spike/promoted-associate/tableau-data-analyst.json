@@ -16,7 +16,6 @@
     }
   ],
   "whoIsThisFor": {
-    "heading": "Who should take the Tableau Data Analyst exam?",
     "personas": [
       {
         "label": "Business intelligence analysts",
@@ -33,7 +32,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Tableau Data Analyst exam?",
     "summary": "This exam goes beyond the Desktop Foundations credential. It checks whether you can answer questions with data, including choosing the right level of detail for calculations, applying filters in the right order, and selecting a suitable chart.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -44,7 +42,6 @@
     "passRateGuidance": "Practise explaining why a FIXED expression may ignore a dimension filter and when a table calculation is a better fit. Aim for at least 75% on practice tests, and create the examples yourself."
   },
   "examFormat": {
-    "heading": "Tableau Data Analyst exam format",
     "intro": "The proctored exam is available online or at a test centre. Questions may ask you to select a chart, calculation, or filter for a business need, or explain an unexpected result.",
     "scenarioPercent": "A scenario may ask which chart or calculation best answers a business question, or why a filtered view displays an unexpected value.",
     "bestWayToPass": [
@@ -73,58 +70,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Tableau Data Analyst: concepts to practise",
     "blocks": [
       {
-        "heading": "Level of detail expressions",
         "body": "Most calculations use the dimensions currently in the view. Level of detail (LOD) expressions let you specify another granularity. FIXED calculates at the dimensions you name, regardless of dimensions in the view. For example, `{FIXED [Customer]: SUM([Sales])}` returns each customer’s total even when the view is split by month. INCLUDE adds a dimension that is not in the view; EXCLUDE removes one that is. A common exam point is that FIXED is evaluated before dimension filters, so a dimension filter may not change a FIXED result unless it is made a context filter."
       },
       {
-        "heading": "Filter types and order of operations",
         "body": "Filter order explains many unexpected values. Extract filters run first, followed by data source filters, context filters, dimension filters, measure filters, and table calculation filters. FIXED expressions are computed after context filters but before dimension filters. Making a filter a context filter can therefore change a FIXED result. Top N filters are evaluated after context, so context filters can change which members qualify."
       },
       {
-        "heading": "Calculated fields and table calculations",
         "body": "A regular calculated field works with underlying data before aggregation. A table calculation operates on results already returned to the view. Running totals, percent of total, rank, difference, and moving averages are common examples. Table calculations depend on addressing and partitioning: the direction of calculation and the point where it restarts. Use a regular calculation for logic about source data and a table calculation when the result depends on the displayed view."
       },
       {
-        "heading": "Parameters, sets, groups, and bins",
         "body": "A parameter is a value a user can select, such as a threshold or measure. It does not filter data by itself; reference it in a calculation, filter, or title. A set stores a fixed or rule-based selection of members and can compare groups. A group combines members under one category, such as grouping small categories as Other. Bins divide a continuous measure into ranges for a histogram."
       },
       {
-        "heading": "Connections, performance, and dashboards",
         "body": "A live connection queries the source when users view a workbook. An extract stores a Tableau-formatted copy that can be filtered or aggregated, supports offline use, and is only as fresh as its last refresh. Reduce unnecessary data, avoid overly wide crosstabs, and limit dashboard filters. Actions can let a selection in one sheet filter or highlight another. Size views for their actual use and keep each dashboard focused on a question."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Tableau Data Analyst exam",
     "intro": "For each scenario, identify the business question, calculation granularity, and filter order that should produce the needed result.",
     "blocks": [
       {
-        "heading": "Select a chart for the task",
         "body": "Use bars to compare categories, lines to show change over time, and scatter plots to compare two measures. Use pie or treemap views sparingly for part-to-whole comparisons."
       },
       {
-        "heading": "Understand LOD expressions",
         "body": "FIXED calculates at named dimensions, INCLUDE adds a dimension, and EXCLUDE removes one. FIXED is evaluated before dimension filters."
       },
       {
-        "heading": "Learn filter order",
         "body": "The order runs from extract and data source filters through context, dimension, and measure filters, then table calculations. Context can make a FIXED expression respect a filter."
       },
       {
-        "heading": "Make dashboards interactive",
         "body": "Filter and highlight actions connect sheets. Parameters can let viewers choose a measure or threshold."
       },
       {
-        "heading": "Keep workbooks responsive",
         "body": "Use extracts when they fit the freshness need, reduce rows and fields, and keep views focused."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Tableau Certifications",
     "intro": "Build on your Tableau analytics knowledge with these related Salesforce credentials:",
     "links": [
       {

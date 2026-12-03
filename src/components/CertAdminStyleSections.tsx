@@ -1,3 +1,4 @@
+import { sharedHeading } from '@/lib/cert-headings'
 import type { WhoIsThisFor, ExamDifficulty, ExamFormat } from '@/lib/cert-page-spike/types'
 import { getExamLogistics } from '@/lib/cert-seo-data'
 
@@ -74,12 +75,12 @@ export function ExamFormatSection({ slug, data }: { slug: string; data: ExamForm
 
         {data.scenarioPercent && (
           <>
-            <h3 className="text-base font-semibold text-gray-900 mb-2">How Many Questions Are Scenario-Based?</h3>
+            <h3 className="text-base font-semibold text-gray-900 mb-2">{sharedHeading('format.scenarioShare')}</h3>
             <p className="text-sm text-gray-700 mb-3">{data.scenarioPercent}</p>
           </>
         )}
 
-        <h3 className="text-base font-semibold text-gray-900 mb-2">Best Way to Pass on Your First Attempt</h3>
+        <h3 className="text-base font-semibold text-gray-900 mb-2">{sharedHeading('format.bestWay')}</h3>
         <ul className="text-sm text-gray-700 space-y-2 list-disc list-inside">
           {data.bestWayToPass.map((tip, i) => (
             <li key={i} dangerouslySetInnerHTML={{ __html: tip }} />

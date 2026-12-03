@@ -34,7 +34,6 @@
     }
   ],
   "whoIsThisFor": {
-    "heading": "Who is the Slack Developer exam for?",
     "personas": [
       {
         "label": "Slack app developers",
@@ -51,7 +50,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Slack Developer Exam Hard?",
     "summary": "This exam checks hands-on Slack app development. You should know Bolt, Block Kit, OAuth, and event handling. Reading about these tools is not a substitute for building an app.",
     "bullets": [
       "<strong>60 scored questions</strong> in 90 minutes, plus up to five unscored questions that do not count.",
@@ -62,7 +60,6 @@
     "passRateGuidance": "Before booking, build a working Slack app with Block Kit interactions, a slash command, event subscriptions, and an OAuth installation flow."
   },
   "examFormat": {
-    "heading": "Slack Developer Exam Format Explained",
     "intro": "The exam is proctored online or at a test center. Questions describe an app requirement and ask which Slack API, event, scope, or interface component fits.",
     "scenarioPercent": "A scenario may ask you to choose a Block Kit layout, subscribe to an event, handle a slash command, or request an OAuth scope. Identify what the app must do before choosing a tool.",
     "bestWayToPass": [
@@ -95,58 +92,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Slack Developer: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Slack APIs, Bolt, and Authentication",
         "body": "The **Bolt** framework for Node.js, Python, and Java helps developers build Slack apps. It handles **OAuth**, event delivery, and middleware. A **bot token** acts as the app in a workspace; a **user token** acts for a specific user. The OAuth 2.0 installation flow lets people add an app to other workspaces. **Socket Mode** receives events over a WebSocket and does not need a public HTTP endpoint, which can help during development or behind a firewall. HTTP event delivery needs a reachable endpoint and request verification."
       },
       {
-        "heading": "Slack App Surfaces: Home, Messages, and Modals",
         "body": "The **App Home** is a private space for each user. An app updates it with the `views.publish` API. **Messages** appear in channels or direct messages and can include interactive Block Kit elements. **Modals** open from actions such as buttons or slash commands and can collect information in one or more steps. Use App Home for a personal app view, messages for updates and actions, and modals for forms. Choose the surface that matches the task."
       },
       {
-        "heading": "Block Kit Interactive Components",
         "body": "**Block Kit** is Slack’s framework for app layouts. Common blocks include Section, Actions, Input, Context, Header, and Divider. Common elements include buttons, static menus, date pickers, and text fields. Developers can use Block Kit Builder to create and preview a layout. When someone uses a component, Slack sends a payload such as `block_actions` for a button click or `view_submission` for a modal form to the app. The app should match the component to the interaction it needs."
       },
       {
-        "heading": "Events API and Slash Commands",
         "body": "The **Events API** sends subscribed workspace events, such as messages, new members, and reactions, to an app. Subscribe only to events the app needs. Slack expects an acknowledgement within three seconds; acknowledge first, then process longer work in the background. **Slash commands** are registered in app settings and sent to the app as HTTP POST requests. Know how the required event or command is configured and how the app handles its payload."
       },
       {
-        "heading": "App Security: Tokens and Request Verification",
         "body": "Never put bot tokens in client-side code or source control. Store them in environment variables or a secrets manager. Slack signs incoming requests with the app’s signing secret. Check the `X-Slack-Signature` with HMAC-SHA256 so the app can reject fake requests. Rotate OAuth tokens when needed. Request only the OAuth scopes the app needs; this follows the principle of least privilege."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Slack Developer Exam",
     "intro": "The exam checks how to build and secure Slack apps. Learn what each API and interface component does, then match it to the app’s needs.",
     "blocks": [
       {
-        "heading": "Bolt Framework",
         "body": "Practice app setup, event handlers, action handlers, shortcuts, and OAuth 2.0 installation with Bolt."
       },
       {
-        "heading": "Block Kit Interfaces",
         "body": "Learn common blocks and elements for interactive messages, forms, buttons, menus, and modals. Use Block Kit Builder to preview layouts."
       },
       {
-        "heading": "Events and Interactions",
         "body": "Know how the Events API sends subscribed events, how to configure subscriptions, and how to handle modal and button actions."
       },
       {
-        "heading": "Workflow Steps",
         "body": "Learn how `workflow_step_edit` and `workflow_step_execute` configure and run custom workflow steps."
       },
       {
-        "heading": "App Distribution and Security",
         "body": "Review how to distribute apps, use OAuth scopes, store tokens safely, verify Slack request signatures, and serve requests over HTTPS."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After Developer",
     "intro": "After this certification, common next steps in the developer track:",
     "links": [
       {

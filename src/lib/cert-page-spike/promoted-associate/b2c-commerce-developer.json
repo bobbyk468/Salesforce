@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the B2C Commerce Developer exam?",
     "personas": [
       {
         "label": "B2C Commerce developers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the B2C Commerce Developer exam?",
     "summary": "This exam covers a wide range of B2C Commerce development work. The 65% passing score is one part of the challenge; you also need to understand SFRA, templates, scripting, APIs, data, and Business Manager. Hands-on experience helps connect these topics.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Use a B2C Commerce sandbox to build a custom controller, extend an SFRA template, and configure a job in Business Manager. Practice explaining why each pattern fits the task."
   },
   "examFormat": {
-    "heading": "B2C Commerce Developer exam format",
     "intro": "You can take the exam online with a proctor or at a test center. Questions cover practical development choices across the platform.",
     "scenarioPercent": "Some questions describe a storefront change and ask which SFRA pattern, controller approach, or API fits. Review cartridge path order, template overrides, and OCAPI resource settings.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "B2C Commerce Developer exam: key concepts",
     "blocks": [
       {
-        "heading": "SFRA Architecture: Cartridges & Overrides",
         "body": "**SFRA** is Salesforce B2C Commerce’s reference storefront architecture. It uses **cartridges**, which package controllers, templates, models, and static files. The cartridge path in **Business Manager** sets priority: a cartridge earlier in the path wins when files share a location. To customize the storefront, put changes in your own cartridge and leave the base cartridge intact. In controllers, `server.extend` adds behavior to a route, while `server.replace` replaces it. Understand how path order affects which version runs."
       },
       {
-        "heading": "Controllers, Scripts & Server-Side Logic",
         "body": "SFRA controllers are JavaScript modules that use the `server` framework. Routes handle requests such as GET and POST, then render a template or return JSON. Middleware can add checks such as authentication, CSRF protection, or consent handling. Keep reusable business logic in models, helpers, or script modules instead of repeating it in controllers. The `dw.*` APIs provide access to server-side Commerce features. Custom scripts in `cartridge/scripts/` can hold logic shared by several routes. Be mindful of platform limits when a script queries or processes data."
       },
       {
-        "heading": "Templates (ISML) & Client-Side Assets",
         "body": "**ISML** is the server-side language used to build storefront pages. `<isinclude>` inserts another template, `<isloop>` repeats content for a collection, `<isset>` assigns a value, and `<isif>` handles a condition. Resource bundles store text for different locales. Put static JavaScript, CSS, and images in `cartridge/static/` and reference them with `URLUtils.staticURL()`. SFRA uses build tools such as Webpack to prepare browser code and SASS to produce CSS. Controllers pass data to templates through `pdict`. Keep dynamic content and caching behavior in mind when extending a page."
       },
       {
-        "heading": "Jobs, Feeds & Business Manager Configuration",
         "body": "Commerce Cloud jobs run scripts on a schedule or when started by an administrator. Teams use them for tasks such as importing product or inventory feeds and exporting orders. Configure job steps in **Business Manager**. **IMPEX** supports bulk import and export using formats such as XML and CSV. **Site Preferences** hold settings that administrators can change and code can read through `dw.system.Site.current.preferences`. **Custom Attributes** add fields to standard objects such as products, orders, or customers. Know where to configure a job and how a controller reads a site preference."
       },
       {
-        "heading": "Testing, Debugging & Deployment",
         "body": "Teams use build tools such as `sgmf-scripts` and deployment tools such as `sfcc-ci` to prepare and upload cartridges. Uploaded code is assigned to a code version, which is then activated. Use the Request Log and `dw.system.Logger` to investigate requests and application behavior. The Pipeline Profiler can help identify slow routes. Test controllers with dependencies that can be mocked, and use the project’s test tools and reports. For a release, understand the steps from uploading cartridges to activating the code version, and know where to look when errors appear in **Business Manager**."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the B2C Commerce Developer exam",
     "intro": "The exam checks whether you can build and troubleshoot B2C Commerce storefront features. Practice tracing a request through a controller, template, script, and any API or Business Manager settings it depends on.",
     "blocks": [
       {
-        "heading": "SFRA Structure",
         "body": "Know how controllers, models, and ISML templates work together, and how the cartridge path chooses which implementation runs."
       },
       {
-        "heading": "Controller Routes",
         "body": "Practice creating and extending routes with `server.get`, `server.post`, `server.append`, `server.prepend`, and `server.replace`. Add middleware for the needed checks and return either JSON or a rendered template."
       },
       {
-        "heading": "ISML Templates",
         "body": "Review tags such as `<isset>`, `<isif>`, `<isloop>`, and `<isinclude>`. Learn how templates use locale, currency, and content assets, and how caching affects dynamic page content."
       },
       {
-        "heading": "Scripts and Commerce APIs",
         "body": "Write reusable CommonJS modules and use the `dw.*` APIs for catalog, order, and customer tasks. Know how server-side scripts call external services through `dw.net.HTTPClient`."
       },
       {
-        "heading": "Business Manager Settings",
         "body": "Practice setting up catalogs, price books, promotions, and site preferences. Know how Business Manager settings relate to the storefront and how to manage cartridges with the tools used by your team."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After Developer",
     "intro": "After this certification, common next steps in the developer track:",
     "links": [
       {

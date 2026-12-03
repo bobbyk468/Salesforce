@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Sales Foundations exam for?",
     "personas": [
       {
         "label": "Sales representatives who use Salesforce",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Sales Foundations Exam Hard?",
     "summary": "This entry-level exam covers both Salesforce and the sales process. It asks how a deal moves from lead to close, what pipeline information means, and which Salesforce tool supports each step. It does not require configuration or coding.",
     "bullets": [
       "<strong>40 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "You are ready when you can follow a deal from lead to close in Salesforce and explain what a pipeline report shows. Aim for at least 80% on practice tests."
   },
   "examFormat": {
-    "heading": "Sales Foundations Exam Format Explained",
     "intro": "You can take the exam online with a proctor or at a test centre. Questions cover everyday sales work and the Salesforce features that support it.",
     "scenarioPercent": "Many questions describe a sales representative’s task, such as logging a call or following up on a stalled deal, then ask which Salesforce feature to use.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Sales Foundations: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Leads, Accounts, Contacts, and Opportunities",
         "body": "A **Lead** is a potential customer who has not yet been qualified. When the lead is ready, you can **convert** it to create an **Account** (the company), a **Contact** (the person), and usually an **Opportunity** (the potential deal). Conversion is a one-way step, so do it when the lead is qualified. An Account can be linked to many Contacts and Opportunities, which helps track ongoing business. Know which record holds each kind of information."
       },
       {
-        "heading": "The Pipeline and Forecast Categories",
         "body": "An **Opportunity** has a **stage** that shows its progress, an **amount**, and a **close date**. Stages have a **probability**, and open Opportunities together make up the pipeline. A **forecast category** groups stages into groups such as Pipeline, Best Case, Commit, and Closed. Managers use these categories to estimate what may close in a period. Keep close dates current so the pipeline gives a useful view of expected sales. Move deals to the next stage when they make real progress."
       },
       {
-        "heading": "Activities and Sales Productivity",
         "body": "A **Task** is a to-do, while an **event** is a calendar item such as a meeting. Both can be linked to a Lead, Contact, Account, or Opportunity so the activity history stays with the record. Emails can be logged automatically to make conversations visible to the team. The **Kanban** view lets representatives move Opportunities between stages. **Path** shows guidance and required fields for a stage. The Salesforce **mobile app** supports work away from a desk. **Chatter** lets a representative ask questions on a record and keep the replies with the deal."
       },
       {
-        "heading": "Products, Quotes, and Sales Teams",
         "body": "You can add **products** to an Opportunity from a **price book**, which lists products and their prices. A **quote** can be created from those products and sent to the customer. An **opportunity team** records who is working on a deal and what each person does. Larger deals may need approval before a discount is offered. This exam focuses on knowing what each feature is for, not on configuring it."
       },
       {
-        "heading": "Reports, Dashboards, and Forecasts",
         "body": "A **report** lists or summarizes records, such as open Opportunities expected to close this quarter. A **dashboard** displays information from several reports as charts on one screen. **Forecasting** rolls Opportunity amounts up through the team so managers can estimate what may close. **List views** show a filtered list of records on a tab. Be ready to choose between a filtered list, a summary, a visual overview, and a sales projection."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Sales Foundations Exam",
     "intro": "Questions describe a sales representative’s work and ask which Salesforce record or feature fits the task.",
     "blocks": [
       {
-        "heading": "Leads and Conversion",
         "body": "A Lead is an unqualified prospect. Converting it creates an Account and Contact, and usually an Opportunity. Conversion cannot be undone."
       },
       {
-        "heading": "Opportunity Management",
         "body": "The stage, amount, and close date describe a deal in the pipeline. Forecast categories group stages for sales projections."
       },
       {
-        "heading": "Activities",
         "body": "Use Tasks for to-dos and events for meetings. Link them to a record so the activity history stays together."
       },
       {
-        "heading": "Reports and Dashboards",
         "body": "Reports list or summarize records. Dashboards show information from several reports. List views give a filtered list of records."
       },
       {
-        "heading": "Teams and Quotes",
         "body": "Opportunity teams record who is working on a deal. Products and price books describe what is being sold; quotes present those products and prices to a customer."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications",
     "intro": "Build on your sales foundations knowledge with these related Salesforce credentials:",
     "links": [
       {

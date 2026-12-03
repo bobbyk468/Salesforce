@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Loyalty Management AP exam?",
     "personas": [
       {
         "label": "Loyalty program teams",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Loyalty Management AP exam?",
     "summary": "This is a moderate exam about earning and redeeming points, tier changes, and the processes that apply loyalty rules.",
     "bullets": [
       "<strong>50 scored questions</strong> in 75 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Create a small program in a trial org with two tiers and one promotion, then post sample transactions. Aim for at least 80% on practice questions before booking."
   },
   "examFormat": {
-    "heading": "Loyalty Management AP exam format",
     "intro": "Accredited Professional exams are delivered online. Questions commonly describe a loyalty program requirement:",
     "scenarioPercent": "A scenario may ask how to give double points on a weekend or renew a member’s Gold status. Select the program setting or process that implements the rule.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Loyalty Management AP: concepts to review",
     "blocks": [
       {
-        "heading": "Program structure, tiers, and points",
         "body": "A loyalty program contains its currencies, tiers, benefits, and rules. Qualifying points count toward a member’s tier status; non-qualifying points can be spent but do not affect status. Tier groups organize levels such as Silver, Gold, and Platinum. Each tier can have thresholds and benefits, such as free delivery or lounge access. Scheduled tier reviews determine whether a member advances, keeps their tier, or moves down."
       },
       {
-        "heading": "Accrual and redemption",
         "body": "A purchase, flight, or other activity is recorded as a transaction journal. Program processes evaluate journals and apply rules, such as awarding one point per dollar or a higher rate for Gold members. A redemption journal can trigger a process that subtracts points. Points can expire after a defined period, and the member ledger records balance changes so each earning, redemption, or expiry can be explained."
       },
       {
-        "heading": "Promotions and member engagement",
         "body": "Promotions encourage behavior such as earning double points on a weekend or receiving a bonus for a first purchase in a category. A promotion may set eligible members, products, dates, and caps. Vouchers give a member a reward or discount to use later. Badges and games can add engagement features. An Experience Cloud member portal can display points, tier, and vouchers."
       },
       {
-        "heading": "Partner programs",
         "body": "Loyalty programs may let members earn or redeem points with partners, such as earning hotel points through a car rental. Configure partner terms and track points issued or redeemed by each partner for settlement between companies. Partners commonly send transactions through APIs, after which the program’s journals and rules process them."
       },
       {
-        "heading": "Reporting and program value",
         "body": "Reports and Loyalty Analytics help teams review active membership, points earned and redeemed, tier changes, and promotion results. Points liability is the value of unspent points and an important finance measure. Combining loyalty, purchase, and marketing data—for example in Data Cloud—can support more relevant member offers."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Loyalty Management AP exam",
     "intro": "Translate each program requirement into a currency, tier, process, or promotion setting that will make it happen.",
     "blocks": [
       {
-        "heading": "Set up the program first",
         "body": "Create the program and currencies, then configure tier groups and tiers. Attach member benefits to the appropriate tier."
       },
       {
-        "heading": "Trace earning and redemption",
         "body": "Activities become transaction journals. Program processes apply rules to award or remove points."
       },
       {
-        "heading": "Review the member lifecycle",
         "body": "Members enroll, earn points, move between tiers, and may become inactive. Tier reviews and expiry rules manage changes over time."
       },
       {
-        "heading": "Configure partner activity",
         "body": "Partners can submit transactions. Track each partner’s points earned and redeemed for settlement."
       },
       {
-        "heading": "Use loyalty reporting",
         "body": "Monitor points liability, redemption, tier movement, and promotion results."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "Good next steps after Loyalty Management:",
     "links": [
       {

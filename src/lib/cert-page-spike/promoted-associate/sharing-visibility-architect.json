@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Sharing and Visibility Architect exam?",
     "personas": [
       {
         "label": "Admins focused on access control",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Sharing and Visibility Architect exam?",
     "summary": "Questions ask you to diagnose why a person can or cannot access a record. You must identify the responsible layer, such as object permissions, org-wide defaults, the role hierarchy, sharing rules, teams, or Apex sharing.",
     "bullets": [
       "<strong>60 scored questions</strong> in 120 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Hands-on experience with sharing models helps. Before booking, aim for 75% on practice questions and be ready to trace why a user can access a record."
   },
   "examFormat": {
-    "heading": "Sharing and Visibility Architect exam format",
     "intro": "You may take the proctored exam online or at a test centre. Most questions describe a record-access scenario.",
     "scenarioPercent": "Scenarios ask which users need specific records and which records must remain hidden. Choose the simplest design that grants only the required access.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Sharing and Visibility Architect: concepts to review",
     "blocks": [
       {
-        "heading": "Org-wide defaults set the baseline",
         "body": "Org-wide defaults (OWD) set the starting record access for an object: Private, Public Read Only, or Public Read/Write. Sharing mechanisms can grant more access but cannot remove access already granted by OWD. Start with the most restrictive level users need, then open access for other groups. Detail records in a master-detail relationship inherit access from the parent. Internal and external defaults may differ, but external access cannot be broader than internal access."
       },
       {
-        "heading": "Sharing through roles, rules, and teams",
         "body": "The role hierarchy can grant managers access to records owned below them. For custom objects, Grant Access Using Hierarchies may be turned off. Owner-based rules share by record owner; criteria-based rules share based on a field value. Account, Opportunity, and Case teams grant access to named people on a record. Manual shares are removed when ownership changes. Apex managed sharing handles more complex requirements and can persist after ownership changes when configured with a custom sharing reason."
       },
       {
-        "heading": "External user access",
         "body": "Experience Cloud users follow separate sharing options. Customer Community users do not have roles; sharing sets can grant access to records related to their Account or Contact. Share groups can extend access to internal users connected to those records. Partner and Customer Community Plus users have roles and can be included in sharing rules. Guest users are unauthenticated and have Private defaults; use guest user sharing rules to give them access. Check that internal sharing does not expose records externally."
       },
       {
-        "heading": "Object, field, and record permissions",
         "body": "Record sharing determines which rows a user may access. Object and field permissions control access to objects and columns. Every user has one profile; keep it minimal and add access with permission sets and permission set groups. A muting permission set can remove permissions granted through a group. Field-level security applies to pages, reports, list views, and APIs. Restriction rules can narrow visible records even when sharing would allow more."
       },
       {
-        "heading": "Performance and audit",
         "body": "Sharing recalculation can slow when one user owns many records or a parent has many child records. Ownership and account data skew can also cause locks. Distribute ownership where possible, place integration users outside the role hierarchy when appropriate, and defer sharing calculations during large changes. A record’s Sharing view explains access. Setup Audit Trail tracks configuration changes; Field History Tracking and Shield Field Audit Trail track data changes."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Sharing and Visibility Architect exam",
     "intro": "Identify who needs access, which records they need, and whether the users are internal or external. Then choose the narrowest setting that meets the requirement.",
     "blocks": [
       {
-        "heading": "Trace the access layers",
         "body": "Check object permissions first, then the record baseline and applicable sharing. Sharing cannot grant access to an object the user cannot read."
       },
       {
-        "heading": "Choose sharing rules by their basis",
         "body": "Use criteria-based rules when access depends on a field value and owner-based rules when it depends on record ownership. Formula fields are not supported in criteria-based rules."
       },
       {
-        "heading": "Separate external user types",
         "body": "Customer Community users use sharing sets and share groups. Partner and Customer Community Plus users can use roles and sharing rules. Guest users need guest user sharing rules."
       },
       {
-        "heading": "Recognize data skew",
         "body": "One owner with many records or one Account with many child records can slow sharing calculations. Consider ownership distribution and deferred recalculation."
       },
       {
-        "heading": "Use Apex for complex sharing",
         "body": "Use Apex managed sharing when configuration cannot express the rule, such as access based on a related record. A custom sharing reason can preserve shares after owner changes."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Architect Certifications",
     "intro": "Build on your security architecture knowledge with these related Salesforce credentials:",
     "links": [
       {

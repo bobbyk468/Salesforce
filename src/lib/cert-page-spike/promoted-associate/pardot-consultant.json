@@ -2,7 +2,6 @@
   "template": "associate",
   "expertInsight": "Salesforce now calls Pardot Marketing Cloud Account Engagement. The product name changed in 2022; the certification may still use the Pardot name. In study materials, look for both names.",
   "whoIsThisFor": {
-    "heading": "Who is the Account Engagement Consultant exam for?",
     "personas": [
       {
         "label": "B2B marketing automation consultants",
@@ -19,7 +18,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Account Engagement Consultant Exam Hard?",
     "summary": "The Account Engagement Consultant exam tests how you design a B2B marketing solution for a client. Be ready to connect scoring, grading, nurture programs, Salesforce sync, and campaign reporting to the client’s goals. Hands-on implementation experience helps you judge which design fits.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -30,7 +28,6 @@
     "passRateGuidance": "Use Salesforce’s current exam guide as your checklist. For each topic, practice explaining why a design fits the client’s goals and what trade-offs it creates."
   },
   "examFormat": {
-    "heading": "Account Engagement Consultant Exam Format Explained",
     "intro": "The exam is proctored online or at a test center. It uses multiple-choice questions about Account Engagement consulting work.",
     "scenarioPercent": "Many questions describe a B2B marketing goal and ask how to design the related scoring, nurture, Salesforce sync, or reporting approach.",
     "bestWayToPass": [
@@ -63,58 +60,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Account Engagement Consultant: Key Exam Concepts",
     "blocks": [
       {
-        "heading": "Plan the implementation",
         "body": "Start with the client’s marketing goals, teams, Salesforce setup, and data. Then decide how Account Engagement business units, user access, connector settings, and campaigns should be organized. Match the design to the client’s structure instead of adding complexity without a need."
       },
       {
-        "heading": "Choose the right automation",
         "body": "Engagement Studio is for nurturing prospects through a planned series of steps. Automation Rules evaluate criteria and can take ongoing actions. Segmentation Rules create a list based on criteria at a point in time. Choose the tool that fits the job and the timing the client needs."
       },
       {
-        "heading": "Align marketing and sales campaigns",
         "body": "Account Engagement campaigns commonly show a prospect’s first marketing touch. Salesforce campaigns and campaign influence support broader campaign tracking and opportunity reporting. Plan campaign hierarchy and member statuses so the teams can interpret the results consistently."
       },
       {
-        "heading": "Design scoring, grading, and segments",
         "body": "Scoring reflects a prospect’s activity, such as visits and email engagement. Grading reflects how well the prospect matches the client’s target profile. Scoring categories can separate interest in different products. Segmentation Rules create a list at a point in time, while Dynamic Lists keep matching records up to date."
       },
       {
-        "heading": "Report on business results",
         "body": "Choose reports that answer the client’s questions. Teams may need to see prospect activity, campaign performance, or how marketing relates to pipeline and revenue. Agree on the measures and data definitions before building dashboards."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Marketing Cloud Account Engagement Consultant Exam",
     "intro": "The consultant exam focuses on designing Account Engagement around a client’s marketing and sales process. Start with the business goal, then choose the configuration and automation that support it.",
     "blocks": [
       {
-        "heading": "Scoring and grading",
         "body": "Scoring estimates interest from activity; grading estimates fit with the client’s target profile. Agree on useful thresholds with sales before automating handoff."
       },
       {
-        "heading": "Nurture programs",
         "body": "Plan the prospect’s journey first. Set clear entry and exit conditions, then choose where behavior or CRM data should change the path."
       },
       {
-        "heading": "Salesforce sync",
         "body": "Check which Salesforce user connects the systems and what access that user needs. For each shared field, know which system should control updates."
       },
       {
-        "heading": "Forms and tracking",
         "body": "Choose a native form when the client can use Account Engagement’s page components. Use a form handler when an existing external form must remain in place. Configure tracking with the client’s domains and privacy requirements in mind."
       },
       {
-        "heading": "Campaign reporting",
         "body": "Set up campaign structure and member statuses so marketing and sales use the same definitions. Use measures tied to pipeline or revenue when reporting business value."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Marketing Certifications",
     "intro": "After this marketing certification, consider these related credentials:",
     "links": [
       {

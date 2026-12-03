@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Public Sector Solutions AP exam for?",
     "personas": [
       {
         "label": "Public agency implementers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How difficult is the Public Sector Solutions AP exam?",
     "summary": "Expect a moderate exam about government processes. Public Sector Solutions includes tools for licences, permits, inspections, grants, and benefits, with records for each process. Questions ask you to match an agency need to the appropriate process or record.",
     "bullets": [
       "<strong>50 scored questions</strong> in 75 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Before the exam, follow a licence request from submission through review, approval, and inspection in a trial org. Aim for at least 75% on practice questions before booking."
   },
   "examFormat": {
-    "heading": "Public Sector Solutions AP exam format",
     "intro": "Accredited Professional exams are delivered online. Prepare for questions like these:",
     "scenarioPercent": "Many questions describe an agency task, such as granting a food business licence or paying a grant, and ask which feature or record supports it.",
     "bestWayToPass": [
@@ -57,58 +54,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Public Sector Solutions AP concepts to review",
     "blocks": [
       {
-        "heading": "Government case management",
         "body": "Agencies use cases to manage complaints, investigations, and service requests. Public Sector Solutions extends Service Cloud case management with government-focused records such as interviews and investigations, and helps track the people and organizations involved. Teams can route cases to the right staff, connect them to licences or inspections, and monitor deadlines. Restrict access when a case contains sensitive information."
       },
       {
-        "heading": "Licences and permits",
         "body": "People and businesses apply for licences and permits, such as food service approval or a building permit. A regulatory authorization type defines a licence or permit and its rules. An application is submitted, often through a public portal, and then reviewed for checks, fees, and approvals. Once approved, the licence record includes an expiry date. Applicants can view the application status online, and renewals can use a similar process."
       },
       {
-        "heading": "Grant funding",
         "body": "Grant programs use funding opportunities to describe available funds and eligibility. Organizations submit applications for review and scoring. If approved, an application becomes an award with a budget and conditions. Disbursements record payments, which may depend on milestones or grantee reports. These records help agencies track how public funds are awarded and spent."
       },
       {
-        "heading": "Inspections and compliance",
         "body": "Inspectors visit locations to check requirements, such as restaurant hygiene or building safety. A planned visit can include assessment tasks for the inspector to complete, including on a mobile device. The result may pass, fail, or require follow-up. A failed check can create a violation and enforcement action, with another inspection scheduled as needed. The inspection connects to the business and its licence."
       },
       {
-        "heading": "Digital service for constituents",
         "body": "People expect to apply, pay, and check progress online. Experience Cloud portals allow constituents to submit applications, provide documents, and follow status. OmniStudio can power the forms: OmniScripts guide users through steps, while Integration Procedures and Data Mappers retrieve and save information. Forms should be accessible and usable on phones. Government Cloud is designed for public sector security standards."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Public Sector Solutions AP exam",
     "intro": "First identify the agency process in the question: licensing, inspection, grants, benefits, or cases. Then select the record or feature that supports that process.",
     "blocks": [
       {
-        "heading": "Know the public sector records",
         "body": "Licensing uses authorization types and applications; grants use opportunities, applications, and awards; inspections use visits and assessments."
       },
       {
-        "heading": "Follow the grant lifecycle",
         "body": "A funding opportunity leads to an application, review, and award. Disbursements record payments, which may depend on milestones."
       },
       {
-        "heading": "Understand licensing",
         "body": "Regulatory authorization types define licence rules. Applications pass through review before an issued licence receives an expiry date."
       },
       {
-        "heading": "Support constituent self-service",
         "body": "Portals help people apply, pay, and check status. Staff can review the related history in Salesforce."
       },
       {
-        "heading": "Use OmniStudio appropriately",
         "body": "OmniScripts guide people through forms. Integration Procedures can retrieve data from other systems."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Credentials to consider after this AP",
     "intro": "These certifications build on Public Sector Solutions:",
     "links": [
       {

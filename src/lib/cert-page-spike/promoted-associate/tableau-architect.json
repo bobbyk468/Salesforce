@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Tableau Architect exam?",
     "personas": [
       {
         "label": "Enterprise architects",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Tableau Architect exam?",
     "summary": "This exam focuses on operating Tableau at scale rather than creating individual views. It covers deployment design and capacity, governed data sources, row-level security, and performance as usage grows.",
     "bullets": [
       "<strong>54 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practise sizing a deployment for a given user population, matching process capacity to a performance issue, and applying row-level security without workbook duplication. Aim for at least 75% on practice questions."
   },
   "examFormat": {
-    "heading": "Tableau Architect exam format",
     "intro": "You can sit the proctored exam online or at a test centre. Questions often describe an organizational need and ask for the right platform design.",
     "scenarioPercent": "Scenarios may describe slow month-end dashboards, the need to keep regional data separate, or another operational constraint. Choose the design or setting that addresses the stated need.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Tableau Architect: core concepts",
     "blocks": [
       {
-        "heading": "Deployment topology and processes",
         "body": "Tableau Server processes have different roles. The gateway routes incoming requests. VizQL renders views, so it is relevant when many users experience slow interactive dashboards. Backgrounder runs extract refreshes and subscriptions, so queued refreshes point to its capacity. The data engine stores and queries extracts. The repository is a PostgreSQL database for platform metadata, users, permissions, and usage history. Tableau Cloud removes server infrastructure management but provides less control over topology and upgrade timing."
       },
       {
-        "heading": "Governed data sources",
         "body": "At scale, publish and govern the data source rather than defining data separately in each workbook. Shared joins, calculations, and names help teams report consistent measures. Certification signals that a source is trusted. Choose live connections when up-to-date data is required and the source can handle queries; choose extracts when speed or reduced source load matters and scheduled freshness is sufficient. Set refresh timing to match the business need."
       },
       {
-        "heading": "Permissions and row-level security",
         "body": "Content permissions control who can view or edit workbooks and data sources. Manage them through groups and projects where possible. Row-level security controls which records appear to a user and can let one workbook serve multiple audiences. A common pattern uses an entitlements table that maps users to permitted records, then applies a logged-in-user filter on the published data source so dependent workbooks inherit it. Duplicating workbooks for each region increases maintenance and risks inconsistency."
       },
       {
-        "heading": "Performance and scale",
         "body": "First simplify the content and queries before adding hardware. Reduce extracts by filtering rows, removing unused fields, or aggregating data. Keep dashboards focused because sheets and quick filters add queries. Review wide crosstabs and calculations that force row-level work over large tables. Then add capacity that matches the bottleneck: VizQL for interactive rendering or backgrounder for refresh queues. High availability uses redundant processes across nodes so one failure does not stop the service."
       },
       {
-        "heading": "Governance and content lifecycle",
         "body": "Organize projects around the business and use group permissions so new content inherits appropriate access. Decide who may publish and who may view. Certify trusted data sources and distinguish them from experiments. Use repository usage data to find content that is no longer used and retire it. Agree on naming conventions and monitor licence use so the platform remains manageable and its costs visible."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Tableau Architect exam",
     "intro": "Identify the symptom or constraint in each scenario, then choose the platform process, setting, or governance control that directly addresses it.",
     "blocks": [
       {
-        "heading": "Match capacity to the bottleneck",
         "body": "Slow interactive views point to VizQL. Delayed or queued extract refreshes point to backgrounder capacity."
       },
       {
-        "heading": "Design reusable row-level security",
         "body": "Use user entitlements on the published data source so one governed workbook can serve different audiences."
       },
       {
-        "heading": "Compare hosting choices",
         "body": "Cloud removes infrastructure operations but limits control of upgrades and topology. Self-managed Server offers more control and more operational work."
       },
       {
-        "heading": "Design for availability",
         "body": "Run redundant key processes across multiple nodes so one failure does not stop the platform."
       },
       {
-        "heading": "Manage content over time",
         "body": "Use repository activity to identify unused dashboards and remove stale content that consumes resources and reduces trust."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Tableau Certifications",
     "intro": "Build on your Tableau architecture knowledge with these related Salesforce credentials:",
     "links": [
       {

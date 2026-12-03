@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Financial Services Cloud Accredited Professional exam for?",
     "personas": [
       {
         "label": "Banking and wealth management consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Financial Services Cloud Accredited Professional Exam Hard?",
     "summary": "The exam covers Financial Services Cloud records and workflows, including people, households, financial accounts, relationships, rollups, referrals and action plans.",
     "bullets": [
       "<strong>50 scored questions</strong> in 75 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "In a trial org, create a household with members and financial accounts. Check how balances roll up, then use practice questions to find areas for review."
   },
   "examFormat": {
-    "heading": "Financial Services Cloud Accredited Professional Exam Format Explained",
     "intro": "Accredited Professional exams are taken online. Use the current official guide for the latest format and registration details.",
     "scenarioPercent": "Scenarios describe a client or adviser need. Identify the people and accounts involved, then choose the relationship, workflow or access control that fits.",
     "bestWayToPass": [
@@ -58,54 +55,42 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Financial Services Cloud: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "FSC Data Model: Households, Individuals, and Financial Accounts",
         "body": "Financial Services Cloud adds financial records and relationship features to Salesforce. Financial Accounts represent accounts such as deposits or investments; Financial Account Roles connect people to those accounts and describe their roles. Financial Holdings can represent positions within investment accounts. Assets, liabilities and goals capture other parts of a client’s financial picture. Household and rollup behavior depends on the configured data model and rollup settings."
       },
       {
-        "heading": "Relationship Management and Referrals",
         "body": "Households and other relationship groups help advisers understand connected clients. Contact-to-contact relationships link people, while account-to-account relationships link businesses. Referrals can route a client need to another employee or team. Use the relationship type that matches the parties involved."
       },
       {
-        "heading": "Action Plans for Client Lifecycle Management",
         "body": "An action plan turns a template into a repeatable set of tasks, such as client onboarding. Tasks can have due dates and assignments, and the plan can be linked to records such as accounts or opportunities. Teams can follow progress as the work is completed."
       },
       {
-        "heading": "Rollup Summaries and Financial Aggregations",
         "body": "FSC rollups can summarize financial account balances for a person or household. Rollup by lookup rules identify the records and fields to include. Review how ownership and joint-account settings affect totals, and how recalculation works after a data load."
       },
       {
-        "heading": "Compliance, KYC, and Document Management",
         "body": "Financial firms need to limit access to sensitive client information. Compliant data sharing can grant access based on a person’s role in a client or deal team. Review confidentiality for interaction summaries, identity-check records, document reviews, audit history, and event monitoring."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Financial Services Cloud Accredited Professional Exam",
     "intro": "Read the client situation first, then select the record or process that represents it.",
     "blocks": [
       {
-        "heading": "Represent people separately",
         "body": "Use individual client records and connect them to a household where the implementation calls for one."
       },
       {
-        "heading": "Link owners to accounts",
         "body": "Financial Account Roles describe each person’s connection to a financial account."
       },
       {
-        "heading": "Treat totals as configured rollups",
         "body": "Verify the rollup setup and recalculate totals when a data load requires it."
       },
       {
-        "heading": "Protect sensitive information",
         "body": "Use configured sharing and permissions; a label or summary alone does not restrict access."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "Good next steps after Financial Services Cloud:",
     "links": [
       {

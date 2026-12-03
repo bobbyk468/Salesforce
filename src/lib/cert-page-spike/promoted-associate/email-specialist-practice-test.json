@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should use this Email Specialist practice test?",
     "personas": [
       {
         "label": "Email practitioners",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is this Email Specialist practice test?",
     "summary": "The questions focus on practical decisions across email content, subscriber data, delivery, automation, and reporting. They are designed to test how you apply features in a scenario, not just whether you remember definitions.",
     "bullets": [
       "<strong>Practice timing:</strong> This page provides a 60-question set with a 105-minute practice window.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Try a timed attempt, then review each missed answer and explain why the other options do not fit. Repeat mixed-topic sets until your results are consistently strong; check the official exam guide for current exam requirements before booking."
   },
   "examFormat": {
-    "heading": "Email Specialist practice-test format",
     "intro": "Use this timed question set to rehearse pacing and review how you make decisions across Marketing Cloud Email topics.",
     "scenarioPercent": "Questions use short business situations and several plausible choices. Look for the option that meets the requirement while respecting subscriber status, compliance, and the way the platform is configured.",
     "bestWayToPass": [
@@ -57,58 +54,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Email Specialist practice test: topics to review",
     "blocks": [
       {
-        "heading": "Subscriber Data, Consent, and Compliance",
         "body": "Know how subscriber records, subscriber keys, data extensions, and sendable audiences relate. Review how publication and suppression lists affect a send, and distinguish a commercial message from a transactional one. Apply the relevant privacy or anti-spam requirement to the situation described; do not assume that one rule applies to every country or audience."
       },
       {
-        "heading": "Journeys and Triggered Sends",
         "body": "Journey Builder coordinates a customer experience across steps, waits, decisions, and channels. Entry sources determine how contacts enter a journey, such as a data extension or an API event. A triggered send is a better fit for a single message that must be sent in response to an event, such as a confirmation. Choose the tool based on whether the requirement calls for a multi-step journey or one event-driven email."
       },
       {
-        "heading": "Email Content and Personalization",
         "body": "Content Builder stores email assets, templates, images, and reusable blocks. AMPscript can personalize messages using subscriber or data extension values and conditional logic. Dynamic content and personalization strings can tailor what a recipient sees. Check syntax and data availability when reviewing a personalization scenario."
       },
       {
-        "heading": "Send Setup and Deliverability",
         "body": "Sender profiles, delivery profiles, and send classifications control different parts of a send, including sender details, delivery settings, and unsubscribe behavior. Review how SPF, DKIM, and DMARC support domain authentication, and how a new dedicated IP is gradually warmed. Soft bounces are temporary; hard bounces indicate a more permanent delivery problem."
       },
       {
-        "heading": "Email Metrics and Reporting",
         "body": "Review sent and delivered counts, opens, clicks, bounces, unsubscribes, and complaints. Email Studio tracking provides send-level results, while Data Views can support SQL-based analysis in Automation Studio. Use the metric or reporting source that answers the business question; confirm the denominator when calculating a rate."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to use this Email Specialist practice test",
     "intro": "Use the questions to check your decisions across compliance, audience setup, content, automation, deliverability, and analytics. After each attempt, look for patterns in the topics you missed and return to those sections for focused review.",
     "blocks": [
       {
-        "heading": "Practice under timed conditions",
         "body": "Complete a set without notes or documentation so you can see how quickly you recognize the right feature or rule. Treat the timing here as a practice setting, and use the current official guide for the live exam format."
       },
       {
-        "heading": "Study the reasoning behind each answer",
         "body": "Review every explanation, including questions you answered correctly. Pay attention to distinctions such as commercial versus transactional sends, journey entry versus triggered sends, and which settings affect suppression."
       },
       {
-        "heading": "Use missed questions to guide review",
         "body": "If subscriber data questions are difficult, revisit data extensions and subscriber status. For automation misses, compare journey activities with scheduled and event-driven sends. For delivery questions, review classifications, authentication, and bounce handling."
       },
       {
-        "heading": "Compare with the certification outline",
         "body": "Use the [Marketing Cloud Email Specialist](/certifications/email-specialist) page and the official exam guide to check exam scope and current requirements. Then return to the practice set to see whether your understanding has improved."
       },
       {
-        "heading": "Check readiness across topics",
         "body": "A strong result on one set is only one signal. Try several mixed-topic attempts and make sure you can explain the correct choice before scheduling the official exam."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related Marketing Cloud credentials",
     "intro": "After studying email marketing, these credentials may help you broaden your Marketing Cloud or marketing automation skills:",
     "links": [
       {

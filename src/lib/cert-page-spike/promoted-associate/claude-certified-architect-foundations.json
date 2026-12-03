@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Claude Certified Architect Foundations exam for?",
     "personas": [
       {
         "label": "Platform Engineers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Claude Certified Architect Foundations Exam Hard?",
     "summary": "This page contains independent practice material about agent workflows, MCP, Claude Code configuration, prompt design and reliability. The credential details have not been independently confirmed.",
     "bullets": [
       "<strong>Exam details:</strong> Confirm the current format, passing score, and eligibility with Anthropic before planning an exam.",
@@ -27,7 +25,6 @@
     "passRateGuidance": "Use these independent practice notes to review agent boundaries, tools, context handling and failure behavior. Credential details on this page are unverified, so do not treat the practice material as an official exam outline."
   },
   "examFormat": {
-    "heading": "Claude Certified Architect Foundations Exam Format Explained",
     "intro": "The exam is proctored online. Here is the format:",
     "scenarioPercent": "The practice scenarios ask you to choose an architecture for a stated workflow, tool boundary, context or failure constraint.",
     "bestWayToPass": [
@@ -55,54 +52,42 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Claude Certified Architect Foundations: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Designing Multi-Agent Systems",
         "body": "Use one agent when the work shares tools and success criteria. Split work when stages need different context, permissions or checks, and define how results return to the coordinator."
       },
       {
-        "heading": "MCP Servers and Tool Boundaries",
         "body": "MCP provides a standard way for a model client to connect to tools and resources. Keep each tool focused, describe its inputs and outputs, and grant only the access it needs."
       },
       {
-        "heading": "Claude Code for Teams",
         "body": "Project-level instructions can give a team shared context and conventions. Keep them versioned with the codebase and use deterministic checks for rules that must always run."
       },
       {
-        "heading": "Prompt Design and Context",
         "body": "A prompt should state the task, constraints and expected output. Remove conflicting examples and return only the context needed for the next step."
       },
       {
-        "heading": "Reliability and Failure Handling",
         "body": "Set clear stopping conditions, handle temporary failures with bounded retries and make tool errors visible. Test the workflow with both expected and failure cases."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Claude Certified Architect Foundations Exam",
     "intro": "For each scenario, identify the workflow stages, tools, context limits and failure behavior that matter.",
     "blocks": [
       {
-        "heading": "Split work by responsibility",
         "body": "Use subagents when tasks have distinct tools, context or acceptance checks."
       },
       {
-        "heading": "Limit tool access",
         "body": "Give each agent only the tools it needs and keep the tool descriptions explicit."
       },
       {
-        "heading": "Make shared rules reviewable",
         "body": "Store project conventions in the repository and use hooks or other deterministic controls for mandatory checks."
       },
       {
-        "heading": "Plan handoffs and retries",
         "body": "Pass a concise structured summary and set bounded retry behavior for transient failures."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certification After Architect Foundations",
     "intro": "After earning the Architect Foundations credential, advance to the professional level:",
     "links": [
       {

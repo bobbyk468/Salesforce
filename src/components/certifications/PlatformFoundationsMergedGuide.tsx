@@ -1,3 +1,4 @@
+import { certHeading } from '@/lib/cert-headings'
 import Link from '@/components/AppLink'
 import { BookOpen, Target } from 'lucide-react'
 
@@ -42,7 +43,7 @@ export default function PlatformFoundationsMergedGuide() {
       {/* What each section actually tests */}
       <section id="section-deep-dives" className="mt-12 rounded-xl border border-gray-100 bg-white p-6">
         <h2 className="text-2xl font-bold text-gray-900 mb-2">
-          Platform Foundations (Plat-101) Exam Sections: Topics and Weightings
+          {certHeading('platform-foundations', 'page.16')}
         </h2>
         <p className="text-sm text-gray-600 mb-5">
           Salesforce Ecosystem and Navigation together make up 60% of the outline. Start there, then cover the Data Model and Reports &amp; Dashboards.
@@ -69,7 +70,7 @@ export default function PlatformFoundationsMergedGuide() {
 
       {/* 4-week study plan */}
       <section id="study-plan" className="mt-12 rounded-xl border border-gray-100 bg-white p-6">
-        <h2 className="text-2xl font-bold text-gray-900 mb-2">4-Week Salesforce Platform Foundations Study Plan</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-2">{certHeading('platform-foundations', 'page.17')}</h2>
         <p className="text-sm text-gray-600 mb-5">
           Use this four-week plan as a starting point and adjust it to your experience. A free Trailhead Playground is enough to follow along.
         </p>
@@ -91,7 +92,7 @@ export default function PlatformFoundationsMergedGuide() {
 
       {/* Scenario decision rules */}
       <section id="scenario-rules" className="mt-12 rounded-xl border border-gray-100 bg-white p-6">
-        <h2 className="text-2xl font-bold text-gray-900 mb-2">Decision Rules for Platform Foundations Scenario Questions</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-2">{certHeading('platform-foundations', 'page.18')}</h2>
         <p className="text-sm text-gray-600 mb-5">
           About a third of the questions use short scenarios. Focus on standard Salesforce features, not custom development that would be out of scope for a foundations exam.
         </p>
@@ -119,21 +120,21 @@ export default function PlatformFoundationsMergedGuide() {
 
       {/* 3 concepts that fail most candidates */}
       <section id="common-mistakes" className="mt-12 rounded-xl border border-amber-100 bg-amber-50 p-6">
-        <h2 className="text-2xl font-bold text-gray-900 mb-2">3 Concepts That Fail Most Platform Foundations Candidates</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-2">{certHeading('platform-foundations', 'page.19')}</h2>
         <p className="text-sm text-gray-600 mb-5">
           These are not the hardest topics; they are the ones where candidates are <strong>most confidently wrong</strong>. Learn the distinction early.
         </p>
         <div className="space-y-5 text-sm text-gray-700">
           <div>
-            <h3 className="font-semibold text-gray-900 mb-1">1. Standard Objects vs. Custom Objects: What You Can and Cannot Modify</h3>
+            <h3 className="font-semibold text-gray-900 mb-1">{certHeading('platform-foundations', 'page.20')}</h3>
             <p>Standard objects (Account, Contact, Opportunity, Case) are provided by Salesforce and cannot be deleted; you can add fields, page layouts, and validation rules, but you cannot remove their core fields. Custom objects are fully user-defined and can be deleted if no records exist.</p>
           </div>
           <div>
-            <h3 className="font-semibold text-gray-900 mb-1">2. Profiles vs. Permission Sets: Baseline vs. Extension</h3>
+            <h3 className="font-semibold text-gray-900 mb-1">{certHeading('platform-foundations', 'page.21')}</h3>
             <p>Profiles define the baseline permissions for a group of users: what objects they can access, what apps they see, and their login hours. Permission sets add permissions on top of a profile, never used to restrict what a profile already grants.</p>
           </div>
           <div>
-            <h3 className="font-semibold text-gray-900 mb-1">3. App Launcher vs. Navigation Bar vs. Home Page: Three Separate Areas</h3>
+            <h3 className="font-semibold text-gray-900 mb-1">{certHeading('platform-foundations', 'page.22')}</h3>
             <p>The App Launcher shows all apps available to a user, customised through profiles and permission sets. The navigation bar, inside a Lightning app, defines which tabs are visible in that app. The Home page displays components relevant to the user&apos;s role. These are three separate customisation surfaces, not one.</p>
           </div>
         </div>

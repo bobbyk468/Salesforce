@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Agentforce Revenue Management Consultant exam?",
     "personas": [
       {
         "label": "Product-to-Cash consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "What does the Agentforce Revenue Management Consultant exam cover?",
     "summary": "Salesforce positions this credential for consultants who understand the Product-to-Cash lifecycle and have hands-on experience with Agentforce Revenue Management on core. The exam covers platform capabilities and implementation decisions, from product catalogs and pricing through contracts, orders, assets, and invoices.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Organize study around Salesforce’s current exam objectives. Practise matching a customer need to standard platform features, then identify the required licenses, configuration, trade-offs, testing, and adoption steps."
   },
   "examFormat": {
-    "heading": "Agentforce Revenue Management Consultant exam format",
     "intro": "Salesforce lists 60 scored questions, up to five unscored questions, and a 105-minute time limit. The exam covers seven objective areas:",
     "bestWayToPass": [
       "<strong>Check implementation readiness:</strong> Review licenses, permission sets, prerequisites, roles, scope, risks, testing, deployment, and adoption.",
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Agentforce Revenue Management Consultant: key topics",
     "blocks": [
       {
-        "heading": "Platform knowledge and implementation readiness",
         "body": "The current exam guide covers Revenue Management capabilities, its core data model, constraints, and trade-offs. Readiness includes checking licenses, permission sets, and feature prerequisites; assigning stakeholder responsibilities; setting project scope; identifying risks; and planning build, test, deployment, and adoption. Candidates should also understand the basic roles of Flow, Lightning page components, Context Service, OmniStudio, Business Rules Engine, and APIs."
       },
       {
-        "heading": "Catalog and product configuration",
         "body": "Catalog Management organizes reusable product information. Salesforce preparation material covers categories, classifications, attributes, products, and bundles. Product configuration questions may ask how the Product Configurator changes product components or attributes and validates the result. Select standard functionality that meets the stated need. See Salesforce’s [Product Catalog Management module](https://trailhead.salesforce.com/content/learn/modules/product-catalog-management-with-revenue-cloud) for learning material about products and bundles."
       },
       {
-        "heading": "Pricing and quote design",
         "body": "The Configure-Price-Quote objective covers the Product Configurator and pricing procedures for customer-specific cases. Translate the requirements into an accurate quote, explain the chosen pricing approach, and identify when an API or customization is needed. Salesforce’s current preparation trail includes Salesforce Pricing, Price Management, Advanced Price Management, and Transaction Management."
       },
       {
-        "heading": "Contracts, orders, and assets",
         "body": "The exam guide lists Contracts and Orders as an objective area and also tests Asset Management. Preparation covers digital contract management, order orchestration, and managing assets through the customer relationship. For each scenario, choose the standard contract, order, or asset capability that fits and consider the implementation and lifecycle needs."
       },
       {
-        "heading": "Invoices and usage-based products",
         "body": "Invoice Management is a current exam objective. Salesforce preparation materials cover billing basics, invoice automation, payment and credit management, and billing data. Usage Management covers modeling and tracking usage-based products and preparing usage data for invoicing. Match the feature to the billing or usage requirement rather than assuming a legacy object flow."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Agentforce Revenue Management Consultant exam",
     "intro": "Use Salesforce’s current objectives to plan study across platform concepts, readiness, catalog, configuration and pricing, contracts and orders, asset management, and invoicing.",
     "blocks": [
       {
-        "heading": "Confirm implementation readiness",
         "body": "Identify required licenses, permission sets, feature prerequisites, stakeholders, scope, risks, and adoption needs before deciding what to configure."
       },
       {
-        "heading": "Map catalog needs to product setup",
         "body": "Connect requirements to categories, classifications, attributes, products, and bundles. Know how Product Configurator changes and validates components."
       },
       {
-        "heading": "Build accurate pricing and quotes",
         "body": "Choose pricing procedures for the business case. Explain trade-offs and recognize when an API or customization is needed."
       },
       {
-        "heading": "Trace the lifecycle after the quote",
         "body": "Place Contracts, Order Management, Asset Management, and Invoice Management in the Product-to-Cash flow. Account for fulfillment, asset lifecycle, invoices, payments, and credits as needed."
       },
       {
-        "heading": "Plan and explain delivery",
         "body": "Include stakeholder alignment, scope, risk, testing, deployment, and adoption. Be ready to explain why the selected standard capability fits and what constraints remain."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Consultant Certifications",
     "intro": "Build on your Revenue Cloud knowledge with these related Salesforce credentials:",
     "links": [
       {

@@ -1,3 +1,4 @@
+import { sharedHeading } from '@/lib/cert-headings'
 import { ShieldCheck } from 'lucide-react'
 import { getCertKeywordCluster } from '@/lib/cert-keyword-clusters'
 import { RELEASE_CURRENT } from '@/lib/release-data'
@@ -72,7 +73,7 @@ export default function CertDumpsComparison({ slug }: { slug: string }) {
       <div className="flex items-start gap-3 mb-3">
         <ShieldCheck className="h-5 w-5 text-green-600 mt-0.5 shrink-0" aria-hidden="true" />
         <h2 id="dumps-comparison-heading" className="text-xl font-bold text-gray-900">
-          Official Exam Code of Conduct: Practice Questions vs. Exam Dumps
+          {sharedHeading('dumps.heading')}
         </h2>
       </div>
       <p className="text-sm text-gray-700 mb-3">

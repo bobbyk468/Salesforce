@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Nonprofit Cloud exam for?",
     "personas": [
       {
         "label": "Hands-on practitioners",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Nonprofit Cloud Exam Hard?",
     "summary": "This exam asks you to apply Salesforce knowledge to nonprofit scenarios. Practice choosing a configuration or troubleshooting approach for a stated need.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Before booking, practice a complete nonprofit workflow: create a constituent, record a donation, track a payment, and report on fundraising results. Aim for 75% or more on timed practice."
   },
   "examFormat": {
-    "heading": "Nonprofit Cloud Exam Format Explained",
     "intro": "Use timed practice sets to prepare for the Nonprofit Cloud exam and review the topics you find difficult.",
     "scenarioPercent": "Expect nonprofit scenarios about gifts, households, grant applications, and service delivery. Identify the record or process that matches the organization’s goal.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Nonprofit Cloud Consultant: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "NPSP Core Data Model: Households and Affiliations",
         "body": "NPSP uses household Accounts to group related Contacts. Affiliations connect people to organizations, such as employers or boards. Nonprofit Cloud and NPSP use different product models, so check which solution an organization uses before choosing its data design."
       },
       {
-        "heading": "Fundraising: Opportunities, Payments, and Recurring Donations",
         "body": "In NPSP, an Opportunity can represent a gift, and payment records can track amounts received. Recurring Donations can generate a series of Opportunities. Soft Credits give recognition to someone other than the primary donor. Configure these records to match fundraising practices."
       },
       {
-        "heading": "Program Management: Services and Deliveries",
         "body": "The Program Management Module tracks participation and services. A Program describes an offering, a Program Engagement links a participant to it, and a Service Delivery records a service provided. Use these records to report on activity and outcomes."
       },
       {
-        "heading": "Grant Management: Funds and Allocations",
         "body": "General Accounting Units (GAUs) represent funds or purposes, and allocations can divide a gift among them. Grant management records can track applications, awards and funder requirements. Choose a structure that supports reporting on restricted funds."
       },
       {
-        "heading": "Reporting and Impact Measurement",
         "body": "Fundraising reports can show donor retention, gift size and changes in giving over time. Program reports can show services delivered and outcomes. Choose measures that help the organization report to its board, funders and other stakeholders. [CRM Analytics](/certifications/crm-analytics-einstein-discovery-consultant) can support this analysis."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Nonprofit Cloud Consultant Exam",
     "intro": "Study how Nonprofit Cloud supports fundraising and program work, and compare its data model with other Salesforce implementations.",
     "blocks": [
       {
-        "heading": "NPSP Household Account Model",
         "body": "For an NPSP household, review how Contacts are grouped and how duplicate records and shared giving affect reports."
       },
       {
-        "heading": "Gift Entry & Payment Processing",
         "body": "Trace a gift from entry through payment and credit. Check the capabilities of the specific nonprofit product in the scenario."
       },
       {
-        "heading": "Relationships & Affiliations",
         "body": "Use Relationships for connections between people and Affiliations for a person’s connection to an organization."
       },
       {
-        "heading": "Program Management",
         "body": "In PMM, distinguish the program, a participant’s engagement and each service delivery before designing reports."
       },
       {
-        "heading": "TDTM (Table-Driven Trigger Management)",
         "body": "In NPSP, review TDTM handler configuration when troubleshooting managed trigger behavior."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Consultant Certifications",
     "intro": "These certifications can extend nonprofit work into related Salesforce roles:",
     "links": [
       {

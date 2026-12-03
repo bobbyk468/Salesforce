@@ -2,7 +2,6 @@
   "template": "associate",
   "expertInsight": "The part that needs real practice is identity resolution. Reading about match rules teaches you the words, but you only understand reconciliation once you have watched two source records merge and seen which value won. Build one small end-to-end setup: bring data in. Map it, resolve it. Build a segment, send it somewhere. Also learn where data spaces fit, because questions about keeping brands or regions apart come up more than people expect.",
   "whoIsThisFor": {
-    "heading": "Who should take the Data 360 Consultant exam?",
     "personas": [
       {
         "label": "Data architects",
@@ -19,7 +18,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Data 360 Consultant exam?",
     "summary": "The exam covers Data 360 concepts and workflows that differ from core Salesforce administration. Study how source data is ingested, mapped to the data model, unified through identity resolution, and used for segments and activations.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -30,7 +28,6 @@
     "passRateGuidance": "Build a complete flow in a trial org: bring data in, map it to the data model, resolve identities, create a segment, and activate that segment. Aim for at least 80% on practice sets and be ready to explain why records should or should not be unified."
   },
   "examFormat": {
-    "heading": "Data 360 Consultant exam format",
     "intro": "The exam is proctored online or at a test center. Questions focus on customer data workflows and their configuration.",
     "scenarioPercent": "Many questions describe records arriving from several systems and ask how to unify them, or describe an audience need and ask how to build and send a segment to a destination.",
     "bestWayToPass": [
@@ -63,58 +60,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Data 360 Consultant: core concepts",
     "blocks": [
       {
-        "heading": "The Data 360 Workflow",
         "body": "A common workflow is to ingest source data, map it to the shared data model, resolve identities, create useful insights or segments, and activate results. Data streams connect to sources such as Salesforce, cloud storage, websites, or applications. Ingested data is stored in data lake objects (DLOs), then mapped to data model objects (DMOs) that represent concepts such as individuals or engagements. Identity resolution links records that refer to the same person. Segments select profiles that meet specified criteria, and activations send membership to a destination."
       },
       {
-        "heading": "Ingestion and Data Modeling",
         "body": "Data streams bring data into Data 360 through configured connectors or other supported ingestion methods. Data lake objects retain ingested source data. Mapping aligns fields and records with data model objects, which provide a consistent structure for using data across sources. Keys and relationships matter because they determine how records connect. Learn which ingestion method and mapping approach fit the source and the freshness requirement."
       },
       {
-        "heading": "Identity Resolution and Unified Profiles",
         "body": "Identity resolution applies match rules to determine which source records refer to the same individual. Reconciliation rules determine which source value is used for a field when records are unified. The resulting unified profile brings together information from linked records. Matching and reconciliation solve different problems: matching decides whether records belong together, while reconciliation selects the value displayed for a field."
       },
       {
-        "heading": "Calculated Insights, Segments, and Activations",
         "body": "Calculated insights create derived measures from Data 360 data, such as purchase totals or days since a customer’s last activity. A segment selects profiles that meet criteria and can be refreshed according to its configuration. An activation publishes segment membership to a destination, such as a marketing platform or another connected system. Understand how source data, unified profiles, calculated insights, and segments support a downstream audience."
       },
       {
-        "heading": "Consent, Governance, and Data Actions",
         "body": "Data 360 supports consent and privacy requirements through the configured consent data and privacy attributes. Implementations must use those controls to honor applicable preferences and requests. Data actions can respond to configured changes, such as segment membership, and initiate downstream work. Consider data governance, destination behavior, and refresh timing when designing an activation."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Data 360 Consultant exam",
     "intro": "For each scenario, identify the step involved: source connection, data mapping, identity resolution, segment creation, or activation. Then choose the feature that performs that step.",
     "blocks": [
       {
-        "heading": "Know the Identity Resolution Steps",
         "body": "Match rules determine whether records belong to the same individual. Reconciliation rules choose the surviving field values. Practice both decisions with records from multiple sources."
       },
       {
-        "heading": "Map a Source to the Data Model",
         "body": "Ingest sample records and map their fields to suitable data model objects. Check identifiers and relationships so records can be connected correctly."
       },
       {
-        "heading": "Build and Activate an Audience",
         "body": "Create a segment from profile criteria, then select a destination and activation settings. Understand how segment refresh affects when the audience changes."
       },
       {
-        "heading": "Compare Ingestion Options",
         "body": "Review batch and streaming options and the cases where data can be accessed without being copied. Choose based on source capability and freshness needs."
       },
       {
-        "heading": "Apply Consent and Governance",
         "body": "Understand how consent and privacy attributes inform profile use and activation. Make sure downstream destinations respect the configured requirements."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials after the Data 360 Consultant exam",
     "intro": "Continue with a Salesforce platform credential or a related analytics and data specialization.",
     "links": [
       {

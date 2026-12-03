@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who may use these Education Cloud Consultant study notes?",
     "personas": [
       {
         "label": "Higher education CRM consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How should you use the Education Cloud Consultant exam guide?",
     "summary": "Salesforce’s published guide describes the Salesforce Certified Education Cloud Consultant exam. Registration and delivery have ended, and Salesforce lists retirement effective February 1, 2027. Treat these details as a historical reference rather than an active exam syllabus.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "This exam is no longer available for registration or delivery. For current Education and Agentforce Education learning, use Salesforce documentation and Trailhead materials rather than treating this historical exam outline as a current syllabus."
   },
   "examFormat": {
-    "heading": "Historical Education Cloud Consultant exam format",
     "intro": "The published exam guide lists the format below; registration and exam delivery have ended.",
     "scenarioPercent": "Salesforce does not publish a scenario-question percentage. The historical domains cover requirements-based solution design, configuration, implementation strategy, integration and data management, and analytics.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Education Consultant: product and data-model study notes",
     "blocks": [
       {
-        "heading": "Education Data Architecture and Product Choice",
         "body": "Education Data Architecture (EDA) is a managed-package data model for education. Salesforce distinguishes it from the Education Cloud platform solution, now called Agentforce Education. Before applying assumptions about records or relationships, establish which product and model the institution uses. Check that product’s current documentation for object names, behavior, and supported features."
       },
       {
-        "heading": "Student Success Workflows",
         "body": "Design student success capabilities around institutional goals, staff responsibilities, access policies, available data, and intervention processes. Confirm which licensed features the institution has and how they work before specifying alerts, cases, appointments, or plans. The technology should support a defined student support process and its follow-up."
       },
       {
-        "heading": "Recruitment and Admissions",
         "body": "Recruitment and admissions processes can span initial interest, application, review, decision, and enrollment. Map the actual institutional workflow, records, portal needs, staff handoffs, and interfaces to application systems. Requirements and product configuration vary, so verify how the chosen Education solution supports each step."
       },
       {
-        "heading": "Experience Cloud for Students and Faculty",
         "body": "An online portal can give learners or faculty access to selected information and interactions. Portal scope depends on product, licenses, configuration, and security requirements. Define which audiences can see which records, then validate the proposed experience and sharing model in current documentation."
       },
       {
-        "heading": "Integrating Student and Learning Systems",
         "body": "For student information systems (SIS), learning management systems (LMS), and other sources, define which system owns each data element, which direction data moves, and how often it is exchanged. Plan reconciliation, error handling, privacy, access, and migration quality. Different institutions may use different systems of record, so avoid assuming one pattern fits all."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "Education solution design practice prompts",
     "intro": "These prompts summarize themes from the published guide and are not predictions about any current exam. Confirm product behavior and terminology in current documentation.",
     "blocks": [
       {
-        "heading": "Identify the Data Model",
         "body": "Determine whether the scenario uses the EDA managed package or the Education Cloud platform solution. Then verify account models and relationships for that product."
       },
       {
-        "heading": "Map the Student Journey",
         "body": "Trace the institution’s processes from recruitment and admissions through student success and alumni engagement. Identify the users and handoffs at each stage."
       },
       {
-        "heading": "Model Programs and Courses",
         "body": "Use requirements to identify program, course, and enrollment information. Verify object names and relationships against the data model selected for the institution."
       },
       {
-        "heading": "Design Advising Workflows",
         "body": "Clarify the goal, relevant signals, assigned staff, access rules, follow-up process, and licensed features before configuring an advising solution."
       },
       {
-        "heading": "Connect Reporting to Decisions",
         "body": "Identify who will use each report and what decision it supports. Check data quality, access, governance, and volume before selecting an analytics approach."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials for education solution consultants",
     "intro": "For current learning, consider platform administration or a role-focused Salesforce credential that matches your implementation work.",
     "links": [
       {

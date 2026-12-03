@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the MuleSoft Integration Architect exam?",
     "personas": [
       {
         "label": "Senior integration consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the MuleSoft Integration Architect exam?",
     "summary": "The exam asks you to choose designs that meet both business needs and technical constraints. Questions often turn on reliability, latency, data volume, security, and where applications must run.",
     "bullets": [
       "<strong>60 scored questions</strong> in 120 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice designing integrations from a set of requirements. For each design, explain expected failure behavior, data flow, security, and runtime placement. Aim for at least 80% on practice questions and review any trade-off you cannot justify."
   },
   "examFormat": {
-    "heading": "MuleSoft Integration Architect exam format",
     "intro": "The exam is proctored online. Questions describe business and technical integration requirements.",
     "scenarioPercent": "Most questions use scenarios, such as a requirement to avoid message loss during an outage or to process a large data volume within a defined window.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "MuleSoft Integration Architect: core concepts",
     "blocks": [
       {
-        "heading": "Integration Patterns and Delivery Guarantees",
         "body": "Use synchronous request and reply when the caller needs an immediate answer. Asynchronous queues can buffer messages when the caller can continue or the target system may be unavailable. Batch processing handles large scheduled data sets. Publish and subscribe can distribute events to multiple consumers. Scatter-Gather calls independent routes in parallel and combines their results. Each choice has a cost: queues add processing delay but can protect work during an outage, while synchronous calls are direct but depend on the target being available."
       },
       {
-        "heading": "API-Led Connectivity",
         "body": "System APIs provide controlled access to systems of record. Process APIs combine data and apply business rules across systems. Experience APIs shape responses for a specific app or channel. This separation can support reuse and reduce coupling. Put logic in the layer that owns the responsibility and avoid copying the same transformation into every consumer."
       },
       {
-        "heading": "Reliability, Transactions, and Idempotency",
         "body": "Choose a delivery approach that matches the required guarantee. Queues can persist messages until a consumer processes them. Transactions coordinate operations that must succeed or roll back together when the participating resources support the transaction. Idempotency prevents a repeated request from creating duplicate effects, often by tracking an identifier in an Object Store or using a unique key. Retries should be bounded and failed messages should be visible for recovery."
       },
       {
-        "heading": "Deployment and Runtime Architecture",
         "body": "Select where Mule applications run based on network, security, availability, scale, and operational requirements. CloudHub provides managed cloud runtimes. Runtime Fabric supports deployment to customer-managed infrastructure such as Kubernetes while allowing Anypoint Platform management. Customer-hosted runtimes may suit other environments. Design for redundancy and understand how clustered deployments coordinate scheduled work."
       },
       {
-        "heading": "Security, Governance, and Operations",
         "body": "Protect credentials through secure properties or a managed credential mechanism; never hard-code secrets. API Manager policies can enforce client identity, rate limits, and other controls. Governance and Exchange help teams apply standards and reuse APIs. Monitoring alerts can notify operators when error rates or other measures exceed thresholds. Include dashboards, alerts, and runbooks in the design."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the MuleSoft Integration Architect exam",
     "intro": "Identify the requirement that rules out otherwise workable designs. Compare latency, throughput, delivery guarantees, runtime location, and operations.",
     "blocks": [
       {
-        "heading": "Choose the API-Led Layer",
         "body": "Use a System API for a system of record, a Process API for cross-system logic, and an Experience API for a specific consumer."
       },
       {
-        "heading": "Design for Reliability",
         "body": "Use durable messaging when work must survive outages. Add idempotency, bounded retries, and a dead-letter path for failures."
       },
       {
-        "heading": "Match Runtime to Constraints",
         "body": "Compare managed cloud, Runtime Fabric, and customer-hosted options based on security, network access, operations, and availability."
       },
       {
-        "heading": "Secure and Govern APIs",
         "body": "Use API Manager policies for client controls and rate limiting. Store credentials securely and publish reusable assets with clear standards."
       },
       {
-        "heading": "Monitor the Solution",
         "body": "Define operational measures and alerts before release. Make sure teams can see failures and know how to recover work."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials for MuleSoft integration architects",
     "intro": "Continue with a MuleSoft developer, platform, or Salesforce integration architecture credential.",
     "links": [
       {

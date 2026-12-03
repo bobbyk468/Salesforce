@@ -3,7 +3,6 @@
   "expertInsight": "Forecasting and opportunity splits are easier to understand when you build them. Forecasts follow the role hierarchy, and opportunity splits must be enabled before teams can use them. Try the setup in a free Developer org with several users and opportunities. Also practice territory management, especially how moving an account between territories changes access.",
   "practiceQuestionsIntroSuffix": ". Click on an answer to select it, then check your answer to see if you're correct.",
   "whoIsThisFor": {
-    "heading": "Who is the Agentforce Sales Consultant exam for?",
     "personas": [
       {
         "label": "Sales operations professionals",
@@ -20,7 +19,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Agentforce Sales Consultant Exam Hard?",
     "summary": "Salesforce renamed Sales Cloud Consultant to Agentforce Sales Consultant. The exam is at a moderate level and expects strong administrator knowledge and project experience. Many questions describe a sales team’s needs and ask you to choose a suitable Salesforce setup.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -31,7 +29,6 @@
     "passRateGuidance": "You are ready when you can configure a sales process, use forecasts, and explain how territory management affects access. Aim for at least 85% on three full practice tests. Practice building the configuration in Salesforce as well as reviewing it."
   },
   "examFormat": {
-    "heading": "Agentforce Sales Consultant Exam Format Explained",
     "intro": "You can take the exam online with a proctor or at a test centre. Many questions ask you to choose Salesforce features for a sales team’s workflow.",
     "scenarioPercent": "Most questions use short scenarios. For example, a sales team may need to share credit for a deal or see forecasts by region. Choose the feature that best meets the stated need.",
     "bestWayToPass": [
@@ -64,52 +61,40 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Agentforce Sales Consultant: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Leads: Assignment and Conversion",
         "body": "A **Lead** is a potential customer who is not yet qualified. **Lead assignment rules** use field values to route new leads to users or queues. The first matching rule entry applies, so the order matters. A **queue** holds leads that a team can claim. **Web-to-Lead** collects leads from a website form, and **auto-response rules** can send an initial reply. Converting a Lead creates an Account and Contact, and may create an Opportunity. Custom lead fields must be mapped before conversion if their values should move to the new records. **Matching rules** and **duplicate rules** help identify existing records. **Einstein Lead Scoring** ranks leads based on patterns in leads that converted."
       },
       {
-        "heading": "Opportunities, Sales Stages, and Splits",
         "body": "A **sales process** sets the stages available for an Opportunity. It is linked to a **record type**, so different business lines can use different processes. Each stage has a default probability and a **forecast category**. **Opportunity teams** let several users work on one deal with different roles and access. **Opportunity splits** assign portions of a deal to team members: revenue splits must total 100%, while overlay splits can add up to more or less than 100% for people who support the deal. **Products** and **price books** define what is sold and its price. The standard price book is available by default; custom price books can support different markets or channels. **Quotes** can be created from an Opportunity’s products."
       },
       {
-        "heading": "Collaborative Forecasts",
         "body": "**Collaborative Forecasts** roll up Opportunity amounts through the **role hierarchy**, so managers can see their teams’ numbers. They use **forecast categories**, such as Pipeline, Best Case, Commit, and Closed, which are tied to Opportunity stages. Forecasts can use revenue, quantity, product families, splits, or other supported measures, and more than one forecast type can be active at once. Managers can enter **adjustments** while keeping the original rollup visible. **Quotas** can be assigned to users and compared with forecasts. The role hierarchy affects the rollup, so configure it carefully."
       },
       {
-        "heading": "Territory Management",
         "body": "**Enterprise Territory Management** assigns Accounts to territories using rules and gives territory users access to those Accounts and their Opportunities. Teams can create and test a **territory model** in planning state before activating it. Only one model can be active at a time. **Territory types** and hierarchies organize the model, such as by region and then by segment. Assignment can use rules or be done manually. Forecasts can also be organized by territory. Know how reassigning an Account affects access."
       },
       {
-        "heading": "Sales Productivity and Reporting",
         "body": "Salesforce includes features that help sales representatives save time. **Email templates** provide reusable messages, and **Einstein Activity Capture** reduces manual activity logging. **Path** displays guidance for each stage on a record page. **Kanban** lets users move Opportunities between stages. **Sales Engagement** supports call and email cadences. For reporting, understand the difference between a **report type**, a **summary report**, and a **joined report**. A dashboard’s **running user** determines whose data is shown to viewers. Scenario questions may describe pipeline, win-rate, or forecast reports."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Agentforce Sales Consultant Exam",
     "intro": "Questions describe a sales team’s workflow and ask which Salesforce setup meets its needs. Start with the requirement and choose the feature designed for it.",
     "blocks": [
       {
-        "heading": "Follow a Lead Through a Sale",
         "body": "Review lead capture and assignment, conversion to an Account and Contact, optional Opportunity creation, product selection, quotes, and forecasting. Know what conversion creates and how field mapping works."
       },
       {
-        "heading": "Forecasts and Territories",
         "body": "Forecasts roll up through the role hierarchy and use forecast categories. Territories can give users access to Accounts and their Opportunities, and support territory forecasts."
       },
       {
-        "heading": "Opportunity Splits",
         "body": "Revenue splits must add up to 100%. Overlay splits can total a different amount and can represent support from specialists."
       },
       {
-        "heading": "Sales Process Setup",
         "body": "Record types connect to sales processes, which set the available Opportunity stages. Stages have a default probability and forecast category."
       },
       {
-        "heading": "Choose a Report",
         "body": "Summary reports group information. Joined reports show multiple report blocks together. A dashboard’s running user controls whose data viewers see."
       }
     ]
@@ -471,7 +456,6 @@
     }
   ],
   "nextCertsAfter": {
-    "heading": "Next Certifications After Agentforce Sales Consultant",
     "intro": "Build on your sales knowledge with these related Salesforce credentials:",
     "links": [
       {

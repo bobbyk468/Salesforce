@@ -2,7 +2,6 @@
   "template": "associate",
   "expertInsight": "Experience Cloud access depends on the external user’s license and the site’s sharing setup. Practice comparing sharing sets, sharing rules, and super user access for different users.",
   "whoIsThisFor": {
-    "heading": "Who is the Experience Cloud Consultant exam for?",
     "personas": [
       {
         "label": "Community builders",
@@ -19,7 +18,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Experience Cloud Consultant Exam Hard?",
     "summary": "The exam covers Experience Cloud site design, external-user licenses, sharing, content and administration. The right design depends on who will use the site and which records they need.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -30,7 +28,6 @@
     "passRateGuidance": "Build an Experience Cloud site in a Developer Edition org and test access as an external user. Practice explaining how the sharing options differ."
   },
   "examFormat": {
-    "heading": "Experience Cloud Consultant Exam Format Explained",
     "intro": "The exam is proctored online or at a test centre. Check Salesforce’s current exam guide for delivery details and requirements.",
     "scenarioPercent": "Scenarios ask how to build a site for a particular audience. First identify the user type and license, then determine which content, records and site features that user needs.",
     "bestWayToPass": [
@@ -63,58 +60,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Experience Cloud Consultant: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Site Templates and Their Use Cases",
         "body": "Choose a site template based on the job it needs to do. Customer Service supports cases and knowledge; Partner Central supports partner processes such as deal registration. Help Center emphasizes knowledge, while Build Your Own offers more design flexibility. Compare the requirements before choosing a template."
       },
       {
-        "heading": "Sharing Model for External Users",
         "body": "External-user access depends on the site’s license and sharing design. Sharing Sets can grant access to records related to the external user’s Account or Contact through configured mappings. Partner sharing options and guest-user access follow different rules. Choose the mechanism that matches the user type, record relationship and required access."
       },
       {
-        "heading": "User Licensing: Customer, Partner, and Guest Users",
         "body": "Experience Cloud sites support authenticated external users and unauthenticated guest access, subject to the site’s configuration and user licenses. License capabilities differ, so confirm the required objects, roles and sharing features before choosing a license."
       },
       {
-        "heading": "Audience Targeting and Personalisation",
         "body": "Audiences group visitors by criteria such as login status or profile. You can use them to show different pages or components to different groups on the same site. Review how audience membership and page settings affect what each visitor sees."
       },
       {
-        "heading": "Salesforce CMS and Knowledge for Content",
         "body": "Knowledge provides support articles, such as troubleshooting steps and FAQs, that visitors can search. Salesforce CMS manages content for delivery across channels, including site banners and other structured content. Practice choosing the tool that fits the content and audience."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Experience Cloud Consultant Exam",
     "intro": "For each scenario, identify the visitor, login state, license and records that the site should expose.",
     "blocks": [
       {
-        "heading": "Choose the user model first",
         "body": "Authenticated customers, partners and guest visitors have different license and access rules."
       },
       {
-        "heading": "Match the sharing tool to the relationship",
         "body": "Sharing Sets use configured Account or Contact mappings. Partner and guest access use other controls."
       },
       {
-        "heading": "Choose a site template by task",
         "body": "Case self-service, partner deal work and knowledge browsing may call for different templates."
       },
       {
-        "heading": "Separate content from access",
         "body": "CMS manages content; sharing and permissions determine which records a user may access."
       },
       {
-        "heading": "Preview visibility as each audience",
         "body": "Check component and page visibility for the intended audience before publishing."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Consultant Certifications",
     "intro": "After this consultant certification, you can add adjacent clouds or deepen your specialisation:",
     "links": [
       {

@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the MuleSoft Hyperautomation Developer exam?",
     "personas": [
       {
         "label": "Automation developers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the MuleSoft Hyperautomation Developer exam?",
     "summary": "The exam spans several automation tools rather than testing only one development skill. You need to choose between APIs, RPA, Composer, and Salesforce Flow for different parts of a process.",
     "bullets": [
       "<strong>60 scored questions</strong> in 90 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice mapping a business process across tools. Use APIs when a suitable interface exists, RPA for UI-only tasks, and human approval steps where judgment is required. Aim for at least 80% on practice questions."
   },
   "examFormat": {
-    "heading": "MuleSoft Hyperautomation Developer exam format",
     "intro": "The exam is proctored online or in person. Questions cover automation design across MuleSoft and Salesforce tools.",
     "scenarioPercent": "Some questions describe a multi-step business process and ask which automation tool should handle each step or how the tools should be coordinated.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "MuleSoft Hyperautomation Developer: core concepts",
     "blocks": [
       {
-        "heading": "Designing a Hyperautomation Solution",
         "body": "Hyperautomation combines automation technologies across an end-to-end process. MuleSoft APIs connect systems with available interfaces. RPA bots can handle selected tasks that depend on user interface interaction. Composer supports no-code integrations between supported services, while Salesforce Flow automates processes within Salesforce. Use the most reliable interface available for each step and coordinate tools through a clear process design."
       },
       {
-        "heading": "MuleSoft RPA Builder and Manager",
         "body": "RPA Builder is used to create and edit bots that automate user interface tasks. RPA Manager supports orchestration and monitoring of bot processes. Attended bots work alongside a person; unattended bots run without a person actively guiding each step. Secure credentials through approved credential management and limit access. A UI bot can be sensitive to screen changes, so prefer stable elements and design for error detection."
       },
       {
-        "heading": "Composer, APIs, and Flow",
         "body": "Composer lets business users configure supported cloud-to-cloud integrations without writing a Mule application. Mule APIs are suited to systems with a supported interface and can provide reusable access to data or actions. Salesforce Flow automates Salesforce processes, including decisions and user interactions. Choose based on system support, transformation needs, reliability, and the skill required to maintain the solution."
       },
       {
-        "heading": "Document Processing and Human Review",
         "body": "Document processing can extract structured data from documents such as invoices and forms. Extraction results may need validation before they are used in a business process. Add a human review step when confidence is low or an approval is required. Do not assume every document or exception can be handled without human judgment."
       },
       {
-        "heading": "Orchestration, Exceptions, and Measurement",
         "body": "Orchestration sequences automations and coordinates data and outcomes across them. Plan what should happen when a record already exists, a system is unavailable, or a step fails. Record the failure, retry safely when appropriate, and resume or alert a person rather than reporting false success. Measure completion, exceptions, time saved, and results against the manual baseline."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the MuleSoft Hyperautomation Developer exam",
     "intro": "Break a scenario into steps and select the tool that best fits each one. Consider whether an API exists, whether a person must interact, and how exceptions will be handled.",
     "blocks": [
       {
-        "heading": "Choose APIs Before UI Automation",
         "body": "Use an API when the target system provides a suitable interface. Consider RPA when the required interaction is available only through a user interface."
       },
       {
-        "heading": "Know Attended and Unattended Bots",
         "body": "Attended bots work alongside a person; unattended bots run independently according to the process design. Consider how each mode affects scheduling and credentials."
       },
       {
-        "heading": "Add Human Review Where Needed",
         "body": "Use an approval or review step when the process requires judgment, policy approval, or validation of uncertain document data."
       },
       {
-        "heading": "Handle Errors and Duplicates",
         "body": "Check whether a record already exists and define the next action. Log failures and resume or alert rather than repeating steps blindly."
       },
       {
-        "heading": "Measure Business Results",
         "body": "Track completion rates, exceptions, processing time, and business outcomes. Compare the results with the process before automation."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials for hyperautomation developers",
     "intro": "Build on automation skills with a MuleSoft integration or Salesforce developer credential.",
     "links": [
       {

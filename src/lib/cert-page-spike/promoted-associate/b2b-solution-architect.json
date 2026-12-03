@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the B2B Solution Architect exam?",
     "personas": [
       {
         "label": "Cross-cloud practitioners",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the B2B Solution Architect exam?",
     "summary": "This exam covers a wide range of B2B design decisions. One question may focus on data shared across clouds, another on ERP integration, and another on delivery practices. Project experience helps you apply the concepts to business needs.",
     "bullets": [
       "<strong>60 scored questions</strong> in 120 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Experience designing B2B solutions can help. Before booking, aim for 75% or more on practice tests and be ready to explain how a quote, order, invoice, and service request move across the systems in your design."
   },
   "examFormat": {
-    "heading": "B2B Solution Architect exam format",
     "intro": "You can take the exam online with a proctor or at a test center. Expect scenarios about business processes and system design.",
     "scenarioPercent": "Many questions describe a B2B company with a problem such as slow quoting or customer data split across systems. Choose the design that addresses the stated need and assigns clear ownership.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "B2B Solution Architect exam: key concepts",
     "blocks": [
       {
-        "heading": "Solution Architecture Fundamentals",
         "body": "Start with the business process and its problems, then choose the products and systems that support each step. A common B2B flow uses Sales Cloud for leads and opportunities, CPQ or Revenue Cloud for quotes, Order Management or an ERP for orders, an ERP for invoicing, and Service Cloud for support. Experience Cloud or B2B Commerce can give customers and partners self-service access. Prefer standard features and configuration when they meet the need; custom code adds work to maintain and upgrade."
       },
       {
-        "heading": "Multi-Cloud Data Architecture",
         "body": "Each important record should have a clear **source of truth**. For example, Salesforce may own customer accounts while an ERP owns products and prices, with those details synchronized into Salesforce for quoting. Orders may begin in Salesforce and continue in the ERP. Use **external IDs** to match records across systems and keep the shared Account and Contact model clear. Plan for large order and asset volumes, including archiving. **Data Cloud** can combine customer information from several sources into unified profiles without copying every record into core CRM objects."
       },
       {
-        "heading": "Integration Architecture Patterns",
         "body": "Most B2B designs connect Salesforce to an ERP. Use a real-time API request when someone is waiting for an answer, such as a stock or credit check during quoting. Use **Platform Events** or **Change Data Capture** to notify other systems that something changed. Use a batch process and Bulk API for large scheduled transfers, such as nightly price updates. When several systems need connections, middleware such as MuleSoft can organize and reuse those integrations."
       },
       {
-        "heading": "Security & Compliance Design",
         "body": "Customers and partners may use an Experience Cloud site to access Salesforce. Set sharing so each company sees only its own accounts, orders, and cases; account relationships and sharing sets can support external access. Consider data residency, consent, and privacy rules such as GDPR when personal data moves between countries or systems. Single sign-on can simplify access for employees and partners. Regulated businesses may also need Shield encryption or Event Monitoring."
       },
       {
-        "heading": "Governance, Change Management & Scalability",
         "body": "Large B2B projects involve many groups, so agree on how design decisions are made. A design authority, shared naming and coding standards, and a release plan help teams stay aligned. Run business discovery before settling on a solution. Plan training and adoption early so people can use the new system. Design with expected growth in users, orders, and markets in mind."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the B2B Solution Architect exam",
     "intro": "Each scenario gives a business need and several possible designs. Choose an option that solves the stated problem, uses clear ownership for data, and avoids custom work when a standard approach fits.",
     "blocks": [
       {
-        "heading": "B2B Process Design",
         "body": "Map each process step to the cloud or system responsible for it. Look for the step where the business is experiencing a delay or error."
       },
       {
-        "heading": "Shared Data Model",
         "body": "Keep a consistent Account and Contact model. Decide which system owns products, prices, and orders, then use external IDs to link records."
       },
       {
-        "heading": "Integration Choices",
         "body": "Use real-time calls when a person is waiting, events to notify other systems of changes, and batch processing for large scheduled transfers. Consider middleware as systems multiply."
       },
       {
-        "heading": "Quoting and Commerce",
         "body": "Know how CPQ or Revenue Cloud supports quotes and how approved quotes become orders. Identify where price rules live and how orders reach the ERP."
       },
       {
-        "heading": "Customer Self-Service",
         "body": "Use Experience Cloud or B2B Commerce when customers and partners need to check orders, cases, or invoices without contacting support."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Architect Certifications",
     "intro": "After B2B Solution Architect, many people move toward the platform architect credentials and CTA:",
     "links": [
       {

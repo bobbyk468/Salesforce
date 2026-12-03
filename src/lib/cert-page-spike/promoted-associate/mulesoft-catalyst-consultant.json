@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the MuleSoft Catalyst Consultant exam?",
     "personas": [
       {
         "label": "MuleSoft consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the MuleSoft Catalyst Consultant exam?",
     "summary": "The exam focuses on consulting method, business outcomes, and organizational change. It tests whether you can assess an integration program and recommend practical next steps, as well as whether you understand MuleSoft technology.",
     "bullets": [
       "<strong>45 scored questions</strong> in 90 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Study the Catalyst learning materials and practice explaining how a specific integration initiative supports a business outcome. Aim for at least 80% on practice questions and be ready to assess a customer’s current maturity and propose a next step."
   },
   "examFormat": {
-    "heading": "MuleSoft Catalyst Consultant exam format",
     "intro": "The exam is proctored online or in person. Questions cover consulting and program design for integration initiatives.",
     "scenarioPercent": "Some questions describe an organization’s integration maturity, delivery approach, or adoption challenge and ask which Catalyst action would best help.",
     "bestWayToPass": [
@@ -57,58 +54,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "MuleSoft Catalyst Consultant: core concepts",
     "blocks": [
       {
-        "heading": "Catalyst and the Land, Expand, Engage Model",
         "body": "Catalyst is a methodology for helping organizations adopt API-led connectivity and deliver business outcomes. Land establishes the platform and proves value through an initial use case. Expand grows adoption, reusable assets, and the API portfolio across teams. Engage measures results and supports a sustainable integration program. A consultant assesses where the organization is and recommends a realistic next step."
       },
       {
-        "heading": "Assess the Current and Target Architecture",
         "body": "Start with the current integration landscape: systems, point-to-point links, existing middleware, data flows, team responsibilities, and pain points. Define a target architecture that supports the desired outcomes and technical constraints. The recommendation should address migration steps, governance, reuse, security, and how teams will operate the platform."
       },
       {
-        "heading": "The Four Catalyst Pillars",
         "body": "Organization covers team structure, sponsorship, operating models, and governance. Technology covers platform architecture, APIs, and reusable assets. Delivery covers how teams plan, build, test, and release work. Engagement covers stakeholder alignment, communication, and adoption. A balanced program considers all four pillars rather than treating integration as a technology-only effort."
       },
       {
-        "heading": "Center for Enablement",
         "body": "A Center for Enablement (C4E) helps teams adopt shared practices and reusable APIs. Its operating model may include enablement roles, governance, platform support, and a way for teams to contribute assets. Measure effectiveness through whether teams use and improve shared assets, how quickly solutions are delivered, and how well the program supports business goals. The C4E should enable teams rather than become a bottleneck that builds every API."
       },
       {
-        "heading": "Business Outcomes and Value",
         "body": "Define outcomes with stakeholders before selecting technical work. Possible measures include reduced delivery time, reuse of existing APIs, integration cost, adoption, and time to market. API counts and training attendance can describe activity, but they do not alone show that the program delivered value. Track indicators tied to the agreed business objective and review them over time."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the MuleSoft Catalyst Consultant exam",
     "intro": "When a question describes a program challenge, identify whether it concerns organization, technology, delivery, or engagement. Then recommend a measurable next step that supports the customer’s goals.",
     "blocks": [
       {
-        "heading": "Apply the Catalyst Pillars",
         "body": "Assess organization, technology, delivery, and engagement together. A platform change will not succeed without ownership, stakeholder support, and adoption."
       },
       {
-        "heading": "Establish a C4E",
         "body": "Define how the Center for Enablement supports teams, shares assets, governs APIs, and measures reuse without becoming a central delivery bottleneck."
       },
       {
-        "heading": "Measure Outcomes",
         "body": "Connect KPIs to customer goals, such as time saved through reuse or faster delivery. Do not treat API counts as a substitute for business value."
       },
       {
-        "heading": "Assess Maturity Before Recommending",
         "body": "Use the current state to determine whether the next step is to land an initial capability, expand adoption, or engage teams around sustained outcomes."
       },
       {
-        "heading": "Communicate Trade-offs",
         "body": "If a customer makes a time-sensitive point-to-point choice, document the decision, its risks, and a path to improve or reuse it later."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials for MuleSoft Catalyst consultants",
     "intro": "Build on consulting and enablement skills with a MuleSoft developer or architecture credential.",
     "links": [
       {

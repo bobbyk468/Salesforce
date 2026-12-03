@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Marketing Cloud Advanced Cross-Channel AP exam?",
     "personas": [
       {
         "label": "Cross-channel marketers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Marketing Cloud Advanced Cross-Channel exam?",
     "summary": "This exam extends beyond email marketing. It covers advanced Journey Builder features, Mobile Studio, Advertising Studio, and Einstein engagement tools. Email Studio experience alone may not cover the required cross-channel skills.",
     "bullets": [
       "<strong>40 scored questions</strong> in 60 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Build multi-channel journeys that use SMS and push along with email. Practise setting up advertising audiences and Einstein engagement splits before booking."
   },
   "examFormat": {
-    "heading": "Marketing Cloud Advanced Cross-Channel exam format",
     "intro": "The proctored exam is offered online or at a test centre. Many items describe a multichannel marketing scenario.",
     "scenarioPercent": "Scenarios may ask you to plan a cross-channel journey, select an Einstein feature for personalization, or meet mobile messaging consent requirements.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Marketing Cloud Advanced Cross-Channel: key topics",
     "blocks": [
       {
-        "heading": "Advanced Journey Builder",
         "body": "Advanced Journey Builder includes Einstein Engagement Splits that route based on engagement scores, Random Splits for experiments, Engagement Frequency Splits based on recent messaging volume, and Wait Until Event activities. Consider how the contact enters, how the journey coordinates with other journeys, and whether contacts can re-enter. Be ready to choose the split that matches the requirement."
       },
       {
-        "heading": "MobileConnect and MobilePush",
         "body": "MobileConnect supports SMS and MMS marketing, including keywords, short codes, and API-triggered sends. MobilePush sends notifications to registered iOS and Android apps and can support in-app messages. Both can be used as Journey Builder activities. Learn channel-specific consent: SMS requires explicit opt-in, including under TCPA in the United States; push messages require app-level permission. Do not treat email consent as consent for mobile channels."
       },
       {
-        "heading": "Advertising Studio audience activation",
         "body": "Advertising Studio can sync Marketing Cloud audiences to advertising platforms such as Facebook Custom Audiences and Google Customer Match. Lead Ads can send captured lead information back to Marketing Cloud data extensions. Audience Builder supports audience creation across data sources. Know how marketers activate and suppress audiences and where the data moves."
       },
       {
-        "heading": "Contact Builder and identity",
         "body": "Contact Builder links data extensions to contact records through attribute groups and key fields, commonly Subscriber Key. Data Designer defines the contact model and relationships. A unified contact identity allows email, SMS, push, and advertising data to refer to the same person. Use consistent keys to avoid duplicate profiles and disjointed communications."
       },
       {
-        "heading": "Einstein engagement tools",
         "body": "Einstein Engagement Scoring estimates a contact’s likelihood to open, click, convert, or unsubscribe. Scores are refreshed and can support segmentation and personalization. Send Time Optimization selects an email delivery time based on a contact’s history. Einstein Content Selection chooses content based on predicted engagement. Match the feature to the personalization or timing goal and understand what data it needs."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Marketing Cloud Advanced Cross-Channel AP exam",
     "intro": "Practise coordinating channels in Marketing Cloud, using advanced Journey Builder options, and applying personalization tools to a clear business need.",
     "blocks": [
       {
-        "heading": "Build advanced journeys",
         "body": "Review entry sources, journey activities, Einstein splits, and Random Splits. Know how re-entry and frequency limits affect contacts."
       },
       {
-        "heading": "Coordinate channels",
         "body": "Plan how email, SMS, push, and advertising work together. Consider contact preferences, consent, frequency, and suppression."
       },
       {
-        "heading": "Separate marketing from transactional messages",
         "body": "Review how consent and transactional send definitions apply, including messages initiated through APIs."
       },
       {
-        "heading": "Personalize at scale",
         "body": "Use data extension lookups and AMPscript for conditional content. Understand when Einstein Content Selection fits."
       },
       {
-        "heading": "Measure and improve journeys",
         "body": "Review journey analytics, control groups, and frequency tools to measure paths and optimize message cadence."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "AP credentials pair well with core platform certifications. Consider:",
     "links": [
       {

@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Marketing Cloud Engagement Foundations exam?",
     "personas": [
       {
         "label": "New Marketing Cloud Engagement users",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Marketing Cloud Engagement Foundations exam?",
     "summary": "This introductory exam is aimed at people with up to six months of Marketing Cloud Engagement experience. It checks basic navigation, email sending, the difference between lists and data extensions, and tracking reports. It does not require coding or data architecture skills.",
     "bullets": [
       "<strong>40 scored questions</strong> in 70 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practise in a Marketing Cloud org: create a data extension, build an email in Content Builder, send it to an audience, and find its opens and clicks. Repeat any step that still feels unfamiliar."
   },
   "examFormat": {
-    "heading": "Marketing Cloud Engagement Foundations exam format",
     "intro": "The exam is proctored online or at a test centre. Questions cover platform basics and common tasks.",
     "scenarioPercent": "Some questions describe a sending or reporting situation. You may need to select an audience source or interpret an email tracking result.",
     "bestWayToPass": [
@@ -60,58 +57,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Marketing Cloud Engagement Foundations: concepts to know",
     "blocks": [
       {
-        "heading": "Email Studio and Content Builder",
         "body": "Content Builder stores emails, images, and reusable content blocks. Build an email from a template, place blocks in its regions, and personalize it with AMPscript or personalization strings that read from the send audience. Shared blocks update wherever they are used, which saves effort but can affect several emails at once. A send requires three parts: the email, an audience, and a send classification containing sender and delivery profiles. If a send cannot start, check that all three are configured."
       },
       {
-        "heading": "Lists, data extensions, and Contact Builder",
         "body": "Subscriber lists are the older audience model. They use a subscriber key and a set of account-level profile and preference attributes. A data extension is a table whose columns and primary key you define, so it works for custom fields and larger data models. Contact Builder connects contact data across channels by contact key and lets you define relationships between data. A basic newsletter may use a list; use a data extension when you need custom fields or more control."
       },
       {
-        "heading": "Automation Studio",
         "body": "Automation Studio runs sequences on a schedule or when a file arrives in an FTP folder. Common activities include imports, SQL queries that write to a data extension, file transfers, extracts, and sends. A typical workflow imports a file, queries it to build a segment, and sends an email. Automation Studio handles scheduled or batch work; Journey Builder manages an individual contact’s path over time. An Automation Studio SQL Query activity writes to a configured target data extension."
       },
       {
-        "heading": "Journey Builder",
         "body": "A journey moves individual contacts from an entry source, such as a data extension or API event, through sends, waits, decisions, and updates. Entry settings determine how often the source is checked and whether a contact can enter again. A decision split uses stored contact data; an engagement split responds to an open or click. Journeys are versioned. To change one that is running, create and activate a new version."
       },
       {
-        "heading": "Tracking and reporting",
         "body": "Tracking reports show sends, deliveries, opens, clicks, and bounces. Delivered is sent minus bounces; engagement rates use delivered messages as their base. A hard bounce indicates a permanent address failure, so the subscriber becomes undeliverable. A soft bounce is temporary, such as a full mailbox, and the platform retries. Unsubscribes normally update the All Subscribers status unless publication lists are used. Email Studio provides job-level tracking; Analytics Builder offers broader reporting."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Marketing Cloud Engagement Foundations exam",
     "intro": "The exam checks basic platform use. Practise common tasks in Marketing Cloud rather than relying only on notes.",
     "blocks": [
       {
-        "heading": "Know each studio",
         "body": "Learn the purpose of Email Studio, Mobile Studio, Advertising Studio, Journey Builder, Automation Studio, Content Builder, Contact Builder, and Analytics Builder."
       },
       {
-        "heading": "Choose between lists and data extensions",
         "body": "Understand subscriber keys, list attributes, and why data extensions suit custom fields and structured data."
       },
       {
-        "heading": "Complete a guided send",
         "body": "Build an email, select the audience and send classification, send a test, then review tracking."
       },
       {
-        "heading": "Understand bounces and unsubscribes",
         "body": "Compare hard and soft bounces, know how subscriber status changes, and know where unsubscribes are recorded."
       },
       {
-        "heading": "Read send reports",
         "body": "Know how delivered, open, click, and bounce metrics are calculated and what the numbers show."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After Associate",
     "intro": "Where people usually go after this one:",
     "links": [
       {

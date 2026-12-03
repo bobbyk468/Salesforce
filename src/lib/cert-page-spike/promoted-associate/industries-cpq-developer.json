@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Industries CPQ Developer exam for?",
     "personas": [
       {
         "label": "Hands-on practitioners",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Industries CPQ Developer Exam Hard?",
     "summary": "This page reviews Industries CPQ development, including product configuration, pricing, orders and decomposition into fulfillment work.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Use the published objectives to review product modeling, rules, pricing, order handling and integrations. For each practice scenario, explain why the chosen configuration works and where custom code is actually needed."
   },
   "examFormat": {
-    "heading": "Industries CPQ Developer Exam Format Explained",
     "intro": "The Industries CPQ Developer exam is a timed Salesforce credential exam. Use the format below to plan pacing and practice-test strategy.",
     "scenarioPercent": "Scenarios ask how to model a configurable offer, calculate its price, or carry an order into fulfillment.",
     "bestWayToPass": [
@@ -62,54 +59,42 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Industries CPQ Developer: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Product Catalog and Configuration",
         "body": "Model the commercial offer and its selectable characteristics. Configuration rules guide valid choices while the customer or seller builds the offer."
       },
       {
-        "heading": "Pricing",
         "body": "Separate base prices, adjustments and promotions in the pricing design. Use the appropriate pricing records or procedures to calculate the result from product choices."
       },
       {
-        "heading": "Quote and Order Flow",
         "body": "Follow the transaction from product selection through quote and order. Decomposition turns the customer-facing purchase into the work needed by downstream systems."
       },
       {
-        "heading": "APIs and Integration",
         "body": "Use the supported integration interfaces for catalog, configuration and order tasks. Plan for authentication, errors, retries and clear status when another system is unavailable."
       },
       {
-        "heading": "Declarative and Custom Logic",
         "body": "Start with configuration rules and supported declarative tools. Add Apex or other custom logic when the requirement cannot be met cleanly with standard configuration."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Industries CPQ Developer Exam",
     "intro": "Follow the product from selection through configuration, pricing, order submission and fulfillment.",
     "blocks": [
       {
-        "heading": "Model the offer first",
         "body": "Identify the product, its attributes and the rules that make combinations valid."
       },
       {
-        "heading": "Trace the price",
         "body": "Check which values affect price and where each adjustment enters the calculation."
       },
       {
-        "heading": "Follow decomposition",
         "body": "Confirm how the commercial order becomes fulfillment items and how failures can be reviewed or resumed."
       },
       {
-        "heading": "Prefer maintainable extensions",
         "body": "Use declarative features where they fit; isolate custom code and provide tests and error handling."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After Developer",
     "intro": "After this certification, common next steps in the developer track:",
     "links": [
       {

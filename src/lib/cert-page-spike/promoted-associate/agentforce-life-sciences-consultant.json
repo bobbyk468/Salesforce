@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Agentforce Life Sciences Consultant exam?",
     "personas": [
       {
         "label": "Life Sciences Consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Agentforce Life Sciences Consultant exam hard?",
     "summary": "The exam tests how to set up compliant, data-driven interactions with healthcare organizations (HCOs), healthcare professionals (HCPs), and partners. It asks you to apply the features to a situation, not just recall their names.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Before booking, practice setting up accounts and territories, an engagement plan, and a compliant HCP interaction without hesitation."
   },
   "examFormat": {
-    "heading": "Agentforce Life Sciences Consultant exam format",
     "intro": "The proctored exam has multiple-choice and multiple-select questions. You can take it online or at a test center.",
     "scenarioPercent": "Many questions describe a life sciences field or medical affairs team and ask how to set up territories, engagement plans, or Agentforce interactions.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Agentforce Life Sciences Consultant: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Account and Territory Management",
         "body": "Life Sciences for Customer Engagement organizes healthcare organizations (HCOs) and healthcare professionals (HCPs) under territories. This helps reps see who they can contact and where. Set territories and account hierarchies to match the client’s sales and medical affairs teams."
       },
       {
-        "heading": "Engagement Planning and Execution",
         "body": "Engagement plans define a repeatable series of interactions, such as product launch visits or calls and sample drops. Templates provide the reusable steps. Set templates to match approved interaction types, then track each plan as it is carried out."
       },
       {
-        "heading": "Data 360 for Life Sciences",
         "body": "Data 360 combines HCP/HCO data, interaction history, and consent in one customer profile. Agentforce can use this profile to personalize interactions. Make sure users only see data they are allowed to access."
       },
       {
-        "heading": "Agentforce for Life Sciences",
         "body": "Agentforce can suggest next steps or draft interaction summaries for field reps. Each suggestion must follow the same consent and compliance rules as a human-created interaction."
       },
       {
-        "heading": "Compliance and HCP/HCO Interactions",
         "body": "Life sciences teams must follow rules about what they can say, to whom, and how they record it. For example, decide whether a rep may edit a completed interaction based on compliance needs as well as general Salesforce security."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to pass the Agentforce Life Sciences Consultant exam",
     "intro": "Questions often describe a field or medical affairs team. Choose a setup that works for the team and follows compliance rules.",
     "blocks": [
       {
-        "heading": "Separate 'what the rep sees' from 'what the rep can do'",
         "body": "A rep may be allowed to view an interaction but not change its final record. Check what the user can see separately from what they can edit."
       },
       {
-        "heading": "Match the template to the interaction type",
         "body": "Choose an engagement plan template that matches the interaction, such as a sample drop or a medical information request."
       },
       {
-        "heading": "Trace data back to Data 360",
         "body": "When a question asks what Agentforce knows about an HCP, check what Data 360 has unified and whether consent allows its use."
       },
       {
-        "heading": "Watch for territory and hierarchy traps",
         "body": "If a rep needs access outside their territory, check the territory setup. Do not assume the role hierarchy controls this access."
       },
       {
-        "heading": "Don't assume general Health Cloud knowledge transfers directly",
         "body": "This product is designed for life sciences work. Some ideas overlap with Health Cloud, but territory and engagement-plan features are specific to this product."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Consultant Certifications",
     "intro": "After this credential, round out your consultant track with adjacent industry and data certifications:",
     "links": [
       {

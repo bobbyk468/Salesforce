@@ -3,7 +3,6 @@
   "expertInsight": "Platform Developer II builds on Platform Developer I, but the questions ask you to reason through design choices. You may see code that works for one record and need to spot why it fails in bulk. Async questions can also ask you to choose between options that all appear workable, based on retry behavior or job chaining. Learn the governor limits and practice reading Apex for bulk and failure risks. Check the current exam guide for the latest credential requirements.",
   "practiceQuestionsIntroSuffix": ". Click on an answer to select it, then check your answer to see if you're correct.",
   "whoIsThisFor": {
-    "heading": "Who is the Platform Developer II exam for?",
     "personas": [
       {
         "label": "Experienced Apex developers",
@@ -20,7 +19,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Platform Developer II Exam Hard?",
     "summary": "Platform Developer II is a challenging Salesforce exam. It tests how well you can read Apex and choose a sound design. Questions often ask what happens with many records, within governor limits, or when code needs to recover from a failure.",
     "bullets": [
       "<strong>60 scored questions</strong> in 120 minutes, plus up to five unscored questions that do not count.",
@@ -31,7 +29,6 @@
     "passRateGuidance": "Hands-on Apex experience is important. Before booking, aim for at least 80% on practice tests and make sure you can write a trigger handler and a batch class without relying on notes."
   },
   "examFormat": {
-    "heading": "Platform Developer II Exam Format Explained",
     "intro": "You can take the exam online with a proctor or at a test centre. Many questions ask you to review code or select an approach for a development task.",
     "scenarioPercent": "Many questions show a short code example or describe a requirement. One common pattern is code that works for one record but fails when it processes 200 records; you must identify a bulk-safe fix.",
     "bestWayToPass": [
@@ -64,58 +61,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Platform Developer II: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Write Apex That Handles Bulk Work",
         "body": "Your Apex should work for one record and for a batch of 200. Keep SOQL queries and DML operations outside loops. Query the needed records, store them in a map or collection, process them in memory, and save changes together. A common pattern is one trigger per object with the logic in a **handler class**. This keeps the trigger easier to follow and makes the logic easier to test. On large objects, use selective queries because filters on unindexed fields can perform poorly. Remember the synchronous limits listed here: 100 SOQL queries, 150 DML statements, 50,000 queried records, and 10,000 records per DML operation."
       },
       {
-        "heading": "Choose the Right Asynchronous Tool",
         "body": "**Future methods** accept only primitive parameters, cannot be chained, and do not return a job ID. **Queueable Apex** accepts objects, returns a job ID, can be chained, and can keep state. Use **Batch Apex** to process large numbers of records in chunks; each chunk gets its own governor limits. **Scheduled Apex** starts work at a set time and is often used to launch a batch job. Asynchronous transactions have some higher limits, including 200 SOQL queries and more CPU time, which can make them useful when work should run outside the main transaction."
       },
       {
-        "heading": "Integrations, Callouts, and Events",
         "body": "A trigger cannot make a callout directly. Run the callout asynchronously, using a future method marked for callouts or a Queueable. Put endpoints and authentication in **Named Credentials** instead of storing secrets in code. The limits shown here are 100 callouts per transaction and 120 seconds total. A **Platform Event** lets one part of a system publish information for subscribers to handle separately, reducing dependence between them. **Change Data Capture** sends record change information to subscribers. In tests, use **Test.setMock** because tests cannot call an external network."
       },
       {
-        "heading": "Build Reliable Tests",
         "body": "Create the records your tests need instead of depending on data already in an org. **@TestSetup** can create data shared by test methods. Avoid **SeeAllData** because it makes tests depend on the org’s contents. Put the code under test between **Test.startTest** and **Test.stopTest**; this resets governor limits and runs queued asynchronous work before you check the results. Use **HttpCalloutMock** for callouts, and use **Test.isRunningTest** sparingly. Deployment requires 75% Apex test coverage, but tests should also check expected results, bulk behavior, and failure cases."
       },
       {
-        "heading": "Apply Security in Apex",
         "body": "Apex runs in system mode by default, so it may not follow the current user’s record access. **With sharing** respects record sharing; **without sharing** ignores it; **inherited sharing** follows the caller’s sharing context. Record sharing does not enforce field access. Use **Security.stripInaccessible** or **WITH USER_MODE** to prevent access to fields the user should not read or write. **WITH SECURITY_ENFORCED** is another option for SOQL when appropriate. Methods marked **@AuraEnabled** can be called from a front end, so validate inputs and check access inside the method."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Platform Developer II Exam",
     "intro": "For each code sample or requirement, compare the choices against bulk behavior, governor limits, and how the code handles failures.",
     "blocks": [
       {
-        "heading": "Check Bulk Behavior",
         "body": "A query or DML operation inside a loop is a warning sign. Gather records in collections and perform the operation once."
       },
       {
-        "heading": "Pick an Asynchronous Tool",
         "body": "Choose Queueable when you need object parameters, chaining, or a job ID. Use Batch for large volumes and Scheduled Apex for work that runs on a timetable."
       },
       {
-        "heading": "Choose an Integration Pattern",
         "body": "Run callouts asynchronously instead of in a trigger. Store endpoint and authentication details in Named Credentials. Use Platform Events to separate a publisher from its subscribers."
       },
       {
-        "heading": "Keep Trigger Logic Organized",
         "body": "Use one trigger per object and move the business logic into a handler class. Avoid designs that cause the trigger to run repeatedly."
       },
       {
-        "heading": "Test Behavior, Not Just Coverage",
         "body": "Create your own test data, mock callouts, use startTest and stopTest for asynchronous work, and assert the expected results."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After Platform Developer II",
     "intro": "Good next steps after Platform Developer II:",
     "links": [
       {

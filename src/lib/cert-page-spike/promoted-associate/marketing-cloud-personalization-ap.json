@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Marketing Cloud Personalization exam for?",
     "personas": [
       {
         "label": "Personalization specialists",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Marketing Cloud Personalization Exam Hard?",
     "summary": "The exam covers how Personalization collects behavior and uses it for relevant experiences. Prepare for web SDK setup, catalog data, Einstein Recipes, campaign configuration, and experiment measurement. Prior implementation experience makes the scenarios easier to reason through.",
     "bullets": [
       "<strong>50 scored questions</strong> in 75 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Get hands-on with the web SDK, a product catalog, and several campaigns. Configure an A/B test and try Einstein Recipes so you can connect each setting to an actual use case."
   },
   "examFormat": {
-    "heading": "Marketing Cloud Personalization Exam Format Explained",
     "intro": "The exam is proctored online or at a test center. Scenario questions may ask you to choose a campaign delivery method, build a recommendation strategy, or trigger an experience from segment membership.",
     "scenarioPercent": "About 50–60% of questions are scenario-based. Be ready to choose a campaign delivery method, configure recommendations for a page, or respond to a visitor entering a segment.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Marketing Cloud Personalization: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Catalog and unified profiles",
         "body": "Personalization collects behavior across channels and builds a unified view of each visitor. Its catalog stores products, articles, and other recommendable items with attributes. Catalog records can arrive through a sitemap, feed, or API. The profile brings together engagement from web, email, mobile, and other connected touchpoints."
       },
       {
-        "heading": "Einstein Recipes and strategies",
         "body": "Recipes use different signals to select items. Collaborative Filtering finds items associated with behavior from similar users; Content Affinity reflects attributes a visitor tends to engage with; User Trending uses popularity signals. A strategy can combine recipes with rules, such as excluding previously viewed items, requiring stock, or boosting selected attributes. Choose a mix that fits the placement and goal."
       },
       {
-        "heading": "Web campaigns and delivery",
         "body": "Campaigns deliver personalized experiences. Server-side campaigns prepare content before the page is rendered and can avoid visible page changes. Client-side campaigns update the page after load and suit elements such as overlays or callouts. A/B tests compare a treatment experience with a control that continues to see the default."
       },
       {
-        "heading": "Segments and triggered experiences",
         "body": "Segments describe audiences using profile fields and behavior, such as category affinity or lifecycle stage. They can change as new activity arrives. A triggered campaign can respond when someone enters or leaves a segment or performs an action, such as viewing a product or abandoning a basket. Experiences can reach web, mobile, or connected email journeys."
       },
       {
-        "heading": "Email and Salesforce connections",
         "body": "Personalization can provide recommendations for Marketing Cloud email through supported integrations, including AMPscript or open-time email approaches. Journey Builder can use segment events to start journeys. Salesforce CRM connections can surface recommendations in Sales or Service Cloud. Measure outcomes such as revenue associated with recommendations, not only the number displayed."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Marketing Cloud Personalization Accredited Professional Exam",
     "intro": "This exam focuses on using behavior and profile data to tailor experiences in real time. Study SDK and sitemap setup, catalog quality, campaign design, and measurement.",
     "blocks": [
       {
-        "heading": "Web SDK Implementation",
         "body": "Learn how the Personalization web SDK is installed and how sitemap mappings describe pages, catalog items, and events."
       },
       {
-        "heading": "Catalog & User Profile",
         "body": "Review catalog item types and attributes, and how profile fields built from events support audience segments."
       },
       {
-        "heading": "Campaign Types",
         "body": "Compare in-page web campaigns, triggered email, open-time email, and server-side experiences; understand their Marketing Cloud connections."
       },
       {
-        "heading": "Einstein Recipes & Recommendations",
         "body": "Distinguish recipe approaches such as trending, recently viewed, similar items, and collaborative filtering. Learn how strategy boosters and exclusions shape results."
       },
       {
-        "heading": "Reporting & A/B Testing",
         "body": "Read reports using impressions, click-through rate, and revenue per impression. Use a control group to estimate the incremental effect."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "These Salesforce credentials complement an AP in personalization with platform and implementation knowledge.",
     "links": [
       {

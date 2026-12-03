@@ -2,7 +2,6 @@
   "template": "associate",
   "expertInsight": "Salesforce now calls Pardot Marketing Cloud Account Engagement. The product name changed in 2022. Salesforce’s current credential name is Marketing Cloud Account Engagement Specialist; “Pardot Specialist” remains a useful legacy search term.",
   "whoIsThisFor": {
-    "heading": "Who is the Account Engagement Specialist exam for?",
     "personas": [
       {
         "label": "B2B marketing practitioners",
@@ -19,7 +18,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Account Engagement Specialist Exam Hard?",
     "summary": "The Account Engagement Specialist exam checks whether you can use the product’s main marketing features. Study prospect records, administration, forms, lead management, email, and Engagement Studio. Be ready to apply settings to practical tasks.",
     "bullets": [
       "<strong>Format:</strong> The guide lists 60 scored multiple-choice or multiple-select questions, up to five unscored questions, and 90 minutes.",
@@ -30,7 +28,6 @@
     "passRateGuidance": "Use the exam outline as a checklist. Practice setting up forms, lists, scoring, automation, and nurture programs, then explain what each setting will do to a prospect record."
   },
   "examFormat": {
-    "heading": "Account Engagement Specialist Exam Format Explained",
     "intro": "The exam is proctored online or at a test center and uses multiple-choice and multiple-select questions.",
     "scenarioPercent": "Salesforce does not publish the share of scenario questions. Prepare to apply the product features to tasks involving prospects, forms, email, automation, and Salesforce sync.",
     "bestWayToPass": [
@@ -41,7 +38,6 @@
     ]
   },
   "differentiation": {
-    "heading": "Account Engagement Specialist Traps & Readiness Checklist",
     "intro": "Review the exact behavior of Account Engagement features as well as the marketing concepts behind them.",
     "commonTraps": [
       {
@@ -103,58 +99,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Account Engagement Specialist: Key Concepts",
     "blocks": [
       {
-        "heading": "Scoring and grading",
         "body": "Scoring estimates interest based on actions such as form submissions, email clicks, and page visits. Grading measures fit with a target profile, using details such as role, industry, or company size. A prospect may show strong interest but still be a poor fit. Use both measures to support lead qualification."
       },
       {
-        "heading": "Automation tools",
         "body": "Completion actions run after a prospect interacts with a specific asset. Automation Rules evaluate prospects against criteria and can take actions when the criteria match. Engagement Studio guides prospects through a nurture program with waits, rules, triggers, and actions. Segmentation Rules create a list from criteria at the time the rule runs; Dynamic Lists update as prospects meet or stop meeting criteria."
       },
       {
-        "heading": "Salesforce sync",
         "body": "Account Engagement and Salesforce can hold values for the same field. Its sync behavior setting decides how differences are handled, such as Salesforce taking precedence, Account Engagement taking precedence, or the most recently updated value winning. Check the connector user’s access when records or fields do not sync as expected."
       },
       {
-        "heading": "Visitors and prospects",
         "body": "A visitor is not yet identified. When a person submits a form or follows a tracked email link, Account Engagement may associate browser activity with a prospect record. Dynamic Lists update membership based on current criteria. Scoring Categories keep separate scores for different products or areas of interest."
       },
       {
-        "heading": "Forms and form handlers",
         "body": "An Account Engagement form is hosted by the product and supports features such as validation and progressive profiling. A form handler connects an existing external form to Account Engagement. Choose based on whether the client can replace the form and which form features the process needs."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Marketing Cloud Account Engagement Specialist Exam",
     "intro": "The Specialist exam focuses on using Account Engagement features correctly. Work through the task the marketer needs to complete, then pick the feature that handles it.",
     "blocks": [
       {
-        "heading": "Lists and automation",
         "body": "Use Dynamic Lists for groups that should update as prospect data changes. Use a Segmentation Rule for a group fixed at the time it runs. Match Completion Actions, Automation Rules, and Engagement Studio to the event or journey."
       },
       {
-        "heading": "Email and deliverability",
         "body": "Check the sending setup and domain authentication when delivery is poor. Learn the purpose of SPF and DKIM, and use appropriate recipient lists and consent settings."
       },
       {
-        "heading": "Dynamic content",
         "body": "Dynamic content changes a section of an asset based on prospect data. Define a default version and test each variation so every recipient sees suitable content."
       },
       {
-        "heading": "Forms and progressive profiling",
         "body": "Use a form handler when an external form must remain in place. Progressive profiling can request new fields on later visits. Check which follow-up actions run after submission."
       },
       {
-        "heading": "Salesforce sync",
         "body": "When data does not appear as expected, check the connector user’s access, the field sync behavior, and the prospect’s related Salesforce record."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Marketing Certifications",
     "intro": "After this marketing certification, consider these related credentials:",
     "links": [
       {

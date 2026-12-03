@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Marketing Cloud Intelligence AP exam?",
     "personas": [
       {
         "label": "Marketing analytics teams",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Marketing Cloud Intelligence AP exam?",
     "summary": "This is a moderate exam. Data integration and modeling are the more challenging topics: importing data, mapping it to the shared model, and ensuring metrics aggregate correctly. Dashboard questions tend to focus on basic reporting choices.",
     "bullets": [
       "<strong>40 scored questions</strong> in 90 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Hands-on experience connecting advertising platforms and building a cross-channel dashboard helps. Aim for at least 75% on practice tests before booking."
   },
   "examFormat": {
-    "heading": "Marketing Cloud Intelligence AP exam format",
     "intro": "Accredited Professional exams are delivered online. Many questions describe a data or reporting problem:",
     "scenarioPercent": "A scenario may show inconsistent campaign names across platforms or totals that seem too high. Identify whether the issue is data ingestion, mapping, harmonization, or aggregation.",
     "bestWayToPass": [
@@ -57,58 +54,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Marketing Cloud Intelligence: concepts to review",
     "blocks": [
       {
-        "heading": "Platform structure and data model",
         "body": "Marketing Cloud Intelligence combines marketing data from sources such as advertising platforms, web analytics, email, and CRM for shared reporting. Workspaces can separate brands or clients. The common data model uses dimensions to describe data, such as campaign, channel, or date, and measurements to quantify it, such as spend, clicks, or conversions. Mapping data into this model allows comparison across channels in one dashboard."
       },
       {
-        "heading": "Streams and harmonization",
         "body": "A data stream brings in information through a built-in connector or file. During setup, map each source field to a dimension or measurement. Harmonization aligns values that represent the same thing across sources; for example, different campaign names can be linked with a shared key or naming rule. Classification rules can also derive dimensions, such as product line, from a campaign name."
       },
       {
-        "heading": "KPIs and calculated measures",
         "body": "Calculated measurements combine existing values to create metrics such as cost per acquisition or return on ad spend. Calculated dimensions group or relabel values. Aggregation must match the metric: spend and clicks can be summed, while a rate such as click-through rate should be recalculated from total clicks and impressions. Incorrect aggregation can make totals misleading. Insight features can flag unusual changes in key values."
       },
       {
-        "heading": "Dashboards and visualizations",
         "body": "Dashboards contain pages and widgets such as charts, tables, and single-value tiles. Filters narrow results by date, channel, or campaign. Start with the question the viewer needs answered and include only relevant views. Share dashboards with the intended users and schedule email delivery when regular updates are needed. Pivot-style tables can help analysts explore data before choosing dashboard views."
       },
       {
-        "heading": "Automation and integrations",
         "body": "Schedule data streams to keep reports current. If a built-in connector is unavailable, use supported file or API ingestion. Marketing Cloud Intelligence data can also be shared with Salesforce or a warehouse. Monitor stream runs and alert on failures; an unnoticed failure can leave incomplete reporting."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Marketing Cloud Intelligence AP exam",
     "intro": "When a report looks wrong, determine whether the cause is the source data, field mapping, harmonization, or aggregation.",
     "blocks": [
       {
-        "heading": "Use streams and connectors",
         "body": "Choose a built-in connector when available and schedule streams to keep information current."
       },
       {
-        "heading": "Map and harmonize data",
         "body": "Map each field to the correct dimension or measurement. Use common keys to align matching campaigns across platforms."
       },
       {
-        "heading": "Build calculated measures",
         "body": "Use calculated measurements for KPIs such as cost per acquisition. Recalculate rates from their component totals."
       },
       {
-        "heading": "Design for the viewer",
         "body": "Start with the reporting question. Use filters to narrow results instead of duplicating similar dashboard pages."
       },
       {
-        "heading": "Monitor data quality",
         "body": "Use automated insights and alerts to notice sudden metric changes or failed data loads."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "Good next steps after Marketing Cloud Intelligence:",
     "links": [
       {

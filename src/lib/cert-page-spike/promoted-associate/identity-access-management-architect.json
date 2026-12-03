@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Identity and Access Management Architect exam?",
     "personas": [
       {
         "label": "Identity architects",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Identity and Access Management Architect exam?",
     "summary": "The exam asks you to choose among identity protocols and authentication flows that can look similar. Understand who starts a login, whether a user is present, and how an application protects credentials.",
     "bullets": [
       "<strong>60 scored questions</strong> in 120 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice sketching the OAuth flows and both SAML sign-on directions. Also review how Connected App scopes and policies work, and how the chosen MFA method fits with single sign-on."
   },
   "examFormat": {
-    "heading": "Identity and Access Management Architect exam format",
     "intro": "The exam is proctored online or at a test center. Questions describe sign-on, integration, or access requirements.",
     "scenarioPercent": "Many questions present a login or integration scenario and ask which flow, policy, or identity feature fits. Look for whether a person is involved and whether the application can securely keep a client secret.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Identity and Access Management Architect: core concepts",
     "blocks": [
       {
-        "heading": "Authentication, Authorization, and Identity",
         "body": "Authentication confirms who a user is. Authorization determines what an application or user may access. SAML is commonly used to exchange authentication assertions for single sign-on. OAuth provides delegated or application access through tokens without sharing a user password. OpenID Connect adds an identity layer to OAuth so an application can also learn who authenticated. Start a scenario by deciding whether it concerns identity verification, application authorization, or both."
       },
       {
-        "heading": "SAML Single Sign-On",
         "body": "The identity provider authenticates the user and issues an assertion; the service provider is the application the user wants to reach. In service-provider-initiated sign-on, the user begins at Salesforce and is redirected to the identity provider. In identity-provider-initiated sign-on, the user starts at the provider’s portal and opens Salesforce. Configure the trust values consistently, including the entity ID, certificate, and login URL. My Domain is part of Salesforce single sign-on setup. Certificate expiry, mismatched identifiers, and time differences can cause assertion failures. Salesforce can also act as an identity provider for other applications."
       },
       {
-        "heading": "OAuth 2.0 Flows",
         "body": "Choose a flow based on the client and the user interaction. The web server authorization-code flow suits a web application with a secure server that can protect its client secret. The user-agent flow is for clients that cannot keep a secret, such as a browser-based or mobile app. JWT bearer supports server-to-server access using a signed assertion, often without a user present. Client credentials can support server-to-server access tied to an integration user where available. Device authorization lets a user approve access on another device when the client has limited input. Refresh token policies determine how an application can renew access."
       },
       {
-        "heading": "Connected Apps, Scopes, and Policies",
         "body": "A Connected App registers an application that needs Salesforce access. OAuth scopes define the access the app requests, while policies determine which users can authorize or use it. Admin pre-authorization restricts use to configured users or permission sets; a self-authorized policy allows users to approve access under the org’s rules. Additional controls can include IP ranges, session settings, and refresh token policies. External Client Apps are another app-registration option in newer orgs. Revoking tokens prevents their further use."
       },
       {
-        "heading": "Provisioning, MFA, and My Domain",
         "body": "Identity design includes creating, updating, and removing user accounts as well as authenticating them. Just-in-time provisioning can create or update a Salesforce user from a SAML assertion at sign-in. SCIM and other user provisioning approaches can synchronize account lifecycle with an identity system. Multi-factor authentication can be satisfied by a supported Salesforce verification method or by an identity provider in a single sign-on setup when configured to meet Salesforce requirements. My Domain provides an org-specific login URL and supports identity features. Experience Cloud can support configured customer sign-on and self-registration options."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Identity and Access Management Architect exam",
     "intro": "Identify whether a scenario concerns authenticating a person, authorizing an app, provisioning an account, or controlling a session. Then match the requirement to the protocol or feature.",
     "blocks": [
       {
-        "heading": "Select an OAuth Flow",
         "body": "Consider whether a person is present, whether the client can protect a secret, and whether the device has a browser. Use those details to compare web server, JWT bearer, client credentials, user-agent, and device flows."
       },
       {
-        "heading": "Check Both Sides of SAML",
         "body": "Confirm which system is the identity provider and which is the service provider. Check the entity ID, certificate, login URL, and My Domain setup for consistency."
       },
       {
-        "heading": "Apply Connected App Policies",
         "body": "Scopes limit requested token access. User policies determine who may connect, while IP and session settings add further controls."
       },
       {
-        "heading": "Plan MFA and Account Lifecycle",
         "body": "Know which authentication methods satisfy the org’s MFA requirements and how just-in-time provisioning or SCIM keeps user accounts aligned."
       },
       {
-        "heading": "Separate Login from Authorization",
         "body": "SAML and OpenID Connect help establish user identity; OAuth tokens grant application access. Some solutions use more than one protocol to cover both needs."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials for identity architects",
     "intro": "Build on identity and security work with a Salesforce architecture or integration credential.",
     "links": [
       {

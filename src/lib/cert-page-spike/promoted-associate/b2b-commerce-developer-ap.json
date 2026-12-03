@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the B2B Commerce Developer AP exam?",
     "personas": [
       {
         "label": "Developers building custom storefronts",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the B2B Commerce Developer AP exam hard?",
     "summary": "This is a technical exam. Learn where B2B Commerce supports custom code, how storefront components work, and how to use the Commerce APIs. The questions go into detail.",
     "bullets": [
       "<strong>60 scored questions</strong> in 75 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Hands-on experience building a custom B2B store component or integration helps. Aim for at least 80% on practice tests before booking."
   },
   "examFormat": {
-    "heading": "B2B Commerce Developer AP exam format",
     "intro": "Accredited Professional exams are taken online. Here is what to expect:",
     "scenarioPercent": "Questions often describe a need that standard features do not meet, such as ERP pricing or a custom product page. Choose the supported way to build it.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "B2B Commerce Developer AP: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "LWC Commerce Components & Override Pattern",
         "body": "B2B stores use Lightning Web Components in Experience Builder. Add your own LWCs to store pages, or replace a standard component when it does not meet the need. To show a component in Experience Builder, expose it with the right targets in its metadata file and add any properties admins need. Commerce modules and wire adapters provide context such as the current product, cart, and buyer account. Use that context so the component shows data for the signed-in buyer. Keep components small and reuse standard features when possible."
       },
       {
-        "heading": "Commerce APIs & Storefront REST APIs",
         "body": "The **Commerce Connect REST APIs** let code and external apps work with products, carts, checkout, wishlists, and orders. Apex also has **ConnectApi** classes for server-side code. Use these APIs instead of directly reading or changing commerce records. They apply the buyer’s entitlements and prices. Headless and mobile apps can use the same APIs to support shopping outside the website."
       },
       {
-        "heading": "Checkout Integrations & Tax/Payment",
         "body": "Checkout can call external systems for **inventory**, **pricing**, **shipping**, and **tax**. Build an Apex class that implements the right integration interface or extension, then register it with the store. A **payment gateway adapter** connects to the payment provider so card details do not need to be stored in Salesforce. Handle slow and failed responses clearly, and test realistic carts as well as error cases."
       },
       {
-        "heading": "Search Configuration & Merchandising",
         "body": "Store search uses an index built from products, categories, and selected fields. Admins choose which fields are searchable and which can be used as filters. Developers can add product fields and mark them as searchable. After changing search settings or loading many products, **rebuild the index**. Rebuild large catalogs outside busy hours. Product data from integrations must include the fields used by search."
       },
       {
-        "heading": "Testing, Deployment & Performance",
         "body": "Apex code needs tests and at least 75% coverage for production deployment. Mock outside calls so tests do not depend on live systems. Store setup includes both metadata and records, so plan how to move catalogs, buyer groups, and settings between orgs. For performance, avoid heavy work in components loaded on every page, cache data that changes rarely, and keep integration calls fast. Slow pricing or tax calls make checkout slower."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to pass the B2B Commerce Developer AP exam",
     "intro": "Questions often describe a need that standard setup cannot meet. Choose a supported extension point instead of building a workaround.",
     "blocks": [
       {
-        "heading": "B2B Commerce Extensibility Framework",
         "body": "Use supported integration points for custom pricing, stock, shipping, and tax. Do not rebuild checkout from scratch."
       },
       {
-        "heading": "Storefront LWC Development",
         "body": "Expose LWCs to Experience Builder in the metadata file. Get store context from Commerce modules instead of hard-coding IDs."
       },
       {
-        "heading": "Apex Extension Points",
         "body": "Use ConnectApi commerce classes in Apex so buyer entitlements and prices are applied."
       },
       {
-        "heading": "External Catalog Integration",
         "body": "Load outside products using external IDs, then rebuild the search index."
       },
       {
-        "heading": "Order Fulfillment Integration",
         "body": "Send placed orders to the ERP with events or asynchronous Apex. Keep order status in sync."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "Good next steps after B2B Commerce Developer:",
     "links": [
       {

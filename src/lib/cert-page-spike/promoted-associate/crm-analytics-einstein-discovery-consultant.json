@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the CRM Analytics and Einstein Discovery Consultant exam?",
     "personas": [
       {
         "label": "CRM Analytics practitioners",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the CRM Analytics and Einstein Discovery Consultant exam?",
     "summary": "The exam spans CRM Analytics data preparation and dashboards as well as Einstein Discovery models and predictions. Security design and model evaluation require careful study because they involve decisions beyond simply building a chart.",
     "bullets": [
       "<strong>60 scored questions</strong> in 90 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice writing an access rule for a specific dataset and explain when inherited sharing may be suitable. Also review a Discovery model, assess its metrics, and check for leakage or bias before deciding whether it is ready to deploy."
   },
   "examFormat": {
-    "heading": "CRM Analytics and Einstein Discovery Consultant exam format",
     "intro": "The exam is proctored online or at a test center. Questions cover data preparation, dashboard behavior, security, and predictive analytics.",
     "scenarioPercent": "Many questions describe an analytics requirement and ask which feature best supports it. Compare solutions by their behavior and maintenance needs, such as using a recipe for data preparation or inherited sharing when the goal is to respect Salesforce sharing.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "CRM Analytics and Einstein Discovery: core concepts",
     "blocks": [
       {
-        "heading": "Datasets, Dataflows, and Recipes",
         "body": "CRM Analytics dashboards and lenses query datasets. A dataset is prepared data that is refreshed through a data preparation process rather than a live view of Salesforce records. Dataflows define preparation steps in a JSON-based format. Recipes provide a visual way to join and transform data, with previews along the way. Common dataflow operations include digesting Salesforce data, augmenting a dataset with related columns, flattening hierarchical data, and registering an output dataset. Choose the preparation tool that fits the requirement and the org’s established approach."
       },
       {
-        "heading": "Lenses, Dashboards, and Bindings",
         "body": "A lens explores one dataset. A dashboard combines visualizations and other widgets. Bindings pass a value from one widget or query to another. A selection binding uses a user selection; a results binding uses query output. Pages can organize dashboard views. For performance and clarity, limit unnecessary queries and filter data close to where it is prepared or queried. Faceting can coordinate filters across related widgets."
       },
       {
-        "heading": "Einstein Discovery Stories and Models",
         "body": "An Einstein Discovery story analyzes a dataset in relation to an outcome and highlights factors associated with that outcome. Review the model metrics that fit the outcome type: numeric predictions can be evaluated with measures such as R-squared and mean absolute error; classification models can be evaluated with a confusion matrix and related measures. Metrics are only part of the review. Check whether an input variable reveals information that would not be available when a prediction is made, and use bias checks to assess differences across relevant groups before deployment."
       },
       {
-        "heading": "Deploying Predictions to Salesforce",
         "body": "A prediction definition connects a model to a Salesforce object so scores and related insights can be used in the business process. Deployment requires mapping model variables to fields available on the target object. Predictions may be evaluated as a user works with a record or applied to records in bulk, depending on the setup. A prediction can also be used in Flow to support an automated follow-up. Know how the model inputs map to the target data and how the score will be used."
       },
       {
-        "heading": "Row-Level Security",
         "body": "CRM Analytics datasets need an explicit access design. A security predicate filters dataset rows using dataset fields and user information. For example, an owner-based rule can compare the row owner with the current user. Hierarchy requirements may need a flattened hierarchy field or another representation suitable for the predicate. Inherited sharing can align dataset access with sharing on the source Salesforce object where supported. Choose based on the access requirement, source data, supported scale, and maintenance needs; do not assume that dataset access automatically mirrors Salesforce record access."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the CRM Analytics and Einstein Discovery Consultant exam",
     "intro": "For each scenario, identify whether it concerns data preparation, dashboard interaction, row access, model evaluation, or prediction deployment. Then choose the feature that meets the requirement and can be maintained.",
     "blocks": [
       {
-        "heading": "Choose Recipes or Dataflows",
         "body": "Understand how both tools prepare data, and review the common dataflow operations. For a new preparation flow, know the capabilities of the visual recipe experience."
       },
       {
-        "heading": "Write and Review Security Rules",
         "body": "Practice owner-based and hierarchy-based access examples. Be able to explain when an explicit predicate is needed and when inherited sharing may fit."
       },
       {
-        "heading": "Assess the Model Before Deployment",
         "body": "Use appropriate metrics for the prediction type, check for leakage, and assess bias across relevant groups before publishing a model."
       },
       {
-        "heading": "Know the Binding Types",
         "body": "Selection bindings use a user’s selection; results bindings use query results. Build a small example of each to learn how one widget can affect another."
       },
       {
-        "heading": "Map and Use Predictions",
         "body": "When deploying a prediction, map the model variables to fields on the Salesforce object and decide whether users, bulk processing, or Flow will consume the score."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials after CRM Analytics and Einstein Discovery",
     "intro": "Build on analytics skills with a Salesforce platform credential or a role-focused consultant certification.",
     "links": [
       {

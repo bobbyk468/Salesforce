@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the B2C Solution Architect exam for?",
     "personas": [
       {
         "label": "Hands-on practitioners",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the B2C Solution Architect Exam Hard?",
     "summary": "This exam page covers B2C solution design across commerce, customer engagement and service. Expect to reason about how the parts of a customer journey fit together.",
     "bullets": [
       "<strong>60 scored questions</strong> in 120 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Use the published objectives to build a study checklist. Practice tracing customer needs across commerce, marketing, service and order handling, then review why each design choice fits."
   },
   "examFormat": {
-    "heading": "B2C Solution Architect Exam Format Explained",
     "intro": "The B2C Solution Architect exam is a timed Salesforce credential exam. Use the format below to plan pacing and practice-test strategy.",
     "scenarioPercent": "Scenarios describe a retailer’s goal and ask which design best supports the customer journey, operations or non-functional needs.",
     "bestWayToPass": [
@@ -57,54 +54,42 @@
     ]
   },
   "keyConcepts": {
-    "h2": "B2C Solution Architect: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "B2C Solution Design",
         "body": "Start with the customer journey and business goals. Map each step to the Salesforce product or service that supports it, and document the boundaries between systems."
       },
       {
-        "heading": "Multi-Cloud Data Flow",
         "body": "Decide which system owns each customer or order record and how updates move between products. Keep identity matching, consent and error handling in the design."
       },
       {
-        "heading": "Customer Identity",
         "body": "Shoppers may browse anonymously before creating an account. Plan how the solution recognizes a returning customer, handles duplicate profiles and respects consent."
       },
       {
-        "heading": "Orders and Fulfillment",
         "body": "Commerce captures the purchase. Order-management and fulfillment processes handle what happens next, such as routing, delivery, returns and status updates."
       },
       {
-        "heading": "Scale and Resilience",
         "body": "Plan for busy shopping periods, response time, recovery and safe releases. Choose caching and scaling approaches that fit the actual traffic and service requirements."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce B2C Solution Architect Exam",
     "intro": "Map each requirement to the customer journey and the Salesforce products that support it.",
     "blocks": [
       {
-        "heading": "Follow the customer journey",
         "body": "Identify what the shopper is doing, which system owns the step and what information the next step needs."
       },
       {
-        "heading": "Check identity and data ownership",
         "body": "Look for duplicate profiles, consent rules and unclear ownership between connected clouds."
       },
       {
-        "heading": "Design for order completion",
         "body": "Follow the order through fulfillment and customer support, including failure and return paths."
       },
       {
-        "heading": "Use constraints to compare options",
         "body": "Choose a design that meets the stated scale, availability, mobile and release needs without adding unrelated components."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Architect Certifications",
     "intro": "After this architect certification, progress toward CTA or other architect domains:",
     "links": [
       {

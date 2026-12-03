@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Strategy Designer exam?",
     "personas": [
       {
         "label": "UX and service design practitioners",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Strategy Designer exam?",
     "summary": "This is a mid-level exam about design practice rather than Salesforce features. It checks how you learn about users, define the real problem, guide workshops, and connect design choices to business outcomes. Admins and developers may find the research methods less familiar.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Hands-on discovery and research experience helps. Because the pass threshold is higher than many exams, target at least 80% on practice sets before booking."
   },
   "examFormat": {
-    "heading": "What to expect on the Strategy Designer exam",
     "intro": "You may sit the proctored exam online or at a test centre. The questions commonly cover these situations:",
     "scenarioPercent": "Many items place you in a project situation: a vague request, stakeholders who disagree, or research that challenges the original brief. You must choose the designer’s next move.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Strategy Designer exam concepts to know",
     "blocks": [
       {
-        "heading": "Start with people and evidence",
         "body": "Human-centred design begins with the people who will use the solution. Learn their goals, tasks, and frustrations before proposing features. Interviews and contextual observation can explain why people behave a certain way; surveys and usage data can show how common a pattern is. Set a research objective, recruit people who represent the users, and use neutral questions."
       },
       {
-        "heading": "Turn findings into a service picture",
         "body": "Synthesis helps the team find meaning in research. Affinity maps cluster observations into themes; personas describe user needs; journey maps show steps, feelings, and pain points. A service blueprint adds the staff, systems, and processes that support each step. Together, these tools reveal the wider experience beyond a single screen."
       },
       {
-        "heading": "Show the business value",
         "body": "A design proposal should support a business goal, such as resolving cases faster or improving conversion, with an agreed way to measure success. Identify stakeholders and what matters to them. Compare value with effort to decide what to address first. An experience vision gives the team a common direction and explains why it matters."
       },
       {
-        "heading": "Explore and deliver in agile",
         "body": "Design is part of agile delivery. A design sprint takes a team from a defined problem to a tested prototype in a short period. In dual-track agile, discovery explores and tests ideas while delivery builds work that has been validated. Prototypes may be sketches or clickable models; early user feedback is cheaper to act on than feedback after software is built."
       },
       {
-        "heading": "Design with care and inclusion",
         "body": "Consider who could be excluded or harmed by a design. Include people with different needs and abilities, and follow accessibility standards. Explain how you collect and use data, and avoid research bias such as speaking only with easy-to-reach users. For AI features, plan for transparency, trust, human oversight, and errors."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "Ways to prepare for the Strategy Designer exam",
     "intro": "When a question asks what to do next, look for the step that improves understanding of the problem before the team commits to a solution.",
     "blocks": [
       {
-        "heading": "Use the design thinking cycle",
         "body": "Understand, define, ideate, prototype, and test. The process can loop back; new evidence may call for more research."
       },
       {
-        "heading": "Match the method to the question",
         "body": "Use interviews and observation to learn why. Use surveys and analytics to measure how many. Select the method that fits the information needed."
       },
       {
-        "heading": "Map the whole journey",
         "body": "Show user steps, emotions, and pain points. Add a service blueprint to reveal the people and systems supporting each step."
       },
       {
-        "heading": "Frame an open problem",
         "body": "Write a problem statement grounded in findings, then ask How Might We questions that invite ideas without prescribing a fix."
       },
       {
-        "heading": "Make workshops inclusive",
         "body": "Set a clear goal and activities, make room for every participant, then close with decisions and owners for next steps."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials for designers",
     "intro": "Build on your strategy design knowledge with these related Salesforce credentials:",
     "links": [
       {

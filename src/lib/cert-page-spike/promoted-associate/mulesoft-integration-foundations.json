@@ -16,7 +16,6 @@
     }
   ],
   "whoIsThisFor": {
-    "heading": "Who should take the MuleSoft Integration Foundations exam?",
     "personas": [
       {
         "label": "New MuleSoft team members",
@@ -33,7 +32,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the MuleSoft Integration Foundations exam?",
     "summary": "This entry-level exam focuses on integration concepts and terminology rather than building a complete Mule application. Learn what each part of Anypoint Platform does and how APIs can be organized for reuse.",
     "bullets": [
       "<strong>40 scored questions</strong> in 70 minutes, plus up to five unscored questions that do not count.",
@@ -44,7 +42,6 @@
     "passRateGuidance": "Complete the MuleSoft Integration Foundations Trailhead learning and explain API-led connectivity in your own words. Aim for at least 80% on practice questions and review any terms you cannot define clearly."
   },
   "examFormat": {
-    "heading": "MuleSoft Integration Foundations exam format",
     "intro": "The exam is proctored online or at a test center. It tests basic integration concepts and Anypoint Platform tools.",
     "scenarioPercent": "Some questions describe an integration requirement and ask which API-led layer or Anypoint tool would fit.",
     "bestWayToPass": [
@@ -75,58 +72,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "MuleSoft Integration Foundations: core concepts",
     "blocks": [
       {
-        "heading": "API-Led Connectivity and Anypoint Platform",
         "body": "API-led connectivity organizes integrations into reusable layers. A System API provides controlled access to a system of record. A Process API combines data or applies business rules. An Experience API presents data for a particular user experience or channel. Reuse means teams can build new solutions on existing APIs instead of creating a separate point-to-point connection each time. Anypoint Studio is used to build Mule applications, Exchange catalogs reusable assets, API Manager manages API policies, and Runtime Manager deploys and monitors applications."
       },
       {
-        "heading": "Mule Applications, Flows, and Messages",
         "body": "A Mule application contains flows that process messages. A source starts a flow, for example an HTTP listener or a scheduler. Processors then transform or route the message and may call connectors to reach other systems. A Mule event includes a payload and attributes. The payload holds the message content; attributes hold contextual information such as HTTP headers. Variables can hold additional values during processing."
       },
       {
-        "heading": "DataWeave and Connectors",
         "body": "DataWeave is MuleSoft’s language for transforming and mapping data between formats and structures. Connectors provide configured operations for specific systems and services. Teams can discover reusable connectors and other assets in Exchange. Use a connector to communicate with a supported system; use DataWeave to shape the data being exchanged."
       },
       {
-        "heading": "API Management and Deployment",
         "body": "API Manager applies policies and manages API access, such as requiring client credentials or setting usage limits. Runtime Manager deploys and monitors Mule applications. Applications can run in MuleSoft-managed cloud environments or in customer-managed infrastructure, depending on the deployment architecture. Runtime Fabric is an option for running Mule applications on customer-managed infrastructure while managing them through Anypoint Platform."
       },
       {
-        "heading": "Integration Patterns and Reuse",
         "body": "Point-to-point integrations connect systems directly and can become difficult to maintain as the number of systems and connections grows. Hub-and-spoke and ESB approaches centralize some integration functions. API-led connectivity organizes reusable APIs in layers so teams can expose system capabilities, compose processes, and serve different consumers. Choose a pattern based on reuse, governance, and the organization’s operating needs."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the MuleSoft Integration Foundations exam",
     "intro": "Most questions ask what a platform component or integration pattern is used for. Identify the task, then select the API layer or tool that owns it.",
     "blocks": [
       {
-        "heading": "Compare Integration Patterns",
         "body": "Review point-to-point, hub and spoke, ESB, and API-led connectivity. Understand why direct connections become harder to maintain as systems are added."
       },
       {
-        "heading": "Know Each Anypoint Tool",
         "body": "Studio is for building, Exchange for discovering and sharing assets, API Manager for policies, and Runtime Manager for deployment and monitoring."
       },
       {
-        "heading": "Review API Basics",
         "body": "Understand what an API exposes, the broad difference between REST and SOAP, and how an API specification describes an interface."
       },
       {
-        "heading": "Recognize DataWeave",
         "body": "DataWeave transforms and maps data between structures and formats. Practice recognizing when data must be reshaped before it reaches a destination."
       },
       {
-        "heading": "Use Connectors and Exchange",
         "body": "Connectors provide operations for particular systems. Exchange helps teams discover and reuse connectors, APIs, and other assets."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials after MuleSoft Integration Foundations",
     "intro": "Build on integration fundamentals with a role-focused MuleSoft developer or architect credential.",
     "links": [
       {

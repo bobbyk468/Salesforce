@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Platform Data Architect exam?",
     "personas": [
       {
         "label": "Data engineers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Platform Data Architect exam?",
     "summary": "The exam spans data modeling, master data management, Salesforce data management, governance, large data volumes, and migration. Preparation means learning the published objectives and explaining the trade-offs among design choices.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice explaining when a custom index, skinny table, or archive strategy fits. Also plan a parent-to-child migration and choose an MDM approach for records with conflicting values."
   },
   "examFormat": {
-    "heading": "Platform Data Architect exam format",
     "intro": "The exam is proctored online or in person. Use the published objectives to guide preparation across all six domains.",
     "scenarioPercent": "Questions ask you to choose an architecture for a data model, migration, governance, or performance requirement. Be ready to compare options and explain the trade-offs.",
     "bestWayToPass": [
@@ -59,58 +56,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Platform Data Architect: core concepts",
     "blocks": [
       {
-        "heading": "Data Models, Relationships, and Big Objects",
         "body": "Choose standard or custom objects, external objects, and Big Objects based on the data and access pattern. Relationship types affect how records relate and how users access them. Big Objects support high-volume historical data, and queries are constrained by the configured index fields. Platform Events provide a schema-defined way to publish event messages. Evaluate each choice against the workload and published platform limits."
       },
       {
-        "heading": "Master Data Management and Duplicate Control",
         "body": "Master data management defines how systems identify important entities, resolve duplicates, and maintain trusted values. A golden record can be assembled using survivorship rules that select values by source trust or recency. Salesforce Matching Rules find records that may be duplicates; Duplicate Rules control what happens when a match is found. External IDs can support upserts and cross-system references. Design for traceability so teams can understand where values came from."
       },
       {
-        "heading": "Migration and Integration",
         "body": "Choose a migration method based on data volume, transformation needs, latency, and operations. Bulk API 2.0 supports asynchronous processing of large data loads and manages batches. External IDs support upsert and relationships across systems. Load parent records before dependent children when relationships require them. Plan validation, error handling, retries, and rollback or recovery before the migration begins."
       },
       {
-        "heading": "Data Quality and Governance",
         "body": "Governance sets expectations for data ownership, quality, privacy, classification, and protection. Validation Rules can reject values that fail business checks. Matching and Duplicate Rules help manage duplicate records, while field history features can support audit needs when configured. Select the controls that meet the organization’s policies and make ongoing stewardship part of the design."
       },
       {
-        "heading": "Large Data Volumes and Performance",
         "body": "At large scale, query selectivity, indexing, data growth, and archive strategy all affect performance. The query optimizer decides whether an available index is useful for a particular query. Custom indexes can support selective filters; skinny tables address certain query performance needs. Big Objects and external data options can support some historical or high-volume use cases. Follow current Salesforce guidance for the specific workload rather than assuming one tool fits every query."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Platform Data Architect exam",
     "intro": "Start with the requirement and constraints: record relationships, data volume, latency, ownership, privacy, and recovery. Use them to narrow the architecture choices.",
     "blocks": [
       {
-        "heading": "Select the Relationship Type",
         "body": "Compare lookup, master-detail, self-referential, and external relationships. Consider required parentage, roll-up needs, deletion behavior, and access implications."
       },
       {
-        "heading": "Design for Growth",
         "body": "Review query selectivity, indexes, skinny tables, Big Objects, and archiving. Choose based on the access pattern and platform limits."
       },
       {
-        "heading": "Build Data Quality Controls",
         "body": "Use matching and duplicate controls to detect and handle repeats. Combine validation and stewardship processes with governance requirements."
       },
       {
-        "heading": "Plan the Migration",
         "body": "Use external IDs where needed, load parent records before dependent children, and select an API that matches volume and latency. Include validation, error handling, and recovery."
       },
       {
-        "heading": "Resolve Master Data",
         "body": "Compare registry, consolidation, and coexistence patterns. Define how a golden record is chosen, how conflicting attributes are resolved, and how source history is retained."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials for Platform Data Architects",
     "intro": "Continue with a Salesforce architecture credential or a role-focused data and integration specialization.",
     "links": [
       {

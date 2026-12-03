@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the B2B Commerce Administrator AP exam?",
     "personas": [
       {
         "label": "Salesforce admins managing B2B storefronts",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the B2B Commerce Administrator AP exam hard?",
     "summary": "The exam covers practical admin tasks, but the passing score is high. Learn the setup steps well so you can apply them to real situations.",
     "bullets": [
       "<strong>60 scored questions</strong> in 90 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Build a store in a trial or sandbox org before the exam. Aim for at least 85% on practice tests before booking, since the passing score is high."
   },
   "examFormat": {
-    "heading": "B2B Commerce Administrator AP exam format",
     "intro": "Accredited Professional exams are taken online. Here is what to expect:",
     "scenarioPercent": "Many questions describe an admin problem, such as a buyer who cannot see a product or a price that looks wrong. Choose what to set up or fix.",
     "bestWayToPass": [
@@ -57,58 +54,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "B2B Commerce Admin AP: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Store Setup & Storefront Configuration",
         "body": "A B2B store is created in the Commerce app and runs on an Experience Cloud site. Use Experience Builder to design the site. Store settings include currency, language, buyer access, and checkout. Link the store to its catalogs and buyer groups. You can let guests browse products before logging in, but a buyer account is still needed to place an order. Test changes in a sandbox or test store first."
       },
       {
-        "heading": "Product Catalog & Pricing",
         "body": "Products are organized in a **catalog** and **categories**. A product can be simple or have variations, such as size and color. Set up a variation parent and variation attributes so buyers can select an option. Prices come from **price books** assigned to buyer groups. If a buyer cannot see a price, check the price book linked to their group. After you change products, categories, or searchable fields, **rebuild the search index** so the store shows the changes."
       },
       {
-        "heading": "Buyer Account & Contact Management",
         "body": "A business customer is an Account enabled as a **buyer account**. Its Contacts can be set up as **buyer users**, who are external users that sign in to the store. Add buyer accounts to **buyer groups**. Groups link to **entitlement policies**, which control which products buyers can see and buy, and to price books, which set prices. To change access for many customers, update the buyer group rather than each account."
       },
       {
-        "heading": "Order Management & Checkout",
         "body": "Checkout takes a buyer from cart to order. It can check inventory, calculate price, shipping, and tax, and take payment. These steps may connect to outside systems. After an order is placed, it is stored as an Order in Salesforce. With Salesforce Order Management, an **Order Summary** tracks fulfillment, changes, and returns. Buyers can reorder from their order history. Admins can also set approval steps or purchase limits."
       },
       {
-        "heading": "Integration with Salesforce CRM",
         "body": "The store runs in Salesforce, so sales and service teams can use the same Accounts, Contacts, Orders, and Cases. Reps can see what customers ordered online, and service agents can handle order questions in Cases. Reports and dashboards can include online orders. An ERP system may provide prices, stock levels, and order status through an integration."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to pass the B2B Commerce Administrator AP exam",
     "intro": "Many questions ask why a buyer cannot see or buy something, or how to set up a change for many buyers. Follow the steps from the buyer to the product.",
     "blocks": [
       {
-        "heading": "Store Setup & Configuration",
         "body": "A store runs on an Experience Cloud site. Currency, language, and guest browsing are set for each store."
       },
       {
-        "heading": "Product Catalog Management",
         "body": "Products go in catalogs and categories. Rebuild the search index after changes so buyers see updated information."
       },
       {
-        "heading": "Buyer Groups & Entitlements",
         "body": "If a buyer cannot see a product, check the entitlement policy on their buyer group. If they cannot see a price, check the group’s price book."
       },
       {
-        "heading": "Cart & Checkout Configuration",
         "body": "Checkout may check inventory, price, shipping, tax, and payment. Each step may connect to another system."
       },
       {
-        "heading": "Order Management Integration",
         "body": "Placed orders become Salesforce Orders. With Order Management, Order Summaries track fulfillment and returns."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "Good next steps after B2B Commerce Admin:",
     "links": [
       {

@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Marketing Cloud Consultant exam?",
     "personas": [
       {
         "label": "Marketing Cloud implementers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Marketing Cloud Consultant exam?",
     "summary": "This exam tests solution design across Journey Builder, Automation Studio, Contact Builder, and CRM integration. It requires technical knowledge and the ability to turn business needs into a scalable Marketing Cloud design.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Hands-on experience with end-to-end Marketing Cloud implementations helps. Aim for at least 80% on practice tests before booking."
   },
   "examFormat": {
-    "heading": "Marketing Cloud Consultant exam format",
     "intro": "The proctored exam is available online or at a test centre. Many questions give a business need and ask for a solution.",
     "scenarioPercent": "Scenarios may ask which Marketing Cloud tool, data model, or integration approach best meets a requirement.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Marketing Cloud Consultant: concepts to review",
     "blocks": [
       {
-        "heading": "Discovery and solution design",
         "body": "Gather business and marketing needs, then translate them into a technical design. Identify the audience, segmentation and personalization requirements, reporting needs, and expected scale. Choose suitable Marketing Cloud products and Business Unit structure. Plan for maintainability as the account grows."
       },
       {
-        "heading": "Data model and subscriber information",
         "body": "Contact Builder connects data extensions to contact records and supports a unified contact view. Understand the differences between lists and data extensions and why data extensions are common for flexible models. Use a consistent Subscriber Key to identify a person. Basic SQL is useful for queries in Automation Studio."
       },
       {
-        "heading": "Journey Builder and Automation Studio",
         "body": "Journey Builder manages contact-level paths that can react to behavior over time. Automation Studio handles scheduled or event-driven batch work such as imports, SQL queries, and extracts. Questions often ask which tool fits a campaign or data task. The tools can be combined in a solution."
       },
       {
-        "heading": "Marketing Cloud Connect",
         "body": "Marketing Cloud Connect links Marketing Cloud Engagement with Sales or Service Cloud. Review setup, synchronized records, and ways to use CRM data for segmentation and personalization. Know how to investigate common synchronization issues and how Salesforce-triggered messaging fits."
       },
       {
-        "heading": "Personalization with AMPscript and dynamic content",
         "body": "Personalize content with strings, Dynamic Content blocks, and AMPscript. Functions such as `LookupRows()` can retrieve matching data from data extensions. Select a method that fits the data and content requirement, and plan a sensible default when personalization data is missing."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Marketing Cloud Consultant exam",
     "intro": "The exam tests solution design and implementation planning. Practise discovery, data modeling, CRM integration, and compliance decisions.",
     "blocks": [
       {
-        "heading": "Discover the requirements",
         "body": "Clarify campaign types, audience segments, personalization, reporting, and data needs. Map each requirement to a platform capability and note any gaps."
       },
       {
-        "heading": "Design a reusable data model",
         "body": "Plan data extensions, relationships, and keys for segmentation. Decide when Contact Builder relationships are needed."
       },
       {
-        "heading": "Plan the CRM connection",
         "body": "Understand synchronized data extensions, Salesforce-triggered sends, Journey Builder CRM activities, and connected-app configuration."
       },
       {
-        "heading": "Coordinate channels",
         "body": "Plan how email, SMS, push, and advertising work together in a journey while respecting preferences and consent."
       },
       {
-        "heading": "Include governance and compliance",
         "body": "Plan consent, preference centers, unsubscribe handling, and retention to support applicable privacy and anti-spam requirements."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Marketing Certifications",
     "intro": "After this marketing certification, consider these related credentials:",
     "links": [
       {

@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Manufacturing Cloud Accredited Professional exam?",
     "personas": [
       {
         "label": "Manufacturing implementation consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Manufacturing Cloud AP exam?",
     "summary": "The exam covers manufacturing sales operations, including sales agreements, account-based forecasting, rebates, partner management, and ERP integration. Candidates new to manufacturing demand planning may need time to learn these concepts and how they connect.",
     "bullets": [
       "<strong>50 scored questions</strong> in 75 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice explaining how a sales agreement supports an account forecast and how actuals are populated. Review partner sales processes and common ERP data flows. Use the current exam guide to confirm exam requirements before booking."
   },
   "examFormat": {
-    "heading": "Manufacturing Cloud Accredited Professional exam format",
     "intro": "The exam is proctored online or in person. Questions cover manufacturing sales and partner processes.",
     "scenarioPercent": "Some questions describe distributor commitments, account forecasts, rebate programs, or ERP integrations and ask how Manufacturing Cloud should support the process.",
     "bestWayToPass": [
@@ -57,58 +54,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Manufacturing Cloud AP: core concepts",
     "blocks": [
       {
-        "heading": "Sales Agreements and Account Forecasts",
         "body": "A sales agreement records a manufacturer’s negotiated commitments with a distributor or dealer over a defined term. Agreement terms can describe product-level planned quantities and prices for forecast periods. Actual order data can be compared with the planned values to show attainment. Account-based forecasts combine agreement information with other demand signals such as open opportunities and run rate business. Forecast adjustments let authorized users account for changes that are not reflected in the underlying data. Understand how orders link to agreements and how forecast periods roll up."
       },
       {
-        "heading": "Run Rate Business and Demand Planning",
         "body": "Run rate business represents recurring purchases from customers without a formal sales agreement. Historical ordering patterns can help estimate future demand. A combined forecast may include agreement commitments, run rate demand, and other sales inputs. Forecast collaboration helps sales, supply chain, and finance stakeholders review assumptions and adjust plans. Know the difference between contracted agreement demand and recurring demand inferred from customer behavior."
       },
       {
-        "heading": "Partner Visits and Field Execution",
         "body": "Manufacturers may use partner visit processes to support dealer and distributor relationships. Visit plans can organize schedules and objectives. During a visit, a representative may review agreement attainment, discuss planned orders, capture inventory observations, or record competitive information. Action plans can provide repeatable checklists, and assessments can capture structured responses. Confirm how the selected product and licenses support mobile or offline work before designing the process."
       },
       {
-        "heading": "Rebates, Incentives, and Pricing",
         "body": "Rebate programs define the conditions under which a dealer or distributor earns an incentive. Tiers can set different payout rates at different volume thresholds. Accruals estimate the expected liability as eligible sales occur, while the final payout settles the amount due for the program period. Sales agreement prices may reflect negotiated terms. Keep rebate calculations, agreement pricing, and general price book records distinct when assessing a scenario."
       },
       {
-        "heading": "ERP and Supply Chain Integration",
         "body": "ERP systems may own order, inventory, and financial data that Manufacturing Cloud needs for agreement attainment or planning. Define the source of truth for each field and how data moves between systems. Product pricing may also need synchronization. Integration design should account for transformation, volume, timing, errors, and temporary outages. Middleware such as MuleSoft may be used, but the integration approach should be selected for the customer’s architecture and requirements."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Manufacturing Cloud AP exam",
     "intro": "For each scenario, identify whether it concerns a sales commitment, forecast, incentive, partner activity, or ERP data flow. Then determine which records or process support that need.",
     "blocks": [
       {
-        "heading": "Follow Agreement Terms and Actuals",
         "body": "Know how planned product quantities and prices are recorded and how actual order data is compared with those commitments over time."
       },
       {
-        "heading": "Build an Account Forecast",
         "body": "Understand forecast periods, agreement demand, run rate demand, adjustments, and rollups. Check how the forecast will be used by sales and operations."
       },
       {
-        "heading": "Review Rebate Programs",
         "body": "Know how eligibility and tier thresholds affect accruals and payouts. Distinguish an incentive from a change to product list price."
       },
       {
-        "heading": "Support Dealer and Distributor Work",
         "body": "Connect partner visits and account planning to the information representatives need, such as attainment, upcoming orders, and structured assessment results."
       },
       {
-        "heading": "Plan ERP Data Exchange",
         "body": "Define which system owns orders, inventory, and pricing, then specify data direction, transformation, refresh timing, and recovery behavior."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials after Manufacturing Cloud AP",
     "intro": "Build on manufacturing implementation work with a Salesforce consultant or integration credential.",
     "links": [
       {

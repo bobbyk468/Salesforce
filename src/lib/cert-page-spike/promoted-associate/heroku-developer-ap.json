@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Heroku Developer Accredited Professional exam for?",
     "personas": [
       {
         "label": "Heroku developers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Heroku Developer Accredited Professional Exam Hard?",
     "summary": "The exam covers building and operating Heroku apps, including dynos, Procfiles, config vars, add-ons, background work, logging and Heroku Connect.",
     "bullets": [
       "<strong>60 scored questions</strong> in 90 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Before the exam, deploy a small app with a database, worker, and Heroku Connect. Use practice tests to identify topics that need another review."
   },
   "examFormat": {
-    "heading": "Heroku Developer Accredited Professional Exam Format Explained",
     "intro": "Accredited Professional exams are taken online. Check the current exam guide for the latest format and requirements.",
     "scenarioPercent": "Scenarios describe a developer task such as running a migration, handling long work or diagnosing a deploy. Choose the Heroku feature that addresses that task.",
     "bestWayToPass": [
@@ -59,58 +56,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Heroku Developer AP: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Buildpacks, Runtime & Procfile",
         "body": "A buildpack turns supported source code into a slug; container deployments use an image instead. A Procfile can define process types such as web, worker and release. The web process must listen on the port provided in the PORT environment variable. A release command runs before the new release’s dynos start, and a failure prevents that release from being activated."
       },
       {
-        "heading": "Config Vars, Add-ons & Environment Management",
         "body": "Config vars hold environment-specific settings and secrets. Updating one restarts the app with the new value. Add-ons provide managed services, such as a database or logging, and may supply their own config vars. Separate staging and production apps in a pipeline so each can have its own settings and services."
       },
       {
-        "heading": "Heroku Connect & Salesforce Integration",
         "body": "Heroku Connect maps Salesforce objects and fields to Heroku Postgres tables. A read-only mapping sends Salesforce changes to Postgres; a read-write mapping can also send changes back. Synchronization can be delayed. An app can use the Salesforce REST API with OAuth when it needs a direct request instead."
       },
       {
-        "heading": "Async Jobs, Workers & Message Queues",
         "body": "Move slow work out of a web request and into a worker dyno. The web process can place a job on a queue for the worker to process. Heroku Scheduler can start one-off dynos for scheduled jobs, and Apache Kafka on Heroku can support event streams. Make jobs safe to retry after interruptions."
       },
       {
-        "heading": "Monitoring, Logging & Performance",
         "body": "Heroku combines router, dyno, and add-on logs through Logplex. Inspect them with `heroku logs --tail` or send them to another service with a log drain. Learn common errors such as H10 and H12, then use metrics to investigate load and memory. You can scale by adding dynos or selecting a larger dyno type."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Heroku Developer Accredited Professional Exam",
     "intro": "Translate each developer task into the Heroku process type, add-on or integration feature that handles it.",
     "blocks": [
       {
-        "heading": "Define each process clearly",
         "body": "Use web for HTTP, worker for background work and release for pre-deploy tasks."
       },
       {
-        "heading": "Configure each environment",
         "body": "Use config vars for settings and secrets. Add-ons can provide values such as DATABASE_URL."
       },
       {
-        "heading": "Choose the right Salesforce connection",
         "body": "Heroku Connect syncs mapped records with Postgres; use an API when the app needs a direct operation."
       },
       {
-        "heading": "Design jobs for restarts",
         "body": "A worker job should be safe to retry and should avoid duplicate effects."
       },
       {
-        "heading": "Follow logs to the source",
         "body": "Use app logs and log drains to investigate errors such as memory warnings or request timeouts."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "Good next steps after Heroku Developer:",
     "links": [
       {

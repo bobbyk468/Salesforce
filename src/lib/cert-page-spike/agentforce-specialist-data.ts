@@ -8,6 +8,7 @@ import type {
   WhoIsThisFor,
 } from './types'
 import bodyJson from './agentforce-specialist-body.json'
+import { withCertHeadings } from '@/lib/cert-headings'
 
 export const AGENTFORCE_SPECIALIST_SLUG = 'agentforce-specialist' as const
 
@@ -32,4 +33,4 @@ type AgentforceSpecialistContent = {
   sampleQuestions: SpikeSampleQuestion[]
 }
 
-export const agentforceSpecialistContent = bodyJson as AgentforceSpecialistContent
+export const agentforceSpecialistContent = withCertHeadings(AGENTFORCE_SPECIALIST_SLUG, bodyJson) as unknown as AgentforceSpecialistContent

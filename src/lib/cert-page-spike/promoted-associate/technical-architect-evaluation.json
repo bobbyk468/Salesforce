@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should consider the Technical Architect Evaluation?",
     "personas": [
       {
         "label": "CTA candidates ready for the first stage",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Technical Architect Evaluation?",
     "summary": "This is the first part of the CTA assessment, not a standard multiple-choice exam. You review a scenario, develop an architecture, and discuss it with a Salesforce evaluator. The assessment checks readiness before you commit to the larger review-board fee.",
     "bullets": [
       "<strong>No multiple-choice paper.</strong> You explain a solution to a scenario and defend your design.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "You are ready when you can read a scenario, produce a sound design within the available time, and explain your decisions without notes. If you have not practised defending a design aloud, do so before booking."
   },
   "examFormat": {
-    "heading": "Technical Architect Evaluation format",
     "intro": "This is a scenario discussion with an evaluator, not a written question paper. Prepare for the following:",
     "scenarioPercent": "60 minutes to prepare, 30 minutes to present, 30 minutes for questions, and 15 minutes for feedback.",
     "bestWayToPass": [
@@ -59,58 +56,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Technical Architect Evaluation: concepts to prepare",
     "blocks": [
       {
-        "heading": "Purpose of the evaluation",
         "body": "The evaluation is a smaller readiness stage before the full review board. It uses a hypothetical company, its goals, systems, and constraints, and one evaluator rather than a panel. Passing lets you book the board. Take it seriously: the ability to understand requirements and defend architecture decisions is tested again at the board."
       },
       {
-        "heading": "Read the scenario closely",
         "body": "Separate requirements and constraints—such as residency rules, existing systems, or budget—from background details. A common mistake is designing for an expected problem rather than the one described. List each requirement and check it against your design before presenting so you can show how it is covered."
       },
       {
-        "heading": "Build a complete design",
         "body": "A strong design covers the data model, record access, integrations, release approach, and required licences. Prefer standard platform features when they fit. If you choose custom work, explain what requirement makes it necessary. Keep the solution proportionate: extra products or components create cost and questions that need a reason."
       },
       {
-        "heading": "Explain and defend decisions",
         "body": "For each major choice, identify the requirement it meets, another option you considered, and the trade-off you accepted. Acknowledge limitations and respond to challenges with evidence. Adjust when an objection is sound, while explaining your reasoning when you retain a choice. Neither reflexively giving in nor refusing to reconsider shows good judgement."
       },
       {
-        "heading": "Prepare with complete practice scenarios",
         "body": "Practise with full scenarios rather than reviewing topics in isolation. Set a timer, create a complete design, and present it to someone who will ask you to explain your choices. Use a consistent outline, record yourself, and notice where you avoid making a clear decision. Rehearse reading, designing, and defending several times before booking."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Technical Architect Evaluation",
     "intro": "A clear and accurate design matters more than adding complexity. Solve the scenario as written and explain your reasoning.",
     "blocks": [
       {
-        "heading": "Show requirement coverage",
         "body": "List the stated requirements and connect each one to part of the design. This prevents avoidable gaps."
       },
       {
-        "heading": "State assumptions",
         "body": "When a detail is unclear, say what assumption you are using and continue. Make assumptions visible."
       },
       {
-        "heading": "Draw for clarity",
         "body": "Use a readable diagram that you can explain. Label integrations and data flows."
       },
       {
-        "heading": "Explain each major choice",
         "body": "Cover the need, your decision, the alternative, and the trade-off for each significant design choice."
       },
       {
-        "heading": "Rehearse with a timer",
         "body": "Practise producing and explaining a complete design within the time allowed."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Architect Certifications",
     "intro": "Where this sits in the CTA path:",
     "links": [
       {

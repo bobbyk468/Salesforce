@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Consumer Goods Cloud Accredited Professional exam?",
     "personas": [
       {
         "label": "Consumer goods implementation consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How difficult is the Consumer Goods Cloud AP exam?",
     "summary": "The exam focuses on field work for consumer goods companies, including visit planning, store execution, direct store delivery, and performance reporting. Candidates new to retail operations may need time to learn the terms and how the activities connect.",
     "bullets": [
       "<strong>33 scored questions</strong> in 60 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice tracing a store visit from planning through data capture and follow-up. Aim to score at least 75% on practice sets and explain why each step or feature fits the workflow. Hands-on work with Consumer Goods Cloud is useful preparation."
   },
   "examFormat": {
-    "heading": "Consumer Goods Cloud Accredited Professional exam format",
     "intro": "The exam is proctored online or at a test center. Questions ask how Consumer Goods Cloud supports retail field work.",
     "scenarioPercent": "Some questions describe a task such as scheduling a store call, checking shelf compliance, or capturing a delivery order. Identify the record, rule, or workflow that supports that task.",
     "bestWayToPass": [
@@ -57,58 +54,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Consumer Goods Cloud AP: concepts to review",
     "blocks": [
       {
-        "heading": "Visit Planning and Routes",
         "body": "Visit plans organize which outlets representatives should call on, how often they should visit, and what they should do there. Route tools help arrange those calls into a workable sequence. Visit templates can provide a consistent set of activities for a type of store. The exam may ask how a plan is assigned to a field team or how priorities affect scheduling."
       },
       {
-        "heading": "Store Visits and Retail Checks",
         "body": "During a visit, a representative can complete assigned activities, answer survey questions, record product availability, and attach photos. These records give managers evidence of what happened in the store. Image recognition can help interpret shelf photos where it is configured. Learn how visit tasks and assessments capture information that can be reviewed later."
       },
       {
-        "heading": "Direct Store Delivery and Inventory",
         "body": "In direct store delivery, a field representative may take an order and fulfill it from a delivery vehicle. The process can include building a cart, confirming the order, preparing an invoice, taking payment, and updating stock. Prices and promotions affect the order, while inventory records help track what remains in the vehicle. Be able to follow the process from order capture to completion."
       },
       {
-        "heading": "Retail Accounts and Assortments",
         "body": "Retail accounts represent individual outlets, chains, or distributors. Store attributes and account relationships help teams group outlets and plan appropriate activity. Assortments describe products intended for a store or group of stores, while planograms describe how products should be arranged on shelves. Understand how these records support account planning and store execution."
       },
       {
-        "heading": "Field Performance and Analytics",
         "body": "Reports help managers review call completion, product availability, shelf compliance, and promotional results. A useful measure should match the question being asked: completed visits show field activity, while sales lift compares results with a baseline. CRM Analytics can combine field data for broader analysis when configured. Know what each measure tells a manager and what it cannot prove by itself."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Consumer Goods Cloud AP exam",
     "intro": "When a question describes a store or field task, identify where it belongs: visit planning, in-store capture, order fulfillment, or reporting. Then select the record or feature that performs that job.",
     "blocks": [
       {
-        "heading": "Understand the Consumer Goods Records",
         "body": "Review how retail stores, accounts, products, visits, assessments, and planograms relate. Use the relationships to determine where a task or result should be recorded."
       },
       {
-        "heading": "Plan Calls by Outlet",
         "body": "Know how teams schedule visits based on store needs and frequency. A visit plan organizes intended calls; route planning helps sequence them for the representative."
       },
       {
-        "heading": "Capture Store Evidence",
         "body": "Understand how activities and surveys collect results during a visit. Shelf data and photos document execution, while reports summarize the captured information."
       },
       {
-        "heading": "Review Shelf Recognition Carefully",
         "body": "Image recognition can analyze shelf photos where the capability is configured. Distinguish the observed shelf from the planogram that describes the intended arrangement."
       },
       {
-        "heading": "Match Metrics to Questions",
         "body": "Use visit completion to assess whether planned calls occurred. Use availability and compliance measures to assess store conditions, and compare sales with a baseline to estimate promotional lift."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Certifications to consider after Consumer Goods Cloud AP",
     "intro": "After this credential, you may want to build broader Salesforce skills or specialize in a related role.",
     "links": [
       {

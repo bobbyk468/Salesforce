@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Communications Cloud Accredited Professional exam?",
     "personas": [
       {
         "label": "Telecom delivery teams",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Communications Cloud Accredited Professional exam?",
     "summary": "The exam covers telecom-specific catalog, quoting, and order processes. Learn how Communications Cloud handles products and offers, validates a customer’s cart, and fulfills service changes.",
     "bullets": [
       "<strong>55 scored questions</strong> in 90 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice creating an offer in the product catalog and following an order through decomposition and fulfillment. Aim for 75% or more on practice questions and explain why each tool fits the task."
   },
   "examFormat": {
-    "heading": "Communications Cloud Accredited Professional exam format",
     "intro": "Accredited Professional exams are taken online. Questions focus on common communications provider workflows.",
     "scenarioPercent": "Many questions describe a telecom task, such as packaging broadband with a router, pricing a service, or changing a customer’s existing plan. Choose the catalog feature, rule, or order capability that handles it.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Communications Cloud AP: core exam concepts",
     "blocks": [
       {
-        "heading": "Product Catalog & Offer Management",
         "body": "The **Enterprise Product Catalog (EPC)** stores the products and offers a provider sells. A **product** describes a service or device; its **attributes** capture choices such as speed or color. An **offer** is what a customer can buy and may combine several products into a **bundle**, such as broadband and TV. **Promotions** apply limited-time discounts, while **price lists** hold prices that may vary by market or channel. Reusable products let a change, such as replacing a router model, carry through to every offer that uses it."
       },
       {
-        "heading": "Industries CPQ for Telecom",
         "body": "**Industries CPQ** provides a cart where an agent or customer selects offers, chooses attributes, and sees the price. Rules keep choices valid. **Eligibility rules** decide whether a customer can buy an offer, perhaps based on service location. **Compatibility rules** prevent combinations that cannot work together, such as two broadband plans on one line. **Context rules** use customer or location information to change what appears. The cart can support agent workflows and **Digital Commerce** channels through APIs."
       },
       {
-        "heading": "Order Management & Orchestration",
         "body": "When a customer submits an order, **Industries Order Management** uses **decomposition** to break the commercial request into the technical work needed to deliver it. An **orchestration plan** runs the work in the required sequence. For example, the plan may reserve a phone number, ship a router, and then activate a line, while communicating with external systems. If a task fails, the plan can retry, wait, or alert an operator. The customer sees one order even when several back-office tasks are required."
       },
       {
-        "heading": "Contract & Subscription Lifecycle",
         "body": "After fulfillment, the customer’s services are recorded as **assets** on the account. Later service requests often use **MACD**: move, add, change, or disconnect. Upgrading a broadband speed changes an existing asset rather than starting an unrelated service. **Contracts** record terms such as commitment length and early termination fees, and may be renewed. Accurate assets give future service changes a reliable starting point."
       },
       {
-        "heading": "Partner Ecosystem & Channel Management",
         "body": "Communications providers may sell through retail shops, partners, and online channels. An Experience Cloud site can give partners sales tools that use the same catalog and cart as internal agents, with channel-specific prices or offers. **OmniStudio** supports many guided experiences: **OmniScripts** guide users through steps, **FlexCards** summarize customer information, **Integration Procedures** gather data from systems, and **Data Mappers** read, transform, and save records."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Communications Cloud AP exam",
     "intro": "For each telecom scenario, identify whether the task belongs to the catalog, quoting cart, order fulfillment, or service assets. Then choose the feature that owns that part of the workflow.",
     "blocks": [
       {
-        "heading": "Telecom Customer and Asset Data",
         "body": "Know how customer, billing, and service accounts can represent different parts of a relationship. Service assets show which products and services the customer currently has."
       },
       {
-        "heading": "Offer Rules in Industries CPQ",
         "body": "Use eligibility to decide whether a customer can buy an offer and compatibility to block combinations that do not work together. If an offer is missing, check eligibility and context."
       },
       {
-        "heading": "Order Decomposition and Fulfillment",
         "body": "Decomposition turns the customer’s commercial order into technical work. Orchestration plans run the fulfillment steps and handle failures."
       },
       {
-        "heading": "Agent Views with OmniStudio",
         "body": "FlexCards summarize services, bills, and open orders for an agent. Use OmniScripts for guided tasks and Integration Procedures for server-side calls across systems."
       },
       {
-        "heading": "OmniStudio Data Handling",
         "body": "Data Mappers read, transform, and save data for OmniStudio flows. Learn which data operation is needed at each point in a guided process."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "Good next steps after Communications Cloud:",
     "links": [
       {

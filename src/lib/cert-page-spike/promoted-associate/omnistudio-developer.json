@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the OmniStudio Developer exam for?",
     "personas": [
       {
         "label": "OmniStudio developers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the OmniStudio Developer Exam Hard?",
     "summary": "This exam tests how you build OmniStudio solutions and choose the right tool for each task. Know how data moves between OmniScripts, FlexCards, Data Mappers, and Integration Procedures.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Build an OmniScript that reads Salesforce data with a Data Mapper, calls an Integration Procedure, and saves a result. Practice until you can explain where each value comes from."
   },
   "examFormat": {
-    "heading": "OmniStudio Developer Exam Format Explained",
     "intro": "The exam is proctored online or at a test center. Many questions describe what a user needs to do or what data a system must read or save.",
     "scenarioPercent": "For each scenario, identify whether the task is a guided user flow, a compact data display, a data read or write, or server-side work. Then choose the OmniStudio tool that fits.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "OmniStudio Developer: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "The Four Main OmniStudio Tools",
         "body": "**OmniScript** guides a user through steps, collects information, and shows results. It can support tasks such as opening an account or changing a plan. **FlexCard** displays a compact summary of a record and can offer actions, such as opening an OmniScript. A **Data Mapper** (formerly DataRaptor) reads, transforms, or writes data. **Integration Procedure** runs server-side logic, calls other services, and combines results. Many exam questions ask which of these tools best fits a task."
       },
       {
-        "heading": "Data Mapper: Extract, Load, and Transform",
         "body": "A **Data Mapper Extract** reads Salesforce data and returns it in a format such as JSON. **Data Mapper Load** writes input data to Salesforce records. **Data Mapper Transform** changes data from one shape to another without reading or writing Salesforce records. **Turbo Extract** is a faster option for simpler reads from one Salesforce object and related records, but it has fewer configuration options. Use Data Mappers for reusable, declarative data work that admins can update without Apex."
       },
       {
-        "heading": "Integration Procedures and Performance",
         "body": "An **Integration Procedure** runs on the server and can combine several operations in one request. It can call Data Mappers, external services through HTTP actions, and Apex through Remote Actions. A **Chainable** procedure can continue work in another transaction when more processing is needed. **Parallel** elements can run independent calls at the same time. Use an Integration Procedure for server-side work rather than making an OmniScript call out repeatedly."
       },
       {
-        "heading": "OmniScript Structure and Custom Components",
         "body": "An OmniScript contains **steps** and **elements**. Input elements collect data, display elements show it, and action elements read or save data. **Conditional views** show or hide elements based on the user’s answers. The script stores information in JSON, and each element reads from or writes to named keys. When standard elements do not meet a need, a **custom Lightning Web Component** can be placed in the script and exchange data with it. OmniStudio components can also appear on Lightning pages or Experience Cloud sites."
       },
       {
-        "heading": "Debugging, Deployment, and Versions",
         "body": "OmniStudio components use **versions**. Activate the version users need; create a new version to make changes. Preview and the debug panel show the JSON at each step, which helps find missing or unexpected data. Teams can move components between orgs as datapacks and include them in a release process. Record IDs differ across orgs, so hard-coded IDs can cause a component to work in one environment but fail in another."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce OmniStudio Developer Exam",
     "intro": "Start by deciding whether the task happens on screen or on the server, and whether it reads, writes, or reshapes data. Then choose the OmniStudio tool built for that job.",
     "blocks": [
       {
-        "heading": "Design OmniScripts",
         "body": "Use OmniScripts for guided, multi-step user tasks. Show only relevant steps and keep heavy processing out of the script."
       },
       {
-        "heading": "Use Data Mappers",
         "body": "Extract reads data, Load writes data, Transform reshapes data, and Turbo Extract is a faster option for simple reads."
       },
       {
-        "heading": "Use Integration Procedures",
         "body": "Use them for server-side work that combines data or services. Run independent actions in parallel when appropriate."
       },
       {
-        "heading": "Build FlexCards",
         "body": "Use FlexCards to show a compact summary of data and provide actions, often as a starting point for an OmniScript."
       },
       {
-        "heading": "Add a Custom Lightning Web Component",
         "body": "Use a custom component when standard OmniStudio elements cannot meet the need. Pass data through the OmniScript JSON."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After Developer",
     "intro": "Good next steps after OmniStudio Developer:",
     "links": [
       {

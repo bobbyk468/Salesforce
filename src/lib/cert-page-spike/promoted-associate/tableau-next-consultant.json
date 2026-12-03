@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Tableau Next Consultant exam for?",
     "personas": [
       {
         "label": "Tableau Consultants moving to Next",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Tableau Next Consultant Exam Hard?",
     "summary": "The exam covers implementing Tableau Next analytics in Salesforce, including a governed semantic model and access controls. Review the platform’s approach alongside familiar Tableau tools.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice explaining the semantic model, AI-assisted analysis, access controls, and embedding. Compare these with a classic Tableau Desktop or Server setup."
   },
   "examFormat": {
-    "heading": "Tableau Next Consultant Exam Format Explained",
     "intro": "You can take the Tableau Next Consultant exam online or at a test center with a proctor. Its questions include multiple-choice and multiple-select formats.",
     "scenarioPercent": "Questions can ask how to model data, use AI-assisted analytics, govern access, or embed Tableau Next content in Salesforce.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Tableau Next Consultant: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Semantic Data Model Design",
         "body": "A governed semantic model gives teams shared definitions for metrics and dimensions. Review how Tableau Next uses that model with Data Cloud so analysts can reuse consistent definitions."
       },
       {
-        "heading": "AI-Assisted Analytics",
         "body": "AI-assisted and natural-language exploration depends on the quality of the governed data and metric definitions. Check those definitions when assessing an AI-generated insight."
       },
       {
-        "heading": "Governance and Row-Level Security",
         "body": "Row-level controls determine which data a user can see; content permissions determine which assets they can open. Consider both when designing access to Tableau Next data and content."
       },
       {
-        "heading": "Embedding and Distribution",
         "body": "When embedding analytics in a Salesforce page or another experience, plan how users authenticate and how the source security controls apply. Check performance as well as access."
       },
       {
-        "heading": "Performance and Scalability",
         "body": "Changes to shared calculations and aggregations can affect more than one analysis. Assess performance at the semantic-model level as well as in individual views."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Tableau Next Consultant Exam",
     "intro": "In analytics scenarios, look for the requirement that calls for a governed semantic model, then compare the available solutions.",
     "blocks": [
       {
-        "heading": "Default to the semantic model, not a one-off calculation",
         "body": "When several teams need the same metric, consider a governed shared definition before creating separate local calculations."
       },
       {
-        "heading": "Separate data access from content access",
         "body": "Ask whether the problem concerns access to data rows or permission to open an asset; the controls address different needs."
       },
       {
-        "heading": "Question AI-assisted answers that skip governance",
         "body": "Compare an AI-generated result with the governed metric and underlying query. Investigate differences before relying on the result."
       },
       {
-        "heading": "Know when embedding should inherit security",
         "body": "Check that an embedded view applies the intended source access controls for its users."
       },
       {
-        "heading": "Don't assume classic Tableau Server admin knowledge transfers directly",
         "body": "Use classic Tableau experience as background, but verify how Tableau Next handles governance and embedding in its own architecture."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Tableau and Analytics Certifications",
     "intro": "After this credential, round out your Tableau and analytics track:",
     "links": [
       {

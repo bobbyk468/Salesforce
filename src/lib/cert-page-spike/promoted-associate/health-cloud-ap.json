@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Health Cloud Accredited Professional exam for?",
     "personas": [
       {
         "label": "Healthcare implementation consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Health Cloud Accredited Professional Exam Hard?",
     "summary": "The exam covers Health Cloud’s patient and clinical data model, care coordination and connections to healthcare systems. Know how the org represents patients before selecting related records.",
     "bullets": [
       "<strong>60 scored questions</strong> in 90 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Use practice questions to find gaps, then check the current exam guide and Salesforce Help for product behavior. A practice score is a study aid, not a promise of an exam result."
   },
   "examFormat": {
-    "heading": "Health Cloud Accredited Professional Exam Format Explained",
     "intro": "Accredited Professional exams are taken online. Check the current exam guide for the latest details.",
     "scenarioPercent": "Scenarios describe a patient, provider or care-team need. Identify the record or process involved, and account for the organization’s patient model and data integrations.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Health Cloud: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Health Cloud Data Model: Patients, Providers, and Care Plans",
         "body": "Health Cloud can represent patients, providers, facilities and care relationships. Some orgs use person accounts for patients; the patient model depends on the implementation. Clinical data objects can represent items such as conditions, medications, observations and encounters, with data aligned to healthcare standards such as FHIR. The patient timeline presents related events in date order."
       },
       {
-        "heading": "Care Plan Management and Coordination",
         "body": "A care plan organizes a patient’s problems, goals, and the tasks or interventions needed to address them. Teams can start with a template, assign work, track progress, and update the plan. Assessments can supply information for care planning."
       },
       {
-        "heading": "Intelligent Appointment Management (IAM)",
         "body": "Intelligent appointment management helps match appointments to provider availability, skills, and location. Depending on the setup, patients can book through self-service and receive reminders or confirmations. Appointments can be connected to the patient record."
       },
       {
-        "heading": "FHIR Integration and EHR Connectivity",
         "body": "Clinical records often live in an electronic health record system. Health Cloud can exchange relevant information through integrations, including FHIR-based APIs and MuleSoft healthcare accelerators. Design the flow around the system of record and the information care teams need."
       },
       {
-        "heading": "Analytics and Population Health Management",
         "body": "Reports, dashboards, and CRM Analytics can help teams identify groups that need follow-up, such as patients due for a check-up. Utilization management supports review of care requests against criteria. Protect health information with appropriate sharing, field security, encryption, monitoring, and applicable privacy controls."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Health Cloud Accredited Professional Exam",
     "intro": "Identify the patient or provider need, then trace it to the correct care record or process.",
     "blocks": [
       {
-        "heading": "Confirm the patient model",
         "body": "Health Cloud implementations may represent patients differently; follow the org’s configured model."
       },
       {
-        "heading": "Build care around the patient",
         "body": "Care plans organize needs, goals and tasks; care teams identify the people supporting the patient."
       },
       {
-        "heading": "Use clinical data records",
         "body": "Choose the appropriate condition, medication, observation or encounter record for the data."
       },
       {
-        "heading": "Keep the EHR relationship clear",
         "body": "Know which system is authoritative and how the integration transfers the data care teams need."
       },
       {
-        "heading": "Review access before sharing",
         "body": "Use permissions and sharing settings to limit sensitive health records to appropriate users."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "Good next steps after Health Cloud:",
     "links": [
       {

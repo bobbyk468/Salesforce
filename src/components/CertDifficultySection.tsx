@@ -1,3 +1,4 @@
+import { sharedHeading } from '@/lib/cert-headings'
 import { getCertDifficulty, getExamLogistics, slugToDisplayName, SLUG_TO_EXAM_CODE } from '@/lib/cert-seo-data'
 
 interface Props {
@@ -37,7 +38,7 @@ export default function CertDifficultySection({ slug }: Props) {
   return (
     <div id="is-this-exam-hard" className="mt-8 rounded-xl border border-gray-100 bg-white p-6">
       <h2 className="text-xl font-bold text-gray-900 mb-3">
-        Is the {displayName} Exam Hard?
+        {sharedHeading('difficulty.heading', { name: displayName })}
       </h2>
       <div className="flex flex-wrap items-center gap-3 mb-4">
         <span className={`inline-flex items-center rounded-full border px-3 py-1 text-sm font-semibold ${config.color}`}>

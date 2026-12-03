@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the B2C Commerce Architect exam?",
     "personas": [
       {
         "label": "Experienced B2C Commerce architects",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the B2C Commerce Architect exam?",
     "summary": "This is a demanding commerce exam. You need strong B2C Commerce knowledge and must compare design choices, such as launch speed versus flexibility and custom code versus standard features. Salesforce lists B2C Commerce Developer as a prerequisite.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Experience launching a site and supporting it through busy trading periods is useful. Before booking, aim for at least 75% on practice tests and be able to explain when a headless storefront is a good fit."
   },
   "examFormat": {
-    "heading": "What to expect on the B2C Commerce Architect exam",
     "intro": "You can take the exam online with a proctor or at a test center. Expect questions like these:",
     "scenarioPercent": "Most questions describe a retailer, such as a company with several brands and countries. You may need to choose how to organize sites, catalogs, code, or integrations.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "B2C Commerce Architect exam: core ideas",
     "blocks": [
       {
-        "heading": "Architecture Patterns & Scalability",
         "body": "A B2C Commerce realm contains environments such as developer sandboxes, Development, Staging, and Production. Teams prepare and test code and data in Staging, then **replicate** them to Production. One realm can host multiple sites. Those sites may share code while using different catalogs, prices, and settings. For several brands or countries, a common design uses one **master catalog** for the product set, a **storefront catalog** for the assortment shown on each site, and **price books** for market or currency prices. The platform supports scale, but efficient code still matters: avoid costly work on every page request and use jobs for bulk processing."
       },
       {
-        "heading": "Storefront Architecture & Headless Commerce",
         "body": "**SFRA** (Storefront Reference Architecture) renders pages on the server and provides standard storefront features. Extend it with your own cartridges instead of editing its base code. **Composable Storefront** (PWA Kit with Managed Runtime) is the headless choice: a React front end that uses B2C Commerce APIs. It gives the team more front-end control, but the team must build and operate more pieces. SFRA often suits projects that value a faster launch and built-in commerce features. Headless can fit a highly custom experience or a shared front end for several back ends."
       },
       {
-        "heading": "Integration Architecture: OCAPI, SCAPI & Connectors",
         "body": "**SCAPI** (Salesforce Commerce API), including the Shopper APIs, is the modern API set and a common starting point for new headless storefronts. **OCAPI** (Open Commerce API) remains in use on many established sites. **SLAS** provides shopper sign-in and tokens for headless storefronts. For external services, configure calls through the Business Manager **service framework** to set timeouts, logging, and circuit breakers. Use scheduled **jobs** to import large product or inventory files, often in XML or CSV. Payment, tax, and address integrations may use certified **LINK cartridges**."
       },
       {
-        "heading": "Performance, Caching & CDN Strategy",
         "body": "Page caching is one of the main tools for improving response time. Cache full pages or suitable page sections with the iscache tag. Keep personal content, such as a shopper’s mini cart, in a small uncached section that loads separately. Choose cache times carefully and clear cached content when product or site content changes. The **eCDN** serves images and other static files from locations closer to shoppers. Watch platform **quotas**, which limit resources such as objects or API calls in a request, and fix quota violations before a busy season. Test with traffic patterns that resemble real promotions."
       },
       {
-        "heading": "Security, Compliance & Site Operations",
         "body": "Do not store unprotected card numbers in B2C Commerce. Send card data to a payment provider through its cartridge and keep a token on the commerce side; this can reduce PCI scope. Use Business Manager roles to give each team only the access it needs. Follow privacy, consent, and cookie requirements in each market. For operations, move code through Staging before replication, schedule large jobs away from busy periods, and monitor logs with alerts. Prepare for peak events such as Black Friday, including a deployment freeze when appropriate."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the B2C Commerce Architect exam",
     "intro": "Read each retailer scenario for its number of brands and markets, the front-end experience it needs, and expected traffic. Use those details to choose a design and explain the trade-offs.",
     "blocks": [
       {
-        "heading": "Sites, Catalogs & Markets",
         "body": "For multiple brands or countries, consider one realm with several sites, a shared master catalog, and storefront catalogs and price books that fit each market."
       },
       {
-        "heading": "Cartridge Design",
         "body": "Keep custom code in your own cartridges and place them before the base cartridge in the path so your code can extend standard behavior without changing the base."
       },
       {
-        "heading": "Page Speed",
         "body": "Cache reusable page content. Load shopper-specific content separately so it does not prevent the rest of the page from being cached."
       },
       {
-        "heading": "External Integrations",
         "body": "Use SCAPI for current headless storefront work, jobs for large imports, the service framework for external calls, and suitable LINK cartridges for providers."
       },
       {
-        "heading": "Access & Operations",
         "body": "Tokenize payment data with a provider, assign Business Manager roles by job need, follow local privacy rules, and plan deployments and monitoring before peak events."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Architect Certifications",
     "intro": "After B2C Commerce Architect, many people move toward the wider architect credentials:",
     "links": [
       {

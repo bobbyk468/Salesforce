@@ -1,5 +1,6 @@
 'use client'
 
+import { sharedHeading } from '@/lib/cert-headings'
 import { useState } from 'react'
 import { Check, Copy, Quote } from 'lucide-react'
 
@@ -49,7 +50,7 @@ export default function CiteThisPage({
     <section className="mt-12 rounded-xl border border-gray-200 bg-gray-50 p-5 sm:p-6" aria-labelledby="cite-heading">
       <h2 id="cite-heading" className="flex items-center gap-2 text-lg font-bold text-gray-900">
         <Quote className="h-4 w-4 flex-shrink-0 text-salesforce-blue" aria-hidden="true" />
-        Share or cite this study guide
+        {sharedHeading('cite.heading')}
       </h2>
       <p className="mt-1.5 text-sm text-gray-700">
         Free to link from a forum post, study repo or article. Copy the Markdown and

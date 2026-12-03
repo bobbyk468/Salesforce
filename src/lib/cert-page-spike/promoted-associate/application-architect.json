@@ -2,7 +2,6 @@
   "template": "associate",
   "expertInsight": "Application Architect is earned by holding four certifications, not by passing a separate exam: Platform App Builder, Platform Developer I, Data Architect, and Sharing and Visibility Architect. The two architect exams are more challenging than the first two. Platform Developer I also counts toward System Architect.",
   "whoIsThisFor": {
-    "heading": "Who should work toward Application Architect?",
     "personas": [
       {
         "label": "Platform developers",
@@ -19,7 +18,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is Application Architect hard to earn?",
     "summary": "There is no Application Architect exam. You earn the credential by holding Platform App Builder, Platform Developer I, Data Architect, and Sharing and Visibility Architect. You must pass each exam; the two architect exams are harder than the first two.",
     "bullets": [
       "<strong>No separate exam:</strong> You receive the credential when all four component certifications are active.",
@@ -30,7 +28,6 @@
     "passRateGuidance": "A common order is Platform App Builder, Platform Developer I, Data Architect, then Sharing and Visibility Architect. Study for each exam separately and use that exam’s practice questions."
   },
   "examFormat": {
-    "heading": "How the Application Architect credential works",
     "intro": "You do not book an Application Architect exam. You earn the credential by passing four separate exams:",
     "scenarioPercent": "The two architect exams often use scenarios. They may describe a business need and ask you to choose a data model, access design, or build approach.",
     "bestWayToPass": [
@@ -85,58 +82,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Application Architect: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Data Modelling and Large Data Volumes",
         "body": "From the Data Architect exam: choose relationships based on how the records should work. With a **Lookup**, each record can exist on its own. With **Master-Detail**, the child depends on the parent, inherits its sharing, and can use roll-up summary fields. Deleting a parent also deletes its children. **External Objects** show data that stays in another system. **Big Objects** store very large amounts of history that is rarely changed. For large tables, keep queries **selective** by filtering on indexed fields. Watch for **data skew**, such as one parent with too many children, and plan when to archive old data."
       },
       {
-        "heading": "Choosing Between Configuration and Code",
         "body": "Salesforce recommends using configuration when it can meet the need. **Flow** handles most automation, including record updates, guided screens, and scheduled work. Use code when logic is complex, you need to process very large volumes, or configuration cannot do the task. Configuration is usually easier to maintain and can adapt to upgrades. Code requires tests and careful deployment, and someone must maintain it. When an answer offers a standard feature and custom code, consider the standard feature first."
       },
       {
-        "heading": "Designing Record Access",
         "body": "From the Sharing and Visibility exam: record access has layers, and each layer can grant more access. **Org-Wide Defaults** set the starting level; begin with the most restricted level the business needs. The **Role Hierarchy** can give managers access to their team’s records. **Sharing Rules** grant access by record owner or field values. **Teams** and **Manual Sharing** grant access to specific records. **Apex Managed Sharing** handles rules that configuration cannot express. For Experience Cloud customers, **Sharing Sets** can grant access. Profiles and Permission Sets control object and field permissions before record sharing is applied."
       },
       {
-        "heading": "Integration Patterns for Applications",
         "body": "Use the integration pattern that fits the need. Use a synchronous callout when a user needs the answer before continuing. Use **Platform Events** or **Change Data Capture** when another system only needs to know that something changed. Use the **Bulk API** for large scheduled data loads. Use **Salesforce Connect** when data should remain in its source system. Store secrets in **Named Credentials**, not in code. Remember the limits of 100 callouts per transaction and 120 seconds total. Move slow work to asynchronous Apex so users do not have to wait."
       },
       {
-        "heading": "Build Quality: Testing, Deployment and Governance",
         "body": "The four exams all expect good development practices. Apex needs at least 75% test coverage for production, and tests should create their own data and check real results. Use sandboxes to build and test changes before production. Larger teams may use source control, Salesforce CLI, or DevOps Center. Design Apex for bulk processing so it works with 200 records, not just one. Track org limits and technical debt. Record why you chose a data model or access design so others can understand it later."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to earn Application Architect",
     "intro": "Prepare for the four component exams one at a time. These ideas appear across the exam set.",
     "blocks": [
       {
-        "heading": "Data Modelling Choices",
         "body": "Use Master-Detail when a child depends on its parent, needs roll-up summaries, or should inherit access. Use Lookup when records stand on their own. Use External Objects when data should stay in another system."
       },
       {
-        "heading": "Record Access Design",
         "body": "Start with the most restricted org-wide default needed. Grant more access with the role hierarchy and sharing rules. Use Apex sharing only when configuration cannot express the rule."
       },
       {
-        "heading": "Configuration Before Code",
         "body": "Consider Flow first. Use code when the logic is complex, the volume is large, or Flow cannot meet the need. Be ready to explain the choice."
       },
       {
-        "heading": "Integration Patterns",
         "body": "If a user needs the response before continuing, use a synchronous callout. Use events to notify other systems. Use Bulk API for large scheduled loads. Use Salesforce Connect when data should stay in its source."
       },
       {
-        "heading": "Large Data Volumes",
         "body": "Keep large queries selective, avoid skewed record ownership, and plan to archive data before tables grow too large."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "What to Do After Application Architect",
     "intro": "Application Architect and System Architect together are the prerequisites for CTA:",
     "links": [
       {

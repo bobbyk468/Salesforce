@@ -1,3 +1,4 @@
+import { certHeading } from '@/lib/cert-headings'
 import type { AssociateSpikeBody } from './types'
 
 export const AI_ASSOCIATE_SLUG = 'ai-associate' as const
@@ -5,7 +6,7 @@ export const AI_ASSOCIATE_SLUG = 'ai-associate' as const
 export const aiAssociateCertPageBody: AssociateSpikeBody = {
   template: 'associate',
   whoIsThisFor: {
-    heading: 'Who is the Salesforce AI Associate exam for?',
+    heading: certHeading(AI_ASSOCIATE_SLUG, 'whoIsThisFor.heading'),
     personas: [
       {
         label: 'Salesforce beginners',
@@ -25,7 +26,7 @@ export const aiAssociateCertPageBody: AssociateSpikeBody = {
     ],
   },
   examDifficulty: {
-    heading: 'Is the Salesforce AI Associate Exam Hard?',
+    heading: certHeading(AI_ASSOCIATE_SLUG, 'examDifficulty.heading'),
     summary:
       'The Salesforce AI Associate exam was aimed at beginners. Its questions connected basic AI ideas, responsible data use, and Einstein features to CRM scenarios.',
     bullets: [
@@ -38,7 +39,7 @@ export const aiAssociateCertPageBody: AssociateSpikeBody = {
       'This retired exam cannot be booked. Use the practice material as a historical learning review; verify current Salesforce AI learning options with Salesforce.',
   },
   examFormat: {
-    heading: 'Salesforce AI Associate Exam Format Explained',
+    heading: certHeading(AI_ASSOCIATE_SLUG, 'examFormat.heading'),
     intro:
       'The retired AI Associate exam was timed. Use the format below when reviewing historical practice material.',
     scenarioPercent:
@@ -51,7 +52,7 @@ export const aiAssociateCertPageBody: AssociateSpikeBody = {
     ],
   },
   differentiation: {
-    heading: 'AI Associate Traps & Readiness Checklist',
+    heading: certHeading(AI_ASSOCIATE_SLUG, 'differentiation.heading'),
     intro:
       'To understand the material, connect AI terms to Salesforce data, trust, and practical CRM examples.',
     commonTraps: [
@@ -112,59 +113,59 @@ export const aiAssociateCertPageBody: AssociateSpikeBody = {
     ],
   },
   keyConcepts: {
-    h2: 'Salesforce AI Associate: Key Concepts for the Exam',
+    h2: certHeading(AI_ASSOCIATE_SLUG, 'keyConcepts.h2'),
     blocks: [
       {
-        heading: 'Predictive AI vs Generative AI',
+        heading: certHeading(AI_ASSOCIATE_SLUG, 'keyConcepts.blocks.1'),
         body: 'Predictive AI uses past data to estimate outcomes. Opportunity Scoring and Lead Scoring are examples. Generative AI creates content from prompts, such as a sales email or case summary. Practice choosing the right type for each use case.',
       },
       {
-        heading: 'Einstein Trust Layer',
+        heading: certHeading(AI_ASSOCIATE_SLUG, 'keyConcepts.blocks.2'),
         body: "The Einstein Trust Layer provides safeguards for AI use, including data masking, secure retrieval, and audit features. Learn how these safeguards help protect customer data, and check the settings and terms that apply to your implementation.",
       },
       {
-        heading: "Salesforce's Trusted AI Principles",
+        heading: certHeading(AI_ASSOCIATE_SLUG, 'keyConcepts.blocks.3'),
         body: 'Salesforce describes five trusted AI principles: Responsible, Accountable, Transparent, Empowering, and Inclusive. Learn how each applies to real decisions, such as protecting data, explaining predictions, and keeping people involved.',
       },
       {
-        heading: 'Grounding and Hallucinations',
+        heading: certHeading(AI_ASSOCIATE_SLUG, 'keyConcepts.blocks.4'),
         body: 'Grounding adds relevant CRM data to a prompt so a response can use real customer context. Generative AI can still produce incorrect information, so review its output even when it is grounded.',
       },
       {
-        heading: 'Data Quality and AI Bias',
+        heading: certHeading(AI_ASSOCIATE_SLUG, 'keyConcepts.blocks.5'),
         body: 'Duplicate, missing, or outdated data can lead to inaccurate predictions. Biased training data can also affect results. Review the data, test for unfair outcomes, and monitor the model after deployment.',
       },
     ],
   },
   scenarioTips: {
-    h2: 'How to Pass the Salesforce AI Associate Exam',
+    h2: certHeading(AI_ASSOCIATE_SLUG, 'scenarioTips.h2'),
     intro:
       "The retired AI Associate exam covered basic AI concepts rather than coding. Review AI ethics, trusted AI principles, and what Einstein features are used for.",
     blocks: [
       {
-        heading: "Salesforce's Trusted AI Principles",
+        heading: certHeading(AI_ASSOCIATE_SLUG, 'scenarioTips.blocks.1'),
         body: 'Review the five principles: Responsible, Accountable, Transparent, Empowering, and Inclusive. Practice explaining what each means in a real situation.',
       },
       {
-        heading: 'AI Terminology at a Glance',
+        heading: certHeading(AI_ASSOCIATE_SLUG, 'scenarioTips.blocks.2'),
         body: 'Learn how AI, machine learning, deep learning, and generative AI differ. Be able to explain training data, models, inference, and prompts without relying on complex math.',
       },
       {
-        heading: 'Einstein Features & Use Cases',
+        heading: certHeading(AI_ASSOCIATE_SLUG, 'scenarioTips.blocks.3'),
         body: 'Review what Einstein Lead Scoring, Opportunity Insights, Einstein Bots, Einstein Search, Next Best Action, and Einstein Copilot do. Practice matching each feature to a business need.',
       },
       {
-        heading: 'Bias, Fairness & Model Drift',
+        heading: certHeading(AI_ASSOCIATE_SLUG, 'scenarioTips.blocks.4'),
         body: 'Learn how biased training data can affect results and what model drift means. Review why people need to monitor models and update them when appropriate.',
       },
       {
-        heading: 'Generative AI & Grounding',
+        heading: certHeading(AI_ASSOCIATE_SLUG, 'scenarioTips.blocks.5'),
         body: 'Learn what large language models do, why hallucinations are a risk, and how grounding can add CRM context to a response.',
       },
     ],
   },
   nextCertsAfter: {
-    heading: 'Next Certifications After Associate',
+    heading: certHeading(AI_ASSOCIATE_SLUG, 'nextCertsAfter.heading'),
     intro:
       'For current learning, consider these role-based certifications:',
     links: [

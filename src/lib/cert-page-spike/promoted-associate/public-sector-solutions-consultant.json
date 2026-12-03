@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Public Sector Solutions Consultant exam for?",
     "personas": [
       {
         "label": "Government and public sector consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Public Sector Solutions Consultant Exam Hard?",
     "summary": "The exam focuses on designing Public Sector Solutions for agency work. Review licensing, inspections, grants and benefits, case management, and services for constituents.",
     "bullets": [
       "<strong>Exam fee</strong>: US$150; retakes are US$75 through April 27, 2027.",
@@ -27,7 +25,6 @@
     "passRateGuidance": "Practice explaining a permitting process, a grant or benefit case, and a self-service application. Identify the Public Sector Solutions records and configuration needed for each."
   },
   "examFormat": {
-    "heading": "Public Sector Solutions Consultant Exam Format Explained",
     "intro": "The supervised exam uses multiple-choice and multiple-select questions and can be taken online or at a test center.",
     "scenarioPercent": "Questions can describe an agency requirement and ask you to choose a setup for licensing, case management, or constituent self-service.",
     "bestWayToPass": [
@@ -56,54 +53,42 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Public Sector Solutions Consultant: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Licensing and Permitting",
         "body": "Map licensing and permit applications to the agency’s actual review, approval, renewal and compliance steps. Configure the lifecycle around those requirements."
       },
       {
-        "heading": "Inspections",
         "body": "Connect an inspection to the relevant permit, license or case. Its result can inform later compliance work."
       },
       {
-        "heading": "Grants and Benefits Management",
         "body": "Grant and benefit programs may need eligibility checks, application review, disbursement and reporting. Define rules and records that support consistent decisions and an audit trail."
       },
       {
-        "heading": "Case Management for Government",
         "body": "Design case types, queues and escalation paths around the agency’s regulatory and constituent-service work. Consider service targets and accountability when routing cases."
       },
       {
-        "heading": "Constituent Self-Service",
         "body": "A constituent portal can let residents or businesses submit applications and check their status. Plan the Experience Cloud experience around the services and access each user needs."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Public Sector Solutions Consultant Exam",
     "intro": "For each agency scenario, first identify the program and its users. Then compare the available configuration against the stated requirement.",
     "blocks": [
       {
-        "heading": "Identify the program type first",
         "body": "First decide whether the requirement concerns a permit, benefit, grant or another service. Then match the proposed configuration to that process."
       },
       {
-        "heading": "Separate inspections from generic case management",
         "body": "If the work involves an inspection, identify the related permit or case and what should happen after the result is recorded."
       },
       {
-        "heading": "Default to self-service when the scenario is about reducing staff workload",
         "body": "For online applications and status checks, assess whether a constituent portal meets the requirement and access needs."
       },
       {
-        "heading": "Watch for compliance and auditability requirements",
         "body": "Look for requirements to document eligibility, approvals and reviews. The process should retain the evidence needed for an audit."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Consultant Certifications",
     "intro": "After this credential, round out your public sector and consultant track:",
     "links": [
       {

@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Tableau Desktop Foundations exam for?",
     "personas": [
       {
         "label": "Tableau beginners",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Tableau Desktop Foundations Exam Hard?",
     "summary": "This exam checks foundational Tableau Desktop skills, such as connecting to data, creating views, using common calculations, and building dashboards. Salesforce describes the audience as people with foundational skills and recommends at least three months of experience using Tableau Desktop.",
     "bullets": [
       "<strong>Format:</strong> The official guide lists 40 scored multiple-choice or multiple-select questions, up to five unscored questions, and 70 minutes.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice connecting to data, choosing a view, adding filters, creating a simple calculation, and arranging sheets on a dashboard. Use the official exam outline to find any skills you still need to practice."
   },
   "examFormat": {
-    "heading": "Tableau Desktop Foundations Exam Format Explained",
     "intro": "The exam is proctored online or at a test center. Salesforce lists 40 scored questions, up to five unscored questions, and 70 minutes.",
     "scenarioPercent": "Questions may describe a small analysis task, such as comparing sales across regions or showing the top products, and ask which Tableau feature fits.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Tableau Desktop Foundations: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Connect and prepare data",
         "body": "Tableau Desktop can connect to files, databases, and published data sources. A join combines columns from related tables; a union stacks rows from tables with a similar structure. A live connection queries the source as you work. An extract stores a copy in Tableau’s format and can support faster analysis or offline work. Tableau classifies fields as dimensions, which describe categories, and measures, which contain values to summarize."
       },
       {
-        "heading": "Build a view",
         "body": "Place fields on Rows and Columns to build a view. Show Me suggests charts that fit the selected fields. The Marks card controls how the data appears: use Colour, Size, Label, Detail, or Tooltip to change the marks. Measures are summarized by default, often as a sum, but you can choose another aggregation when needed."
       },
       {
-        "heading": "Filter, sort, and group data",
         "body": "Dimension filters keep or remove categories; measure filters keep values that meet a numeric condition. A Top N filter can show the leading products by sales. You can display a filter for viewers and set which sheets it affects. Sort data by a field or value. Groups combine field members, sets save selected members, and hierarchies let viewers move from a broader level to a more detailed one."
       },
       {
-        "heading": "Create calculations",
         "body": "A calculated field combines existing fields or values. You can use arithmetic, text and date functions, or IF and CASE logic. Aggregate functions such as SUM and AVG summarize rows for a mark. Table calculations, such as running total or percent of total, work with the values already shown in the view."
       },
       {
-        "heading": "Create dashboards and stories",
         "body": "A dashboard places multiple sheets on one canvas. Tiled objects fit into the layout; floating objects can be positioned freely. Dashboard actions make views interactive, for example by filtering one sheet from a selection in another. A story arranges sheets or dashboards into a sequence with captions. You can share finished work by publishing it to Tableau Cloud or Tableau Server."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Tableau Desktop Foundations Exam",
     "intro": "These questions focus on everyday Tableau Desktop tasks. Identify what should change in the view or data, then select the feature designed for that task.",
     "blocks": [
       {
-        "heading": "Connect and combine data",
         "body": "Joins add related columns; unions add rows from similarly structured tables. Choose a live connection for current source data or an extract when a stored copy better fits the task."
       },
       {
-        "heading": "Build and refine views",
         "body": "Use Show Me to explore chart options. Put fields on the Marks card to change how data appears, and choose the right aggregation for a measure."
       },
       {
-        "heading": "Filter and organize",
         "body": "Use Top N filters for ranked results. Groups combine field members, sets save a selection, and hierarchies support drill-down."
       },
       {
-        "heading": "Use calculations",
         "body": "Use calculated fields for new values such as profit margin. Use table calculations for summaries based on marks already in the view."
       },
       {
-        "heading": "Share an analysis",
         "body": "Use a dashboard action to make sheets interact. Use a story when viewers need a sequence of views and captions."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Tableau Certifications",
     "intro": "Good next steps after Tableau Desktop Foundations:",
     "links": [
       {

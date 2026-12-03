@@ -2,7 +2,6 @@
   "template": "associate",
   "expertInsight": "System Architect is awarded after you earn four credentials: Platform Developer I, Integration Architect, Identity and Access Management Architect, and Development Lifecycle and Deployment Architect. There is no separate System Architect exam. Platform Developer I also counts toward Application Architect, so three credentials in this path are additional if you already hold Application Architect.",
   "whoIsThisFor": {
-    "heading": "Who should pursue System Architect?",
     "personas": [
       {
         "label": "Enterprise solution architects",
@@ -19,7 +18,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the System Architect path?",
     "summary": "System Architect has no stand-alone exam. Salesforce awards it once you hold four certifications: Platform Developer I, Integration Architect, Identity and Access Management Architect, and Development Lifecycle and Deployment Architect. The challenge is preparing across development, integration, identity, and release management.",
     "bullets": [
       "<strong>No separate System Architect exam.</strong> The credential is granted when all four required certifications are active.",
@@ -30,7 +28,6 @@
     "passRateGuidance": "Many candidates complete Platform Developer I first, then schedule the architect exams in an order that fits their experience. Plan and practise for each exam on its own."
   },
   "examFormat": {
-    "heading": "How the System Architect credential works",
     "intro": "There is no exam to book specifically for System Architect. You earn the credential by completing four certifications:",
     "scenarioPercent": "Each exam includes short business scenarios. You may need to choose an identity setup for a partner portal or an approach for a scheduled data transfer.",
     "bestWayToPass": [
@@ -90,58 +87,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "System Architect: areas covered by the credentials",
     "blocks": [
       {
-        "heading": "Select the right integration pattern",
         "body": "Integration Architect scenarios often turn on whether a user waits for a response, how much data moves, and which system starts the exchange. Use a request-and-reply approach when a user needs an immediate answer. Use asynchronous events or outbound messages when no immediate response is required. Bulk API supports large data loads. Salesforce Connect can expose remote data without copying it into Salesforce. Also understand callout limits: up to 100 callouts per transaction and 120 seconds total."
       },
       {
-        "heading": "Match OAuth flows to the client",
         "body": "Identity and Access Management covers OAuth flows. The web server flow suits a user signing in through a browser when the app server can protect a secret. The user-agent flow serves browser or mobile apps. JWT bearer supports server-to-server access without an interactive user. Device flow fits devices with limited input, such as a TV or command-line client. Refresh tokens let an app obtain new access tokens without prompting the user each time. Connected Apps and External Client Apps define scopes and policies."
       },
       {
-        "heading": "Use APIs and middleware to simplify integrations",
         "body": "As the number of connected systems grows, direct point-to-point links become difficult to maintain. MuleSoft’s API-led model uses System APIs to connect to back-end systems, Process APIs to combine data and apply rules, and Experience APIs to tailor data for an app or channel. Reusable APIs reduce duplicate connections. In Salesforce, Named Credentials store endpoint and authentication details so secrets are not embedded in Apex."
       },
       {
-        "heading": "Plan sandbox and release processes",
         "body": "Use Developer sandboxes for individual work, Partial Copy sandboxes for QA, and Full sandboxes for performance or final user testing. Track metadata in Git and deploy with Salesforce CLI or DevOps Center. Apex deployments to production require at least 75% overall test coverage, and each trigger must be covered. Validate before release and use quick deploy within the permitted 10-day window. Salesforce has no rollback button, so preserve a known-good version and consider feature flags."
       },
       {
-        "heading": "Configure SSO and identity",
         "body": "Single sign-on lets employees use an existing company identity provider. With SAML, a service such as Okta or Entra ID authenticates the person and Salesforce acts as the service provider. Salesforce can also act as an identity provider for other apps. My Domain supplies the organization-specific login URL needed for SSO. Just-in-time provisioning creates or updates a Salesforce user at first SSO login. Experience Cloud can also support customer social sign-on and self-registration."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare across the System Architect exams",
     "intro": "The credential requires four exams, so plan study and practice for each certification. These themes recur across the path.",
     "blocks": [
       {
-        "heading": "Choose an integration pattern",
         "body": "Use synchronous calls when the user needs a response, asynchronous methods when they do not, Bulk API for large transfers, and Salesforce Connect when data should remain remote."
       },
       {
-        "heading": "Plan data migration",
         "body": "Load parent records before child records, use external IDs for relationships, limit unnecessary automation during the load, and use Bulk API for large volumes."
       },
       {
-        "heading": "Decide whether to use one or several orgs",
         "body": "One org is usually simpler. Separate orgs may be justified by legal separation or very different business needs, but they then require integrations."
       },
       {
-        "heading": "Design for platform limits",
         "body": "Make processing bulk-safe. Move lengthy work to Queueable or Batch Apex and use selective queries on large datasets."
       },
       {
-        "heading": "Expose remote data when needed",
         "body": "Salesforce Connect and external objects fit data that changes often and should not be stored in Salesforce."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "What to Do After System Architect",
     "intro": "Once you hold System Architect and Application Architect, the next step is Technical Architect (CTA):",
     "links": [
       {

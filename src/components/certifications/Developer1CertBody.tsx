@@ -1,3 +1,4 @@
+import { certHeading } from '@/lib/cert-headings'
 import { serializeJsonLd } from '@/lib/serialize-json-ld'
 import { getPracticeQuestionsForExam } from '@/lib/git-practice-questions'
 import Link from '@/components/AppLink'
@@ -424,7 +425,7 @@ export default function Developer1CertBody({ slug }: { slug: string }) {
 
             {/* Who Is This Cert For */}
             <section className="mb-8 rounded-xl border border-gray-100 bg-gray-50/50 p-5 sm:p-6">
-              <h2 className="text-lg font-bold text-gray-900 mb-3">Who is the Platform Developer I exam for?</h2>
+              <h2 className="text-lg font-bold text-gray-900 mb-3">{certHeading('developer-1', 'page.1')}</h2>
               <ul className="space-y-2 text-sm text-gray-700">
                 <li><strong className="text-gray-900">Developers new to Salesforce:</strong> You already write code and want to build Salesforce applications with Apex and Lightning Web Components.</li>
                 <li><strong className="text-gray-900">Admins transitioning to development:</strong> You have admin experience and want to add Apex, triggers, and integrations to your skills.</li>
@@ -447,7 +448,7 @@ export default function Developer1CertBody({ slug }: { slug: string }) {
             </summary>
             <div className="hidden group-open:block lg:block">
               <h2 className="hidden lg:block text-lg font-bold text-gray-900 mb-3">
-                Suggested study timeline for PD1 (6–10 weeks)
+                {certHeading('developer-1', 'page.2')}
               </h2>
               <p className="text-sm text-gray-600 mb-3">
                 Set aside time to write Apex in a Developer Edition org as you work through the topics.
@@ -471,7 +472,7 @@ export default function Developer1CertBody({ slug }: { slug: string }) {
             </summary>
             <div className="hidden group-open:block lg:block">
               <h2 id="pd1-difficulty-heading" className="hidden lg:block text-lg font-bold text-gray-900 mb-3">
-                Is the PD1 Exam Hard?
+                {certHeading('developer-1', 'page.3')}
               </h2>
               <p className="text-sm text-gray-700 mb-3">
                 The Salesforce Platform Developer I exam tests your ability to apply development concepts. Practise reading Apex and reasoning about governor limits, asynchronous work, and trigger behavior in realistic situations.
@@ -498,12 +499,12 @@ export default function Developer1CertBody({ slug }: { slug: string }) {
               PD1 Exam Format Explained
             </summary>
             <div className="hidden group-open:block lg:block">
-              <h2 className="hidden lg:block text-lg font-bold text-gray-900 mb-3">PD1 Exam Format Explained</h2>
+              <h2 className="hidden lg:block text-lg font-bold text-gray-900 mb-3">{certHeading('developer-1', 'page.4')}</h2>
               <p className="text-sm text-gray-700 mb-3">You can take the proctored exam online or at a test centre. Here is the format:</p>
               <ExamLogisticsSection slug={slug} />
-              <h3 className="text-base font-semibold text-gray-900 mb-2 mt-4">How Many Questions Are Code-Based?</h3>
+              <h3 className="text-base font-semibold text-gray-900 mb-2 mt-4">{certHeading('developer-1', 'page.5')}</h3>
               <p className="text-sm text-gray-700 mb-3">Practise reading Apex and pseudocode. Identify possible governor-limit, bulk-processing, or trigger-context issues, then explain the likely result or a suitable fix.</p>
-              <h3 className="text-base font-semibold text-gray-900 mb-2">Best Way to Pass on Your First Attempt</h3>
+              <h3 className="text-base font-semibold text-gray-900 mb-2">{certHeading('developer-1', 'page.6')}</h3>
               <ul className="text-sm text-gray-700 space-y-2 list-disc list-inside">
                 <li><strong>Write Apex:</strong> Use a Developer Edition org to build triggers, batch classes, and tests. Run them and inspect the results.</li>
                 <li><strong>Review governor limits:</strong> Learn the limits for queries, DML, heap, and CPU in the relevant execution context.</li>
@@ -515,38 +516,38 @@ export default function Developer1CertBody({ slug }: { slug: string }) {
 
           {/* Key Concepts */}
           <div id="key-concepts" className="mt-12 rounded-xl border border-gray-100 bg-white p-6">
-            <h2 className="text-2xl font-bold text-gray-900 mb-4">Platform Developer I: Key Concepts for the Exam</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-4">{certHeading('developer-1', 'page.7')}</h2>
             <div className="space-y-6 text-sm text-gray-700">
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Apex Governor Limits &amp; the Limits Class</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('developer-1', 'page.8')}</h3>
                 <p>Governor limits keep one transaction from using too many shared resources. Examples of synchronous limits include: <strong>100 SOQL queries</strong>, <strong>150 DML statements</strong>, <strong>50,000 records returned from queries</strong>, <strong>10 MB heap size</strong> (raised from 6 MB in Winter &apos;27), <strong>10 seconds CPU time</strong>. Some limits differ in asynchronous transactions; check the limit for the specific context. Use <code className="bg-gray-100 px-1 rounded">Limits.getQueries()</code> and <code className="bg-gray-100 px-1 rounded">Limits.getLimitQueries()</code> from the <code className="bg-gray-100 px-1 rounded">Limits</code> class to inspect usage while code runs. Practise choosing a fix for code that approaches a limit.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Bulkification: Never Put SOQL or DML Inside a Loop</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('developer-1', 'page.9')}</h3>
                 <p>A bulk-safe pattern is to query records <em>before</em> loops using SOQL with <code className="bg-gray-100 px-1 rounded">IN:triggerIdSet</code>, collect changes in a <strong>List</strong> or <strong>Map</strong> <em>inside</em> loops, then perform DML <em>after</em> loops. Map&lt;Id, SObject&gt; can connect trigger records to related records by ID. Use <code className="bg-gray-100 px-1 rounded">Database.insert(records, false)</code> for partial success (returns SaveResult array). Practise spotting queries or DML inside loops and moving the operations outside them.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Apex Triggers: Order of Execution &amp; Handler Pattern</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('developer-1', 'page.10')}</h3>
                 <p><strong>Before triggers</strong> fire before the record is saved. Use them to validate or modify field values before save (changes to <code className="bg-gray-100 px-1 rounded">Trigger.new</code> persist without extra DML). <strong>After triggers</strong> run after the record is saved but before the transaction commits. Use them when you need the record Id or to update related records. Key context variables: <code className="bg-gray-100 px-1 rounded">Trigger.new</code>, <code className="bg-gray-100 px-1 rounded">Trigger.old</code> (not available on insert), <code className="bg-gray-100 px-1 rounded">Trigger.isInsert</code>, <code className="bg-gray-100 px-1 rounded">Trigger.isUpdate</code>. Best practice: one trigger per object, all logic delegated to a handler class. Review Salesforce’s <strong>Order of Execution</strong>: before-save flows and before triggers run before the record is saved, while after triggers and after-save flows run before commit.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">SOQL: Relationships, Aggregates &amp; SOSL</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('developer-1', 'page.11')}</h3>
                 <p>A child-to-parent query uses dot notation: <code className="bg-gray-100 px-1 rounded">SELECT Id, Account.Name FROM Contact</code> . A parent-to-child query uses a subquery: <code className="bg-gray-100 px-1 rounded">SELECT Id, (SELECT Id FROM Contacts) FROM Account</code> . Aggregate functions such as COUNT(), SUM(), and AVG() summarize records; use GROUP BY when results need groups. SOSL searches multiple objects simultaneously: <code className="bg-gray-100 px-1 rounded">FIND ’term’ IN ALL FIELDS RETURNING Account, Contact</code>. Use SOSL for cross-object searches; use SOQL when you know the object.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Process Automation: Flow vs. Apex Triggers</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('developer-1', 'page.12')}</h3>
                 <p>Compare declarative automation with programmatic automation when choosing a solution. Use <strong>Flow</strong> for supported declarative processes, including record updates and guided screens. Consider <strong>Apex triggers</strong> for requirements that need programmatic behavior. Both can fire on the same record, the Order of Execution determines which runs first (before-save and after-save flows run at different points in the save sequence). Consider maintainability, platform limits, and the scenario’s constraints before choosing Flow or Apex.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Testing Framework: SeeAllData, Test.startTest &amp; HttpCalloutMock</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('developer-1', 'page.13')}</h3>
                 <p>Minimum <strong>75% code coverage</strong> required across all Apex to deploy to production. Test classes use <code className="bg-gray-100 px-1 rounded">@isTest</code>. Test data is isolated by default (<code className="bg-gray-100 px-1 rounded">SeeAllData=false</code>), create all test data explicitly using <code className="bg-gray-100 px-1 rounded">@TestSetup</code> or within each test method. <code className="bg-gray-100 px-1 rounded">Test.startTest()</code> resets governor limits and marks the start of the tested code; <code className="bg-gray-100 px-1 rounded">Test.stopTest()</code> forces async operations (future methods, batch jobs) to complete synchronously. Mock HTTP callouts with <code className="bg-gray-100 px-1 rounded">Test.setMock(HttpCalloutMock.class, mockImpl)</code>. <code className="bg-gray-100 px-1 rounded">@TestVisible</code> exposes private members to test classes without making them public.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Agentforce for Developers: Use Cases and Limits</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('developer-1', 'page.14')}</h3>
                 <p>The Developer Fundamentals section (27%) now includes an objective on the <strong>use cases and limitations of Agentforce for Developers</strong>, the AI assistant that suggests Apex and Lightning Web Component code and generates test classes inside your development tools. For the exam, know what it helps with (drafting code, explaining existing code, generating unit tests) and where it stops: generated code still has to be reviewed, bulkified, tested and deployed like any other code, and it does not relax governor limits or the 75% coverage rule. The User Interface section (25%) also expects you to know that Apex can be exposed to Agentforce, alongside Lightning components and Flow.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Lightning Web Components (LWC): Wire Service &amp; @AuraEnabled</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('developer-1', 'page.15')}</h3>
                 <p>LWC is the modern Salesforce UI framework. Key decorators: <code className="bg-gray-100 px-1 rounded">@track</code> (reactive private properties), <code className="bg-gray-100 px-1 rounded">@api</code> (public properties exposed to parent), <code className="bg-gray-100 px-1 rounded">@wire</code> (reactive Apex method calls). The <code className="bg-gray-100 px-1 rounded">@wire</code> decorator connects an LWC to an Apex method marked <code className="bg-gray-100 px-1 rounded">@AuraEnabled(cacheable=true)</code>, the <code className="bg-gray-100 px-1 rounded">cacheable</code> flag is required for @wire. Use <code className="bg-gray-100 px-1 rounded">lightning-record-form</code> for standard record CRUD without writing Apex. Communication between components uses <code className="bg-gray-100 px-1 rounded">CustomEvent</code> (child to parent) and <code className="bg-gray-100 px-1 rounded">LightningMessageService</code> (unrelated components).</p>
               </div>
             </div>
@@ -554,13 +555,13 @@ export default function Developer1CertBody({ slug }: { slug: string }) {
 
           {/* Core Apex Code Patterns */}
           <div id="apex-code-patterns" className="mt-12 rounded-xl border border-gray-100 bg-white p-6">
-            <h2 className="text-2xl font-bold text-gray-900 mb-2">Core Apex Code Patterns for PD1</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-2">{certHeading('developer-1', 'page.16')}</h2>
             <p className="text-sm text-gray-600 mb-5">
               Practise reading and explaining these Apex patterns. For each example, trace the data, identify the execution context, and consider how it behaves with multiple records.
             </p>
             <div className="space-y-6">
               <div>
-                <h3 className="text-sm font-semibold text-gray-900 mb-2">1. Bulk-Safe Trigger with Handler Class</h3>
+                <h3 className="text-sm font-semibold text-gray-900 mb-2">{certHeading('developer-1', 'page.17')}</h3>
                 <p className="text-sm text-gray-600 mb-2">This example delegates trigger logic to a handler. It queries once and updates the collected records outside the loop.</p>
                 <CodeBlock code={`// AccountTrigger.trigger
 trigger AccountTrigger on Account (before insert, after insert) {
@@ -599,7 +600,7 @@ public class AccountTriggerHandler {
 }`} />
               </div>
               <div>
-                <h3 className="text-sm font-semibold text-gray-900 mb-2">2. Database Class with Partial Success &amp; Error Handling</h3>
+                <h3 className="text-sm font-semibold text-gray-900 mb-2">{certHeading('developer-1', 'page.18')}</h3>
                 <p className="text-sm text-gray-600 mb-2">Use <code className="bg-gray-100 px-1 rounded text-xs">Database.insert(records, false)</code> to allow partial success. Check each SaveResult for errors.</p>
                 <CodeBlock code={`List<Account> accountsToInsert = new List<Account>();
 accountsToInsert.add(new Account(Name = 'Valid Account'));
@@ -620,7 +621,7 @@ for (Database.SaveResult sr : results) {
 }`} />
               </div>
               <div>
-                <h3 className="text-sm font-semibold text-gray-900 mb-2">3. Test Class with HttpCalloutMock</h3>
+                <h3 className="text-sm font-semibold text-gray-900 mb-2">{certHeading('developer-1', 'page.19')}</h3>
                 <p className="text-sm text-gray-600 mb-2">For a test that makes an HTTP callout, implement <code className="bg-gray-100 px-1 rounded text-xs">HttpCalloutMock</code> and register it with <code className="bg-gray-100 px-1 rounded text-xs">Test.setMock()</code>.</p>
                 <CodeBlock code={`// Mock implementation
 @isTest
@@ -654,29 +655,29 @@ private class CalloutServiceTest {
 
           {/* How to Pass Scenario Strategy */}
           <div id="scenario-tips" className="mt-12 rounded-xl border border-gray-100 bg-white p-6">
-            <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Pass the Platform Developer I (PD1) Exam</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-4">{certHeading('developer-1', 'page.20')}</h2>
             <p className="text-sm text-gray-600 mb-5">
               Practise applying Apex concepts to development scenarios. Read each requirement, identify the execution context and limits, and compare the proposed solutions.
             </p>
             <div className="space-y-4 text-sm text-gray-700">
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Governor Limit Questions, the Pattern to Recognise</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('developer-1', 'page.21')}</h3>
                 <p>Check whether a loop runs a query or a DML statement for each record. Collect records in a list and perform DML outside the loop, such as <code className="bg-gray-100 px-1 rounded">insert contactList;</code>. Query the data you need before the loop and use a map to find related records by ID.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Testing Questions, the Three Rules to Memorise</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('developer-1', 'page.22')}</h3>
                 <p>Review the 75% overall Apex coverage requirement and the separate rules for triggers. Create the data your tests need instead of depending on existing records. For an HTTP callout test, register a mock with <code className="bg-gray-100 px-1 rounded">Test.setMock(HttpCalloutMock.class, mockImpl)</code>, then assert the result.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Async Apex Selection: Which Method for Which Scenario</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('developer-1', 'page.23')}</h3>
                 <p>Compare the needs of the job. <strong>Batch Apex</strong> can process large collections in chunks; <strong>Queueable Apex</strong> supports chaining and complex inputs. <strong>Scheduled Apex</strong> runs work at a specified time. Future methods also run asynchronously, but have their own input and execution restrictions.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Trigger Scenarios: Before vs After</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('developer-1', 'page.24')}</h3>
                 <p>Use a before trigger to update fields on <code className="bg-gray-100 px-1 rounded">Trigger.new</code> without extra DML. An after trigger can use the saved record ID to create related records. Use <code className="bg-gray-100 px-1 rounded">addError()</code> to reject invalid records, and design queries for multiple records.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Exam Strategy</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('developer-1', 'page.25')}</h3>
                 <p>Read the requirement and trace the code before comparing choices. Check whether an option fits the execution context, such as a queueable job or the order of DML and callouts. The listed passing score is 68% (41 out of 60). Use practice results to review weak topics and consult the official Trailhead preparation resources.</p>
               </div>
             </div>
@@ -700,7 +701,7 @@ private class CalloutServiceTest {
 
           {/* PD1 study resources */}
           <section className="mt-8 rounded-xl border border-blue-100 bg-blue-50/40 p-5 sm:p-6" aria-labelledby="pd1-guides-heading">
-            <h2 id="pd1-guides-heading" className="text-base font-semibold text-gray-900 mb-3">PD1 Study Resources</h2>
+            <h2 id="pd1-guides-heading" className="text-base font-semibold text-gray-900 mb-3">{certHeading('developer-1', 'page.26')}</h2>
             <ul className="space-y-2 text-sm">
               <li>
                 <Link href="#practice-questions" className="text-salesforce-blue font-medium hover:underline">

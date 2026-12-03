@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Consumer Goods Cloud TPM Accredited Professional exam for?",
     "personas": [
       {
         "label": "Trade promotion management consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Consumer Goods Cloud TPM Accredited Professional Exam Hard?",
     "summary": "This exam combines Salesforce configuration with consumer goods business concepts. Be ready to explain funds, tactics, baselines, sales lift, claims, and how each fits into the promotion cycle.",
     "bullets": [
       "<strong>62 scored questions</strong> in 75 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice explaining a promotion from planning through settlement and review. Use practice questions to check your understanding of promotion ROI."
   },
   "examFormat": {
-    "heading": "Consumer Goods Cloud TPM Accredited Professional Exam Format Explained",
     "intro": "Accredited Professional exams are taken online. Here is what to expect:",
     "scenarioPercent": "Questions commonly focus on a stage of the promotion cycle, such as setting a budget, planning a price reduction, or settling a retailer claim.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Consumer Goods TPM AP: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Trade Promotion Planning & Fund Management",
         "body": "Retailers and consumer goods companies use trade funds to pay for promotions. An account plan sets volume, revenue and spending goals. A fixed fund has a set budget; a variable fund can increase with sales. Track planned, committed and actual spending against the fund."
       },
       {
-        "heading": "Promotion Execution & Tactics",
         "body": "A promotion defines the retailer, products and dates. Its tactics describe activities such as a price reduction, display or flyer placement. Each tactic has an expected cost and sales effect. Teams can use approval rules and templates to manage promotion spending."
       },
       {
-        "heading": "Settlement & Claims Processing",
         "body": "A retailer may request payment through a claim or subtract an amount from an invoice as a deduction. Match the request to the promotion and tactic, check the amount, and investigate differences before approving payment. This helps prevent duplicate payment and inaccurate spend."
       },
       {
-        "heading": "Forecasting & Baseline Analytics",
         "body": "Baseline volume is the estimated sales without a promotion. Incremental volume is the additional sales attributed to it. Compare incremental profit with promotion costs to assess return, then compare forecast and actual results after the event."
       },
       {
-        "heading": "Integration with ERP & Retailer Data",
         "body": "TPM uses shipment and invoice data from ERP systems and point-of-sale data from retailers or providers. Product and account hierarchies support planning at the right level. Consistent customer and product IDs help connect transactions and send settlement information back to finance."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Consumer Goods Trade Promotion Management Accredited Professional Exam",
     "intro": "Questions usually describe one step in the promotion cycle. Identify the record or measure that applies at that point.",
     "blocks": [
       {
-        "heading": "Trade Promotion Planning",
         "body": "Start with account targets for sales and spending, then connect the relevant promotion and tactics."
       },
       {
-        "heading": "Fund Management",
         "body": "Check whether the budget is fixed or grows with sales, and identify which fund the promotion uses."
       },
       {
-        "heading": "Account Planning",
         "body": "Compare the account plan with planned promotions to find gaps against targets."
       },
       {
-        "heading": "Promotion Settlement & Claims",
         "body": "Connect the claim or deduction to the correct activity and investigate any amount that differs from the agreement."
       },
       {
-        "heading": "Analytics for TPM",
         "body": "Use incremental sales when assessing a promotion, then compare the forecast with actual results."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "Good next steps after Consumer Goods TPM:",
     "links": [
       {

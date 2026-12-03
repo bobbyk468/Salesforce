@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the JavaScript Developer I exam?",
     "personas": [
       {
         "label": "Web developers moving to Salesforce",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the JavaScript Developer I exam?",
     "summary": "The exam focuses on JavaScript fundamentals as well as Salesforce component development. Be ready to read code and reason about scope, closures, prototypes, promises, and execution order, then apply those ideas to Lightning Web Components.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Use a JavaScript console to predict a snippet’s output before running it. Practice closures, function binding, promises, and timers. Also build an LWC that reads data with wire and performs an imperative action from a user event."
   },
   "examFormat": {
-    "heading": "JavaScript Developer I exam format",
     "intro": "The exam is proctored online or at a test center. It covers JavaScript language behavior and Salesforce development concepts.",
     "scenarioPercent": "Some questions ask you to predict what a code snippet returns, logs, or throws. Others ask which decorator, lifecycle hook, event pattern, or asynchronous approach fits a requirement.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "JavaScript Developer I: core concepts",
     "blocks": [
       {
-        "heading": "Scope, Closures, and this",
         "body": "A closure is a function together with access to variables in the scope where it was created. It can preserve values after the outer function returns. In loops, var shares one function-scoped binding; let creates a new block-scoped binding for each iteration. The value of this depends on how a function is called. A method call uses the object before the dot, while a standalone strict-mode function has undefined as this. Arrow functions do not create their own this; they use the surrounding value."
       },
       {
-        "heading": "Prototypes and Classes",
         "body": "JavaScript looks up properties on an object and then along its prototype chain. Class syntax provides a familiar way to create constructor functions and prototype methods. Methods declared in a class body are placed on the class prototype; fields assigned on each instance belong to that instance. extends sets up inheritance, and super refers to the parent class. instanceof checks whether a constructor’s prototype appears in an object’s prototype chain."
       },
       {
-        "heading": "Promises and Error Handling",
         "body": "A promise represents a result that may become available later. It settles once, either fulfilled or rejected. then, catch, and finally register handlers, and each then creates a new promise for the next step. Returning a value passes it down the chain; returning a promise makes the chain wait for it. An async function always returns a promise, and await pauses that function until the promise settles. Promise.all rejects if an input rejects, Promise.allSettled reports every result, and Promise.race settles with the first input to settle."
       },
       {
-        "heading": "The Event Loop",
         "body": "JavaScript runs synchronous code on the call stack. After that work completes, the runtime processes queued promise callbacks (microtasks) before taking the next timer or other task. A setTimeout callback therefore runs after synchronous code and queued promise callbacks, even when its delay is zero. Long synchronous work blocks the event loop and delays user interface updates."
       },
       {
-        "heading": "Lightning Web Components, Apex, and Security",
         "body": "LWC uses web component standards, including a component’s own shadow tree. The constructor runs before the element is connected. connectedCallback runs when it is inserted into the DOM; renderedCallback runs after rendering and may run more than once; disconnectedCallback is used for cleanup. The wire service provisions data reactively when its parameters change. Imperative Apex calls give JavaScript explicit control over when a request is made. Custom events communicate with parent components; event options determine whether an event crosses a shadow boundary. Lightning Web Security limits access to resources outside a component’s permitted scope."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the JavaScript Developer I exam",
     "intro": "For code questions, trace the execution and state before choosing an answer. For LWC questions, identify the component lifecycle moment or data access pattern involved.",
     "blocks": [
       {
-        "heading": "Predict, Then Run",
         "body": "Write a short example, predict its output, and then run it. This helps with scope, closures, function context, and execution order."
       },
       {
-        "heading": "Trace the Event Loop",
         "body": "Run synchronous code first, then promise callbacks, then timer callbacks. Use that order when tracing promise and setTimeout examples."
       },
       {
-        "heading": "Check this in Context",
         "body": "Compare a method call, standalone function, arrow function, and method passed as a callback. The call style determines the value of this."
       },
       {
-        "heading": "Select Promise Methods by Behavior",
         "body": "Promise.all rejects when an input rejects; allSettled reports each outcome; race settles with the first promise to settle."
       },
       {
-        "heading": "Match Lifecycle Hooks to Timing",
         "body": "Use connectedCallback for setup that does not need rendered markup, renderedCallback for work after rendering with a guard against repeats, and disconnectedCallback for cleanup."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials for JavaScript developers",
     "intro": "Build on JavaScript and LWC skills with a Salesforce developer or platform credential.",
     "links": [
       {

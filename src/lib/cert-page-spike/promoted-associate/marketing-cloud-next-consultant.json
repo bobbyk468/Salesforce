@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Marketing Cloud Next Consultant exam?",
     "personas": [
       {
         "label": "Marketing Cloud Consultants",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Marketing Cloud Next Consultant exam hard?",
     "summary": "The exam tests how to design marketing solutions with Data 360, use Agentforce and Flow in campaigns, and advise clients on Marketing Cloud Next. It covers more than sending email.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Before booking, make sure you can explain Data 360 data models and segments, consent, journey design, and sending-domain setup. Avoid relying only on classic Marketing Cloud Engagement methods."
   },
   "examFormat": {
-    "heading": "Marketing Cloud Next Consultant exam format",
     "intro": "The proctored exam has multiple-choice and multiple-select questions. You can take it online or at a test center.",
     "scenarioPercent": "Many questions describe setup, governance, data and segments, journeys, consent, sending domains, or reporting in Marketing Cloud Next.",
     "bestWayToPass": [
@@ -59,58 +56,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Marketing Cloud Next Consultant: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Setup and Governance",
         "body": "Marketing Cloud Next is built on Data 360. Early choices about business units, user roles, and who can build segments or journeys affect the wider solution. Set these boundaries to match how the client’s marketing teams work."
       },
       {
-        "heading": "Data Modeling and Segmentation",
         "body": "Segments use the unified Data 360 customer profile rather than a Marketing Cloud-only Data Extension. Learn how source data maps to the profile and how segment rules use that data."
       },
       {
-        "heading": "Consent Management",
         "body": "Data 360 consent signals control which channels and journeys a contact can use. Check the current consent state. Using old consent data or ignoring it can create compliance and delivery risks."
       },
       {
-        "heading": "Journey Design with Agentforce and Flow",
         "body": "Agentforce can handle adaptive campaign steps, such as choosing content. Flow is useful for clear, rules-based steps. Know when each approach fits."
       },
       {
-        "heading": "Sending Domains and Deliverability",
         "body": "Sending domain setup and sender reputation affect inbox placement, just as they do in Marketing Cloud Engagement. The campaign tools have changed, but email deliverability still matters."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to pass the Marketing Cloud Next Consultant exam",
     "intro": "Use the product model in each scenario. Start with Data 360 for profile data and consent, then choose the journey or delivery feature that fits.",
     "blocks": [
       {
-        "heading": "Default to Data 360, not Data Extensions",
         "body": "Marketing Cloud Next uses Data 360 customer profiles. Do not assume a classic Marketing Cloud Engagement Data Extension is the right source."
       },
       {
-        "heading": "Trace consent before trace content",
         "body": "If a contact did not receive a message, check consent and eligibility before checking content or send time."
       },
       {
-        "heading": "Know when Agentforce orchestration is the better fit",
         "body": "Use Agentforce for adaptive choices, such as selecting content based on signals. Use Flow for steps with fixed, explicit rules."
       },
       {
-        "heading": "Separate deliverability from targeting",
         "body": "A low open rate may point to sending-domain or reputation issues. A small eligible audience may point to segmentation. Check which problem the scenario describes."
       },
       {
-        "heading": "Watch for Omni-Channel and Service Cloud crossover",
         "body": "If a journey hands a contact to Service Cloud, Omni-Channel handles the service-side routing. Keep marketing steps separate from service routing."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Consultant Certifications",
     "intro": "After this credential, round out your marketing and data consultant track:",
     "links": [
       {

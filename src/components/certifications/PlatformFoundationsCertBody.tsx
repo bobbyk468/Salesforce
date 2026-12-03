@@ -1,3 +1,4 @@
+import { certHeading } from '@/lib/cert-headings'
 import { serializeJsonLd } from '@/lib/serialize-json-ld'
 import { getPracticeQuestionsForExam, hasImportedPracticeQuestions } from '@/lib/git-practice-questions'
 import Link from '@/components/AppLink'
@@ -72,7 +73,7 @@ export default function PlatformFoundationsCertBody({ slug }: { slug: string }) 
             Independent study resource &bull; Check the current Salesforce exam guide before booking
           </p>
           <h1 className="text-xl sm:text-2xl lg:text-3xl font-bold leading-tight mb-3">
-            Salesforce Certified Platform Foundations (Plat-101 / Associate) Study Guide &amp; Practice Questions
+            {certHeading('platform-foundations', 'page.1')}
           </h1>
           <CertNamingLead slug={slug} />
           <LastUpdated />
@@ -155,26 +156,26 @@ export default function PlatformFoundationsCertBody({ slug }: { slug: string }) 
 
             {/* Key Concepts */}
             <div id="key-concepts" className="mt-12 rounded-xl border border-gray-100 bg-white p-6">
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Salesforce Platform Foundations: Key Concepts for the Exam</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">{certHeading('platform-foundations', 'page.2')}</h2>
               <div className="space-y-4 text-sm text-gray-700">
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-1">How the Salesforce Platform Works</h3>
+                  <h3 className="font-semibold text-gray-900 mb-1">{certHeading('platform-foundations', 'page.3')}</h3>
                   <p>Salesforce is a cloud platform used by many customers. This shared model is called multi-tenant. Each customer works in a separate org, where their data is kept apart. Salesforce releases platform updates three times a year, in Spring, Summer, and Winter. Most changes are made in Setup without writing code. A sandbox is a copy of an org for building and testing changes. After testing, teams can move those changes to the live org, called production.</p>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-1">Objects, Records, and Fields</h3>
+                  <h3 className="font-semibold text-gray-900 mb-1">{certHeading('platform-foundations', 'page.4')}</h3>
                   <p>Salesforce stores information in objects, much like tables in a database. A record is one item in an object, and a field stores one piece of information about that item. Common standard objects include Lead for a potential customer who is not yet qualified, Account for a company or person you work with, Contact for a person linked to an account, Opportunity for a potential sale, and Case for a customer issue. You can create custom objects for information that standard objects do not cover. Relationships connect records: a lookup is a flexible link, while with master-detail the child record depends on its parent and inherits its record access. Converting a Lead creates an Account and Contact, and can also create an Opportunity.</p>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-1">How Access Is Controlled</h3>
+                  <h3 className="font-semibold text-gray-900 mb-1">{certHeading('platform-foundations', 'page.5')}</h3>
                   <p>Salesforce access has several layers. Login settings decide whether and when someone can sign in. A profile and any permission sets control which objects and fields they can use and what actions they can take. Record access is managed separately: the org-wide default sets the starting access for each object, and the role hierarchy and sharing rules can give users access to more records. In short, profiles and permission sets control what users can do, while record sharing controls which records they can do it to.</p>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-1">Automation and Reports</h3>
+                  <h3 className="font-semibold text-gray-900 mb-1">{certHeading('platform-foundations', 'page.6')}</h3>
                   <p>Flow Builder automates work such as updating records, sending emails, and guiding users through a process. Validation rules prevent records with invalid data from being saved. Approval processes send records to people for review. A report lists or summarizes records using a report type, and a dashboard displays report information as charts and metrics. List views show a filtered set of records on an object tab. For this exam, focus on which tool fits each need.</p>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-1">The Salesforce Ecosystem</h3>
+                  <h3 className="font-semibold text-gray-900 mb-1">{certHeading('platform-foundations', 'page.7')}</h3>
                   <p>AppExchange is Salesforce&apos;s marketplace for apps and components. Some are free and some are paid, and they can be installed in an org. Trailhead is Salesforce&apos;s free learning site, with lessons, trails, badges, and hands-on Superbadges. The Trailblazer Community is a place to ask questions and share solutions. Learn the main product families and their general purpose: Sales Cloud, Service Cloud, Marketing Cloud, Experience Cloud, Tableau, MuleSoft, Slack, and Data 360.</p>
                 </div>
               </div>
@@ -190,29 +191,29 @@ export default function PlatformFoundationsCertBody({ slug }: { slug: string }) 
 
             {/* How to Pass */}
             <div id="scenario-tips" className="mt-12 rounded-xl border border-gray-100 bg-white p-6">
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Pass the Salesforce Platform Foundations Exam</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">{certHeading('platform-foundations', 'page.8')}</h2>
               <p className="text-sm text-gray-600 mb-5">
                 Many questions ask you to identify a Salesforce term or choose a feature for a simple business need. Learn the feature names and their purposes.
               </p>
               <div className="space-y-4 text-sm text-gray-700">
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-1">Core Data Model</h3>
+                  <h3 className="font-semibold text-gray-900 mb-1">{certHeading('platform-foundations', 'page.9')}</h3>
                   <p>Review Lead, Account, Contact, Opportunity, and Case. Understand lookup and master-detail relationships, and know what happens when you convert a Lead.</p>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-1">Automation</h3>
+                  <h3 className="font-semibold text-gray-900 mb-1">{certHeading('platform-foundations', 'page.10')}</h3>
                   <p>Use Flow Builder to automate steps, validation rules to prevent invalid data, and approval processes to request sign-off.</p>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-1">Users and Access</h3>
+                  <h3 className="font-semibold text-gray-900 mb-1">{certHeading('platform-foundations', 'page.11')}</h3>
                   <p>Profiles and permission sets control actions on objects and fields. Org-wide defaults, roles, and sharing rules control access to records.</p>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-1">Reports and Dashboards</h3>
+                  <h3 className="font-semibold text-gray-900 mb-1">{certHeading('platform-foundations', 'page.12')}</h3>
                   <p>Reports list or summarize records. Dashboards display report data visually. List views show filtered records on an object tab.</p>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900 mb-1">Salesforce Products and Tools</h3>
+                  <h3 className="font-semibold text-gray-900 mb-1">{certHeading('platform-foundations', 'page.13')}</h3>
                   <p>AppExchange offers apps, Trailhead offers learning, and sandboxes let teams test changes before putting them in production. Salesforce releases platform updates three times a year.</p>
                 </div>
               </div>
@@ -229,7 +230,7 @@ export default function PlatformFoundationsCertBody({ slug }: { slug: string }) 
             </div>
 
             <section className="mt-8 rounded-xl border border-blue-100 bg-blue-50/40 p-5 sm:p-6" aria-labelledby="next-certs-heading">
-              <h2 id="next-certs-heading" className="text-base font-semibold text-gray-900 mb-3">Next Certifications After Platform Foundations</h2>
+              <h2 id="next-certs-heading" className="text-base font-semibold text-gray-900 mb-3">{certHeading('platform-foundations', 'page.14')}</h2>
               <p className="text-sm text-gray-700 mb-2">Build on your platform foundations knowledge with these related Salesforce credentials:</p>
               <ul className="space-y-2 text-sm">
                 <li><Link href="/certifications/administrator" className="text-salesforce-blue font-medium hover:underline">Platform Administrator</Link></li>
@@ -241,7 +242,7 @@ export default function PlatformFoundationsCertBody({ slug }: { slug: string }) 
             </section>
 
             <section className="mt-8 rounded-xl border border-blue-100 bg-blue-50/40 p-5 sm:p-6" aria-labelledby="pf-guides-heading">
-              <h2 id="pf-guides-heading" className="text-base font-semibold text-gray-900 mb-3">Platform Foundations Study Resources</h2>
+              <h2 id="pf-guides-heading" className="text-base font-semibold text-gray-900 mb-3">{certHeading('platform-foundations', 'page.15')}</h2>
               <ul className="space-y-2 text-sm">
                 <li>
                   <Link href="#section-deep-dives" className="text-salesforce-blue font-medium hover:underline">

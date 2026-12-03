@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Marketing Cloud Engagement Developer exam for?",
     "personas": [
       {
         "label": "Marketing Cloud developers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Marketing Cloud Engagement Developer Exam Hard?",
     "summary": "This is a technical exam. It covers AMPscript and SSJS code, REST and SOAP integrations, and custom Journey Builder activities. Practical coding experience helps with both interpreting snippets and choosing an implementation.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Before scheduling, build several AMPscript emails and CloudPages, create SSJS Script Activities in Automation Studio, and make test REST API requests."
   },
   "examFormat": {
-    "heading": "Marketing Cloud Engagement Developer Exam Format Explained",
     "intro": "The exam is proctored online or at a test center. It includes scenario questions about data retrieval, language choice, and integration design.",
     "scenarioPercent": "About 50–60% of questions use scenarios. You may need to select an AMPscript function, choose between AMPscript and SSJS, or plan an API integration.",
     "bestWayToPass": [
@@ -62,54 +59,42 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Marketing Cloud Engagement Developer: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "AMPscript for data and content",
         "body": "Use Lookup to return a field value and LookupRows to return matching rows. Row and Field navigate a rowset, while FOR/NEXT iterates through it. IIF handles a short inline condition; IF/ELSEIF/ENDIF supports branching. TreatAsContentArea renders a named content area. HTTPGet and HTTPPost make HTTP requests, and DateAdd and DateParse support date work. Choose a function based on the data or personalization task."
       },
       {
-        "heading": "SSJS on the Marketing Cloud server",
         "body": "Server-Side JavaScript runs in Marketing Cloud contexts, not in the visitor’s browser. It can use JavaScript alongside platform features for HTTP requests, Data Extension work, and more involved processing. It is available in email, landing pages, and Automation Studio Script Activities. Know the roles of Platform.Load, HTTP.Post, Retrieve, and DataExtension.Add, and when AMPscript is simpler for email personalization."
       },
       {
-        "heading": "CloudPages and reusable content",
         "body": "CloudPages can host landing pages, microsites, and forms. A page can capture submitted fields into a Data Extension, including through Smart Capture. Personalized URLs can carry subscriber context for a prefilled experience. In Content Builder, dynamic content rules select different email content for different audiences. Shared content blocks let teams reuse personalization logic."
       },
       {
-        "heading": "REST and SOAP integration",
         "body": "Marketing Cloud REST endpoints cover work such as contacts, Data Extensions, and message sends. SOAP remains available for objects including Subscriber, List, and TriggeredSend. An integration obtains an OAuth 2.0 client-credentials access token and sends it as a Bearer token. Be able to select the API and endpoint that match the operation."
       },
       {
-        "heading": "Automation Studio scripts",
         "body": "A Script Activity runs SSJS as one step in an Automation Studio workflow. Teams use it for data handling, external requests, or checks that are awkward to express in SQL. Combine it with Query, Data Extract, and File Transfer activities as needed. Use try/catch and a suitable error log; account for activity run-time limits."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Marketing Cloud Engagement Developer Exam",
     "intro": "The exam checks whether you can build and maintain Marketing Cloud solutions with AMPscript, SSJS, APIs, and custom activities. Practice reading code and choosing a design for a concrete requirement.",
     "blocks": [
       {
-        "heading": "AMPscript Proficiency",
         "body": "Know how to retrieve and update Data Extension data, use conditions and date or string functions, and place AMPscript in email fields and content."
       },
       {
-        "heading": "Server-Side JavaScript (SSJS)",
         "body": "Review SSJS in CloudPages and Script Activities, including Platform.Load and the Core library patterns for working with rows. Distinguish server-side code from browser JavaScript."
       },
       {
-        "heading": "REST & SOAP API Usage",
         "body": "Study REST resources for contacts, messaging, and data, plus OAuth client-credentials authentication. Recognize SOAP use cases too."
       },
       {
-        "heading": "Query Activities & Data Extensions",
         "body": "Practice Automation Studio SQL, joins, and destination actions such as overwrite and append."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Marketing Certifications",
     "intro": "These credentials build on related Marketing Cloud and marketing automation skills.",
     "links": [
       {

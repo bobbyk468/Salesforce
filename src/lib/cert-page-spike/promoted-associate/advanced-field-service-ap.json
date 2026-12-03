@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Advanced Field Service AP exam?",
     "personas": [
       {
         "label": "Field Service leaders",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Advanced Field Service AP exam?",
     "summary": "The exam goes deeper into scheduling design and optimization than the consultant-level credential. Be ready to explain how policies, work rules, service objectives, and optimization options affect a schedule.",
     "bullets": [
       "<strong>46 scored questions</strong> in 75 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice troubleshooting schedules in a Field Service org. For each unscheduled appointment, identify the applicable rule, resource constraint, or objective. Confirm current exam requirements in the official guide before registering."
   },
   "examFormat": {
-    "heading": "Advanced Field Service AP exam format",
     "intro": "The exam is proctored online. Questions focus on advanced scheduling and field operations.",
     "scenarioPercent": "Many questions describe a scheduling or service problem, such as excessive travel or a job that needs multiple technicians, and ask which configuration should change.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Advanced Field Service AP: core concepts",
     "blocks": [
       {
-        "heading": "Scheduling Policies and Optimization",
         "body": "A scheduling policy combines work rules and service objectives. Work rules define constraints, such as required skills, territory, or availability. Service objectives rank the resources that meet those constraints, for example by travel time or arrival window. Optimization can improve schedules across appointments. Global optimization can plan a broader set of upcoming appointments, in-day optimization can respond to changes during the day, and resource schedule optimization can improve an individual technician’s schedule. Choose the mode that matches the scope and timing of the problem."
       },
       {
-        "heading": "Work Orders, Work Types, and Appointments",
         "body": "A work order describes the service job. A work type can provide a reusable configuration such as duration, required skills, or whether an appointment is created. The service appointment is the scheduled visit. Dependencies can order multiple appointments, while multi-day work supports jobs that span several days. A service crew or multiple assigned resources can support work that requires more than one person."
       },
       {
-        "heading": "Assets and Maintenance Plans",
         "body": "Assets represent products installed at customer locations. A maintenance plan can generate work orders on a recurring schedule for one or more assets. Plan settings can control the generation horizon and grouping. Asset history helps teams review prior visits and parts used. Warranty and entitlement information can help determine which service is covered."
       },
       {
-        "heading": "Inventory and Parts",
         "body": "Locations can represent warehouses, depots, or technician vehicles. Product items track stock at a location. Product requests ask for parts, transfers move them between locations, and product consumed records parts used on a job. Where configuration supports it, required parts on a work type can help scheduling account for technician inventory."
       },
       {
-        "heading": "Mobile Work and Offline Access",
         "body": "The Field Service mobile app lets technicians review assignments, update work orders, capture signatures, and record time or parts. Offline work depends on downloading the required data to the device ahead of time, then syncing changes when connectivity returns. Administrators control what is primed. Mobile flows can add guided steps such as checklists, and status updates help dispatchers see current field progress."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Advanced Field Service AP exam",
     "intro": "First decide whether the issue is a hard scheduling constraint, a preference, a complex appointment, or a field execution need. Then select the configuration that owns it.",
     "blocks": [
       {
-        "heading": "Select an Optimization Scope",
         "body": "Use broad optimization for a set of upcoming appointments, in-day optimization to respond to changes today, and resource schedule optimization for one technician’s schedule."
       },
       {
-        "heading": "Model Complex Appointments",
         "body": "Use dependencies for work that must happen in sequence, multi-day scheduling for jobs spanning days, and crews or multiple resources for work requiring several people."
       },
       {
-        "heading": "Plan Resource Capacity",
         "body": "Capacity-based resources can be scheduled by a quantity such as hours or jobs within a period, rather than only by a specific appointment slot."
       },
       {
-        "heading": "Measure Field Service Results",
         "body": "Use measures such as first-time fix, travel time, utilization, and on-time arrival to understand service performance and scheduling outcomes."
       },
       {
-        "heading": "Configure the Mobile Experience",
         "body": "Choose offline data priming deliberately, use mobile flows for guided tasks, and keep technician status current for dispatchers."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials after Advanced Field Service AP",
     "intro": "Continue with a Field Service, service operations, or Salesforce architecture credential.",
     "links": [
       {

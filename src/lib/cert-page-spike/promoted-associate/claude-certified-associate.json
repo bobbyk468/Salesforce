@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Claude Certified Associate exam?",
     "personas": [
       {
         "label": "Business Professionals",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Claude Certified Associate exam hard?",
     "summary": "CCAO-F is presented as an entry-level exam, but it still tests practical judgment. You need to spot incorrect answers, choose a suitable Claude model, and understand when sensitive data needs stronger controls.",
     "bullets": [
       "<strong>720/1000 passing score</strong>: you need consistent accuracy across all seven domains, not just strength in one area.",
@@ -27,7 +25,6 @@
     "passRateGuidance": "You may be ready when you can spot errors in Claude’s responses and explain why one prompt works better than another."
   },
   "examFormat": {
-    "heading": "Claude Certified Associate exam format",
     "intro": "The exam is proctored online. Here is what to expect:",
     "scenarioPercent": "Most questions describe a team, a task, and a limit. Choose the approach that best meets the need. The exam focuses on how to use Claude, not memorizing definitions.",
     "bestWayToPass": [
@@ -57,58 +54,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Claude Certified Associate: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Writing Prompts That Get Reliable Results",
         "body": "Give Claude a clear task, useful background, and the format you want. Questions may describe work such as drafting a report summary, comparing vendors, or turning meeting notes into action items. Choose a prompt that gives enough information to produce a useful answer."
       },
       {
-        "heading": "Catching Mistakes in AI Output",
         "body": "Claude can make up facts, leave out important points, or give advice that conflicts with a source document. Decide whether to use the answer, correct it, or ask Claude to try again with better instructions or sources."
       },
       {
-        "heading": "Choosing the Right Claude Product and Model",
         "body": "Claude is available as a web and desktop app, a coding tool, an API, and a business product with team controls. The model options trade speed and cost against depth: Haiku is described as fast for high-volume tasks, Sonnet as a balance, and Opus for difficult reasoning or creative work."
       },
       {
-        "heading": "Setting Up Projects and Knowledge Sources",
         "body": "A Claude Project is a reusable workspace for instructions and reference files. Know how a Project differs from one conversation, how its files affect responses, and how to handle conflicts between Project instructions and a request in the conversation."
       },
       {
-        "heading": "Data Sensitivity and Responsible Use",
         "body": "Before sharing information with an AI tool, check how sensitive it is. Understand the data controls available in consumer and enterprise products, and know when a person should review a response before it reaches a customer."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to pass the Claude Certified Associate exam",
     "intro": "Questions describe a team, a task, and a limit, then ask what to do. Practice with Claude in daily work, and learn when its answers need more checking.",
     "blocks": [
       {
-        "heading": "Treat Prompts Like Mini-Briefs",
         "body": "Write a prompt like a short brief: state the goal, add context, and describe the output you need. Practice using examples and asking for step-by-step work. Good prompts give Claude the information it needs."
       },
       {
-        "heading": "Build Your Error-Spotting Instinct",
         "body": "Practice checking Claude’s answers. Ask about calculations, facts, and data comparisons where you know the expected result, then verify each claim."
       },
       {
-        "heading": "Map Each Product to a Use Case",
         "body": "Choose a product for the task: Claude.ai for occasional individual work; a shared Project for team instructions; the API for automated database workflows; Claude Code for development work."
       },
       {
-        "heading": "Know the Governance Boundaries",
         "body": "For confidential contracts, personal data, or regulated information, follow your organization’s data rules and use the needed enterprise safeguards. Prefer the option that limits exposure."
       },
       {
-        "heading": "Practice Across Real Workflows",
         "body": "Practice with real tasks for two weeks before taking the exam. Draft emails, summarize documents, compare options, and review each result."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After Claude Associate",
     "intro": "After earning the Associate credential, advance to role-specific Claude certifications:",
     "links": [
       {

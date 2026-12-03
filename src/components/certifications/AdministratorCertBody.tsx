@@ -1,3 +1,4 @@
+import { certHeading } from '@/lib/cert-headings'
 import { serializeJsonLd } from '@/lib/serialize-json-ld'
 import { getPracticeQuestionsForExam, hasImportedPracticeQuestions } from '@/lib/git-practice-questions'
 import Link from '@/components/AppLink'
@@ -102,7 +103,7 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
             Independent study resource &bull; Check the current Salesforce exam guide before booking
           </p>
           <h1 className="text-xl sm:text-2xl lg:text-3xl font-bold leading-tight mb-3">
-            Salesforce Certified Platform Administrator (Plat-Admn-201 / ADM-201) Exam Questions &amp; Study Guide
+            {certHeading('administrator', 'page.1')}
           </h1>
           <CertNamingLead slug={slug} />
           <LastUpdated tone="on-dark" />
@@ -138,7 +139,7 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
             {/* Who this is for (persona-based study paths) */}
             <section className="mb-8 rounded-xl border border-gray-100 bg-gray-50/50 p-5 sm:p-6" aria-labelledby="who-this-is-for-heading">
               <h2 id="who-this-is-for-heading" className="text-lg font-bold text-gray-900 mb-3">
-                Who is the ADM-201 for?
+                {certHeading('administrator', 'page.2')}
               </h2>
               <ul className="space-y-2 text-sm text-gray-700">
                 <li><strong className="text-gray-900">Beginners:</strong> You are new to CRM or Trailhead and want to learn the basics of Salesforce administration.</li>
@@ -197,7 +198,7 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
             {/* Is ADM-201 Hard? + Pass rate guidance (targets high-volume search query + builds trust) */}
             <details id="is-adm-201-hard" className="group mt-8 rounded-xl border border-gray-100 bg-white p-5 sm:p-6" open>
               <summary className="cursor-pointer list-none">
-                <h2 className="text-lg font-bold text-gray-900">Is the Salesforce Platform Administrator (Plat-Admn-201) Exam Hard?</h2>
+                <h2 className="text-lg font-bold text-gray-900">{certHeading('administrator', 'page.3')}</h2>
               </summary>
               <div className="hidden group-open:block lg:block">
                 <p className="text-sm text-gray-700 mb-3">
@@ -221,7 +222,7 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
             {/* ADM-201 Exam Format Explained, targets "ADM-201 exam format" + "scenario-based questions" queries */}
             <details id="exam-format" className="group mt-8 rounded-xl border border-gray-100 bg-white p-5 sm:p-6" open>
               <summary className="cursor-pointer list-none">
-                <h2 className="text-lg font-bold text-gray-900">Salesforce Platform Administrator Exam Format Explained</h2>
+                <h2 className="text-lg font-bold text-gray-900">{certHeading('administrator', 'page.4')}</h2>
               </summary>
               <div className="hidden group-open:block lg:block">
                 <p className="text-sm text-gray-700 mb-3">
@@ -247,7 +248,7 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
                   </div>
                 </div>
 
-                <h3 className="text-base font-semibold text-gray-900 mb-2">How Many Questions Are Scenario-Based?</h3>
+                <h3 className="text-base font-semibold text-gray-900 mb-2">{certHeading('administrator', 'page.5')}</h3>
                 <p className="text-sm text-gray-700 mb-3">
                   Some questions describe a business need and ask you to select a Salesforce feature or action. Others check your knowledge of setup and platform features. Salesforce does not publish an exact scenario-question percentage.
                 </p>
@@ -255,7 +256,7 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
                   Practise in a free Salesforce Developer Edition org. Setting up features yourself helps you explain when to use them and why they fit a requirement.
                 </p>
 
-                <h3 className="text-base font-semibold text-gray-900 mb-2">Is ADM-201 Harder Than Platform App Builder?</h3>
+                <h3 className="text-base font-semibold text-gray-900 mb-2">{certHeading('administrator', 'page.6')}</h3>
                 <p className="text-sm text-gray-700">
                   Administrator covers a broad range of setup and administration topics. Platform App Builder focuses more on designing custom apps, data models, and business logic. Your experience will affect which exam feels harder. You can compare these topics before choosing{' '}
                   <Link href="/certifications/app-builder" className="text-salesforce-blue font-medium hover:underline">
@@ -282,13 +283,13 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
 
             <section id="adm201-traps" className="mt-8 rounded-xl border border-amber-100 bg-amber-50/40 p-5 sm:p-6">
               <p className="text-xs font-semibold uppercase tracking-wide text-amber-700 mb-2">Exam reviewer notes</p>
-              <h2 className="text-lg font-bold text-gray-900 mb-3">Platform Administrator Exam Traps and Readiness Checklist</h2>
+              <h2 className="text-lg font-bold text-gray-900 mb-3">{certHeading('administrator', 'page.7')}</h2>
               <p className="text-sm text-gray-700 mb-5">
                 On a scenario question, several features may look useful. Read the requirement carefully and choose the one that meets its specific conditions.
               </p>
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
                 <div className="rounded-lg border border-white bg-white/80 p-4">
-                  <h3 className="text-base font-semibold text-gray-900 mb-3">Common traps to avoid</h3>
+                  <h3 className="text-base font-semibold text-gray-900 mb-3">{certHeading('administrator', 'page.8')}</h3>
                   <div className="space-y-3 text-sm text-gray-700">
                     <div>
                       <p className="font-medium text-gray-900">Profiles vs permission sets vs roles</p>
@@ -309,7 +310,7 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
                   </div>
                 </div>
                 <div className="rounded-lg border border-white bg-white/80 p-4">
-                  <h3 className="text-base font-semibold text-gray-900 mb-3">Signs you may be ready to book</h3>
+                  <h3 className="text-base font-semibold text-gray-900 mb-3">{certHeading('administrator', 'page.9')}</h3>
                   <ul className="space-y-2 text-sm text-gray-700 list-disc list-inside">
                     <li>You can score at least 80% on three timed practice tests without using notes.</li>
                     <li>You can explain why each answer fits or does not fit, especially for security and automation.</li>
@@ -352,26 +353,26 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
 
           {/* Key Concepts */}
           <div id="key-concepts" className="mt-12 rounded-xl border border-gray-100 bg-white p-6">
-            <h2 className="text-2xl font-bold text-gray-900 mb-4">Salesforce Platform Administrator: Key Concepts for the Exam</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-4">{certHeading('administrator', 'page.10')}</h2>
             <div className="space-y-4 text-sm text-gray-700">
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Objects, Fields & Data Model</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('administrator', 'page.11')}</h3>
                 <p>Standard objects such as Account, Contact, Lead, Opportunity, and Case store common business records. Custom objects store data specific to your organization. Review field types and relationships, including lookup and master-detail. A roll-up summary can count or summarize detail records, and a junction object connects two objects in a many-to-many relationship.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Security Model: Profiles, Permission Sets, Roles & Sharing</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('administrator', 'page.12')}</h3>
                 <p>Org-wide defaults set the baseline for record access. Roles, sharing rules, and manual sharing can grant additional access where applicable. Profiles and permission sets control object and field permissions separately. Practise diagnosing whether a user needs permission to the object, field, or particular record.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Automation: Flows, Approval Processes & Email Alerts</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('administrator', 'page.13')}</h3>
                 <p>Record-triggered flows respond to record changes. A before-save flow can update the triggering record; an after-save flow can also work with related records. Scheduled flows run at specified times. Approval processes route work to people for a decision, and email alerts send messages from templates. Practise selecting a tool for each requirement.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Reports, Dashboards & List Views</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('administrator', 'page.14')}</h3>
                 <p>A report type determines the records and fields available for a report. Tabular reports list rows; summary reports group them; matrix reports group rows and columns; and joined reports combine blocks. Dashboards display report data as charts or other components. Check the running user to understand which data a dashboard displays. List views provide filtered record lists, while report subscriptions can deliver results by email.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Sales & Service Cloud Fundamentals</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('administrator', 'page.15')}</h3>
                 <p>Lead conversion creates or links an account and contact, and can also create an opportunity. Opportunity stages and probability support forecasting. Service teams track requests as cases, which can arrive through channels such as email or web forms. Review queues, assignment rules, escalation rules, entitlements, and milestones for routing and managing service work.</p>
               </div>
             </div>
@@ -379,10 +380,10 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
 
           {/* Official blueprint subtopics not otherwise covered: Dec 2025 outline refresh */}
           <div id="blueprint-deep-dive" className="mt-12 rounded-xl border border-gray-100 bg-white p-6">
-            <h2 className="text-2xl font-bold text-gray-900 mb-4">Official Exam Objectives: Additional Coverage by Domain</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-4">{certHeading('administrator', 'page.16')}</h2>
             <div className="space-y-5 text-sm text-gray-700">
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Configuration and Setup (15%)</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('administrator', 'page.17')}</h3>
                 <div className="space-y-2">
                   <p><strong>Freezing vs. deactivating users:</strong> Users can never be deleted in Salesforce. Use Freeze to immediately block a departing employee from logging in while you reassign their records, queues, and dashboard running-user dependencies; use Deactivate once cleanup is complete to free up their user license.</p>
                   <p><strong>Permission set groups &amp; muting permission sets:</strong> Salesforce recommends minimum-access profiles paired with reusable permission sets bundled into persona-based permission set groups. A muting permission set inside a group removes specific permissions for that group without modifying the underlying permission sets.</p>
@@ -390,7 +391,7 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
                 </div>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Productivity and Collaboration (10%)</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('administrator', 'page.18')}</h3>
                 <div className="space-y-2">
                   <p><strong>Shared Activities:</strong> Enabling Shared Activities allows users to relate up to 50 contacts (alongside 1 primary contact and 1 Related To / WhatId record) to a single task or event.</p>
                   <p><strong>Sandbox email deliverability:</strong> Newly refreshed sandboxes default to System email only, which blocks outbound Flow and workflow test emails. Set Setup &rarr; Deliverability &rarr; Access Level to All email when testing email notifications in a sandbox.</p>
@@ -398,7 +399,7 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
                 </div>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Agentforce (8%)</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('administrator', 'page.19')}</h3>
                 <div className="space-y-2">
                   <p><strong>Agentforce Builder architecture:</strong> An agent consists of a role/description, topics (also called subagents, defining the category of job to be done and classification instructions), and actions (Flows, Apex, Prompt Builder templates, or standard actions).</p>
                   <p><strong>Testing &amp; maintenance:</strong> Admins refine topic instructions and action descriptions when an agent selects the wrong action, adjust tone or grounding in Prompt Builder, and validate changes using Conversation Preview in Agentforce Builder for interactive testing and the Testing Center for batch evaluation before activating.</p>
@@ -418,29 +419,29 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
 
           {/* How to Pass Scenario Strategy */}
           <div id="scenario-tips" className="mt-12 rounded-xl border border-gray-100 bg-white p-6">
-            <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Pass the Salesforce Certified Platform Administrator Exam</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-4">{certHeading('administrator', 'page.20')}</h2>
             <p className="text-sm text-gray-600 mb-5">
               Practise matching a business need to a Salesforce feature. Read each scenario carefully and identify any limits on the solution.
             </p>
             <div className="space-y-4 text-sm text-gray-700">
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Know Your Automation Toolkit</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('administrator', 'page.21')}</h3>
                 <p>Compare record-triggered flows, approval processes, and scheduled flows. Practise choosing a tool for a record change, human approval, or scheduled task.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Data &amp; Analytics (17%) and Security/Automation (15% Each) Drive 62% of Your Score</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('administrator', 'page.22')}</h3>
                 <p>Review org-wide defaults, roles, sharing rules, profiles, and permission sets. For each scenario, decide whether the user needs access to an object, a field, or a specific record.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Reports vs. Dashboards</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('administrator', 'page.23')}</h3>
                 <p>Compare tabular, summary, matrix, and joined reports. Review how source reports and the dashboard running user affect the data viewers see.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Data Management Fundamentals</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('administrator', 'page.24')}</h3>
                 <p>Practise choosing between Data Import Wizard and Data Loader. Review field permissions, validation rules, and duplicate management as separate controls.</p>
               </div>
               <div>
-                <h3 className="font-semibold text-gray-900 mb-1">Read Every Question for the Key Constraint</h3>
+                <h3 className="font-semibold text-gray-900 mb-1">{certHeading('administrator', 'page.25')}</h3>
                 <p>Look for conditions such as “without code” or “minimum configuration.” Use those limits to rule out choices that do not meet the requirement.</p>
               </div>
             </div>
@@ -462,7 +463,7 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
 
             {/* ADM-201 related guides, always-visible internal links */}
             <section className="mt-8 rounded-xl border border-blue-100 bg-blue-50/40 p-5 sm:p-6" aria-labelledby="adm201-guides-heading">
-              <h2 id="adm201-guides-heading" className="text-base font-semibold text-gray-900 mb-3">ADM-201 Study Resources</h2>
+              <h2 id="adm201-guides-heading" className="text-base font-semibold text-gray-900 mb-3">{certHeading('administrator', 'page.26')}</h2>
               <ul className="space-y-2 text-sm">
                 <li>
                   <Link href="#section-deep-dives" className="text-salesforce-blue font-medium hover:underline">

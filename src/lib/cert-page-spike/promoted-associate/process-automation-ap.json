@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who was the Process Automation AP exam for?",
     "personas": [
       {
         "label": "Salesforce admins",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Can I still take the Process Automation AP exam?",
     "summary": "No. Salesforce ended registration for this exam on July 24, 2026, and the last exam date was August 31, 2026. Salesforce plans to retire the credential on February 1, 2027.",
     "bullets": [
       "<strong>Registration has ended.</strong> Salesforce no longer offers this exam for booking.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "You cannot book this exam now. For your existing credential status and next steps, check Salesforce’s official certification retirement information."
   },
   "examFormat": {
-    "heading": "What Was the Process Automation AP Exam Format?",
     "intro": "Salesforce no longer offers this exam. The details below describe its former format for reference.",
     "scenarioPercent": "Questions often described a business need, such as changing a field when a record is saved or sending a reminder later, then asked which automation tool or setting fit.",
     "bestWayToPass": [
@@ -57,58 +54,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Process Automation AP: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Flow Types and When They Run",
         "body": "**Record-triggered flows** run when a record is created, updated, or deleted. A **before-save flow** can quickly change fields on the record that started it. An **after-save flow** can update related records, send emails, and run actions. **Scheduled paths** run later, such as three days after a Case opens. **Screen flows** guide a user through steps. **Schedule-triggered flows** process groups of records at set times. **Autolaunched flows** start from another flow, Apex, or a button. **Platform event-triggered flows** run when an event occurs."
       },
       {
-        "heading": "Reusable and Advanced Flow Patterns",
         "body": "Use **subflows** to reuse logic in multiple flows. Use **collections** to work with many records: collect records in a loop, then update them together after the loop. **Decision** elements send a flow down different paths. An **asynchronous path** moves slow work, such as an external call, outside the main transaction. **Flow Orchestration** coordinates a process with several steps and people, such as onboarding. Use clear entry conditions so a flow runs only when needed."
       },
       {
-        "heading": "Approvals and Service Targets",
         "body": "**Approval processes** route records such as discounts or expenses to people who can approve or reject them. Newer **Flow approvals** can support more flexible routing. In Service Cloud, **entitlements** and **milestones** track service targets, such as responding within four hours. Milestone actions can notify or escalate as a deadline approaches. Choose the tool that fits the process instead of putting every task into one flow."
       },
       {
-        "heading": "When to Use Apex",
         "body": "Flow handles many automation needs. **Apex** may be a better choice for very complex logic, heavy processing across large data sets, or tasks Flow cannot do. When an object has both Apex triggers and flows, learn the **order of execution**. Before-save flows run before before triggers; after-save flows run after after triggers. Too many automations on one object can be hard to maintain. Organize them by trigger type and use clear entry conditions."
       },
       {
-        "heading": "Testing, Debugging, and Deployment",
         "body": "Use **Debug** in Flow Builder to step through a flow and inspect values. **Flow tests** check how record-triggered flows behave and can run before deployment. Add **fault paths** to elements that may fail, so the flow can log an error or notify someone. Deploy flows with change sets, Salesforce CLI, or DevOps Center, then activate the right version. Older workflow rules and Process Builder processes can be moved to Flow with the Migrate to Flow tool where it helps."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "Process Automation AP: Topics the Exam Covered",
     "intro": "Salesforce no longer offers this exam. These topics summarize the automation skills it assessed.",
     "blocks": [
       {
-        "heading": "Choose a Flow Type",
         "body": "Use record-triggered flows for record changes, schedule-triggered flows for work at set times, screen flows for guided user steps, and autolaunched flows when another tool starts the flow."
       },
       {
-        "heading": "Before-Save or After-Save",
         "body": "Use before-save flows to update fields on the triggering record. Use after-save flows for related records, email, and other actions."
       },
       {
-        "heading": "Handle Errors",
         "body": "Add fault paths to data and action elements. Log errors or notify an admin so problems are not missed."
       },
       {
-        "heading": "Work with Record Collections",
         "body": "Collect records in a loop, then update them together after the loop to avoid repeated operations."
       },
       {
-        "heading": "Test and Deploy Flows",
         "body": "Use Debug and Flow tests before deployment. After deployment, activate the correct flow version."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related Certifications to Consider",
     "intro": "Good next steps after Process Automation:",
     "links": [
       {

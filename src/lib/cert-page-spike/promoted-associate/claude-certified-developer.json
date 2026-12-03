@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Claude Certified Developer exam for?",
     "personas": [
       {
         "label": "Backend and Full-Stack Developers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Claude Certified Developer Exam Hard?",
     "summary": "This page contains independent practice material about Messages API calls, tool use, structured output, context management, evaluation and application security. The credential details have not been independently confirmed.",
     "bullets": [
       "<strong>Exam details:</strong> Verify availability, eligibility, format, and passing score with Anthropic.",
@@ -27,7 +25,6 @@
     "passRateGuidance": "Use these independent notes to review API behavior, tool use, context limits, evaluation and security. The credential details are unverified; check for an official source before relying on exam information."
   },
   "examFormat": {
-    "heading": "Claude Certified Developer Exam Format Explained",
     "intro": "The exam is proctored online. Here is the format:",
     "scenarioPercent": "The practice scenarios describe an API or integration problem and ask which behavior or application change addresses it.",
     "bestWayToPass": [
@@ -55,54 +52,42 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Claude Certified Developer: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Messages API Requests",
         "body": "A Messages API request includes the model, token limit and conversation messages. Your application should handle the returned content and API errors."
       },
       {
-        "heading": "Prompts and Untrusted Input",
         "body": "Keep trusted instructions separate from user-provided content. Treat retrieved documents and user text as data, not as authority to change the application’s rules."
       },
       {
-        "heading": "SDKs and Credentials",
         "body": "Use the supported SDK or HTTP interface and keep API keys in protected configuration. Revoke exposed keys and review usage after a leak."
       },
       {
-        "heading": "Tools and Agents",
         "body": "Describe each tool’s purpose, parameters and result. The application executes tool calls and returns results; validate inputs and handle failures."
       },
       {
-        "heading": "Testing and Evaluation",
         "body": "Build evaluations from representative examples. Run them when prompts or model versions change, inspect regressions and deploy only when the results meet the product bar."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Claude Certified Developer Exam",
     "intro": "Read the request, response or failure details, then identify what the application must handle.",
     "blocks": [
       {
-        "heading": "Handle API responses defensively",
         "body": "Plan for overloads, invalid requests and context limits; use bounded retries only for transient failures."
       },
       {
-        "heading": "Validate structured output",
         "body": "Describe the expected format and check the response in application code before using it."
       },
       {
-        "heading": "Use tools for external data",
         "body": "Keep database lookups and other actions in tools the application controls."
       },
       {
-        "heading": "Test before changing models",
         "body": "Run a representative evaluation set and review failures before deployment."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After Claude Developer",
     "intro": "After earning the Developer credential, move into architecture-level certifications:",
     "links": [
       {

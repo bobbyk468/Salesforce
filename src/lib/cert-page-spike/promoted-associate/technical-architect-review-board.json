@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should prepare for the Technical Architect Review Board?",
     "personas": [
       {
         "label": "Candidates who passed the evaluation",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Technical Architect Review Board?",
     "summary": "The review board is the final CTA stage and a demanding architecture assessment. You receive an enterprise scenario, design a solution, present it, and defend your choices to a panel of Certified Technical Architects. There is no question paper or score for platform knowledge alone.",
     "bullets": [
       "<strong>Live presentation and defence.</strong> Explain your architecture and answer detailed questions.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Candidates often prepare by completing several mock boards with practising CTAs. Practise presenting and defending a design aloud; platform knowledge by itself is not enough."
   },
   "examFormat": {
-    "heading": "What happens at the Technical Architect Review Board?",
     "intro": "The board is a scenario-based presentation followed by a defence. Prepare for these parts of the day:",
     "scenarioPercent": "Three hours to prepare, 45 minutes to present, and 40 minutes for questions.",
     "bestWayToPass": [
@@ -60,58 +57,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Technical Architect Review Board: preparation guide",
     "blocks": [
       {
-        "heading": "How the board works",
         "body": "You receive a scenario about a company, including its goals, systems, constraints, and problems. You prepare an architecture, present it to a panel, and answer extended questions. The judges test whether the solution meets the requirements, holds together, and can be defended under pressure. They are evaluating the required areas, not calculating a percentage score."
       },
       {
-        "heading": "Design for the stated needs",
         "body": "Address the scenario in front of you. Cover the data model and expected volume, record access for internal and external users, integrations and data direction, release practices, and licences. Prefer standard features where they fit and explain any custom work. Keep the design proportionate: every unnecessary component adds cost and creates another decision to defend."
       },
       {
-        "heading": "Present for a mixed audience",
         "body": "Explain the business outcome and solution outline first, then work through a consistent structure. Use diagrams that are readable and easy to discuss. Manage time so you reach each required area, including licensing and release management. Present in terms a business sponsor can follow; communication is part of the assessment."
       },
       {
-        "heading": "Respond to the panel",
         "body": "Expect questions that challenge choices or introduce new complications. For each important decision, know the requirement it supports, the alternative you rejected, and the trade-off you accepted. Reconsider a choice when an argument is sound; calmly defend it when your reasoning still holds. If you do not know something, say so and explain how you would find out rather than guessing."
       },
       {
-        "heading": "Common failure patterns",
         "body": "Candidates can miss stated requirements, include components they cannot justify, ignore trade-offs, or run out of time before covering every area. These problems reflect judgement and presentation as much as technical knowledge. A repeatable structure and full mock-board practice help expose them before the assessment."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Technical Architect Review Board",
     "intro": "The panel expects you to design within constraints and explain your choices when challenged. Practise the presentation and discussion, not only the technical topics.",
     "blocks": [
       {
-        "heading": "Use a consistent outline",
         "body": "Cover data, security and sharing, integration, delivery lifecycle, and licensing in the same order so you do not forget an area."
       },
       {
-        "heading": "Explain every component",
         "body": "For each item in the architecture, identify the requirement it serves and the alternative you considered."
       },
       {
-        "heading": "Raise risks and mitigations",
         "body": "Explain trade-offs yourself. Acknowledging limits shows that you assessed the design."
       },
       {
-        "heading": "Answer the challenge",
         "body": "Listen to the question and address it directly instead of repeating a prepared answer."
       },
       {
-        "heading": "Practise mock boards",
         "body": "Ask experienced architects to interrupt and question your decisions during rehearsal."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Architect Certifications",
     "intro": "Where this sits in the CTA path:",
     "links": [
       {

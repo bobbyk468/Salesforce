@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Administrator exam?",
     "personas": [
       {
         "label": "Hands-on practitioners",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Administrator exam hard?",
     "summary": "This practice test helps you prepare for ADM-201. Practical Salesforce experience helps because many questions ask you to choose the best setup, design, or troubleshooting step for a situation.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Aim for at least 80% on timed practice sets before you book. If you score below that, review the topics with the most questions first. Then retry the questions and explain why each wrong option is wrong."
   },
   "examFormat": {
-    "heading": "Administrator exam format",
     "intro": "The Administrator exam is timed. Use these details to plan your pace and practice.",
     "scenarioPercent": "Many questions describe a business need and offer several possible Salesforce solutions. Choose the safest option that is easiest to maintain for the Administrator role.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "ADM-201 Practice Test: Key Concepts to Review",
     "blocks": [
       {
-        "heading": "Data Model & Object Relationships",
         "body": "The ADM-201 practice exam covers data modeling. Know how Master-Detail differs from Lookup: Master-Detail supports cascade delete and roll-up summaries, and the child record inherits the parent record’s sharing. A Lookup does not support cascade delete or roll-up summaries, and its records can have separate sharing. External IDs help match records with an outside system and support upsert operations. Schema Builder lets you view and create objects and relationships on a visual canvas. Junction objects create many-to-many relationships. Compound fields, such as Address and Geolocation, store several related values in one field. Expect about 3–5 data model questions in each practice set."
       },
       {
-        "heading": "Security & Access Control",
         "body": "Object-level security controls which records a user can create, read, edit, or delete. Profiles and Permission Sets grant these permissions. Field-level security controls access to each field. Record-level access is controlled by OWD, the Role Hierarchy, Sharing Rules, Manual Sharing, and Teams. Follow least privilege: start with limited access and grant more only when needed. Login Hours and Login IP Ranges limit when and where users can sign in. Connected Apps and OAuth control API access. Delegated Administration lets selected non-admin users manage certain user groups. Questions may describe what a user can see and ask which setting to change."
       },
       {
-        "heading": "Automation & Process Logic",
         "body": "Flows are the main tool for most ADM-201 automation questions. Record-Triggered Flows run before or after a record is saved. Screen Flows guide users through a process. Scheduled Flows run at a set time, and Autolaunched Flows are called by other automation. Validation Rules stop a record from saving when it fails a condition. Formula fields calculate values and update automatically; users cannot edit them directly. Roll-Up Summary fields total or count child records on a parent. Default field values fill in fields on new records. Cross-Object Formulas can use fields from parent records: up to five levels through Lookup relationships, and one level through Master-Detail relationships from child to parent."
       },
       {
-        "heading": "Reports & Dashboards for Practice Questions",
         "body": "Questions often ask who can see dashboard data. A standard dashboard uses its Running User’s access, so viewers see data available to that user. Dynamic Dashboards let each viewer see data based on their own access; you can have up to five, and viewers need the “Run Reports” permission. Dashboard components, such as charts, gauges, tables, and metrics, use a source report. Report Schedules can run reports and email the results on a schedule. Custom Report Types set which objects and relationships report builders can use. Bucket fields group report values without creating a formula field."
       },
       {
-        "heading": "AppExchange & Change Management",
         "body": "AppExchange packages are either Managed (made by a provider, protected, and upgradeable) or Unmanaged (source can be edited, with no upgrades). Install packages in a sandbox first and check their requested permissions before installing them in production. Change Sets move metadata between orgs in the same Salesforce environment, such as from a sandbox to production. Developer sandboxes have little data; Developer Pro sandboxes have more storage; Partial Copy sandboxes contain a subset of data; Full sandboxes copy all data. A deployment may follow this path: build in a sandbox, test, then deploy with a Change Set, Metadata API, or Salesforce CLI."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to pass this ADM-201 practice test",
     "intro": "Use this page as a short mock exam. The questions have the same kind of scenarios, four options, and time pressure as ADM-201. After each attempt, check the difficulty heatmap to find the exam topics that need work. Review the matching key concepts above before trying another set.",
     "blocks": [
       {
-        "heading": "Simulate real exam pacing",
         "body": "Answer a full set in one sitting without **Trailhead**, notes, or search. The exam tests how quickly you can recognize patterns in sharing, Flow versus older automation, and report formats. Practicing without lookups helps you recall these concepts."
       },
       {
-        "heading": "Review every explanation",
         "body": "For each incorrect answer, read the explanation and note why the other options do not fit. ADM-201 may offer similar choices, such as Lookup versus **Master-Detail**, Profile versus Permission Set, or **OWD** versus Sharing Rule. This helps you avoid the same mistake when a question is worded differently."
       },
       {
-        "heading": "Drill weak sections from the heatmap",
         "body": "After two or three attempts, check whether most mistakes come from Automation or Security. If they do, pause the practice questions and study that topic. Then return and check whether your heatmap improves."
       },
       {
-        "heading": "Pair with the full administrator guide",
         "body": "If a topic stays red on the heatmap, use the main Platform Administrator page to review the study plan, exam topic weights, and FAQs. Then return to this practice test to check your progress."
       },
       {
-        "heading": "Book the real exam when scores stabilize",
         "body": "Aim to score well above the practice passing mark on several timed attempts in a row. Consistent scores are a stronger sign of readiness than one high score."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications to Consider",
     "intro": "After this certification, common next steps in the admin track or consultant track:",
     "links": [
       {

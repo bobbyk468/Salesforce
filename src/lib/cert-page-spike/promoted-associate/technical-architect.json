@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should pursue the Technical Architect credential?",
     "personas": [
       {
         "label": "Experienced Salesforce architects",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How difficult is the Technical Architect assessment?",
     "summary": "Technical Architect is Salesforce’s most advanced credential and requires a two-stage assessment rather than a multiple-choice exam. First earn Application Architect and System Architect. Then pass a readiness evaluation and present and defend a design to a review board.",
     "bullets": [
       "<strong>No multiple-choice paper.</strong> Design a solution for a scenario and defend your decisions.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Candidates often bring experience leading large Salesforce programs and spend months rehearsing the format with mock boards. Preparation means practising the presentation and defence, not only studying documentation."
   },
   "examFormat": {
-    "heading": "How the Technical Architect assessment works",
     "intro": "There is no multiple-choice CTA exam. The credential uses two scenario-based stages:",
     "scenarioPercent": "Both stages use a hypothetical enterprise with existing systems, business goals, constraints, and problems. You design a solution, present it, and explain your decisions.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Technical Architect (CTA): credential and assessment guide",
     "blocks": [
       {
-        "heading": "Credential requirements",
         "body": "CTA follows two role-based credentials. Application Architect requires Platform App Builder, Platform Developer I, Data Architect, and Sharing and Visibility Architect. System Architect requires Platform Developer I, Integration Architect, Identity and Access Management Architect, and Development Lifecycle and Deployment Architect. Platform Developer I counts for both, so the two paths include seven distinct exams. After earning both credentials, complete two separately booked and paid assessment stages."
       },
       {
-        "heading": "First stage: architect evaluation",
         "body": "The evaluation is a readiness assessment with a Salesforce evaluator. You work through a scenario, create a design, and discuss it. Passing opens access to the review board. Treat this as a real assessment: understanding the requirements and justifying choices are also central to the board."
       },
       {
-        "heading": "Final stage: review board",
         "body": "For the review board, you receive an enterprise scenario, design a solution, and present it to a panel of CTAs. The panel asks detailed questions about the design. Judges assess whether you understood the requirements, can justify decisions and risks, and can respond to a challenge. Their decision is based on required areas, not a percentage score."
       },
       {
-        "heading": "What the judges assess",
         "body": "The same skills appear across both stages: cover every stated requirement; explain important choices and alternatives; recognize trade-offs; identify risks and mitigations; and communicate clearly to a business audience. Deep platform knowledge is expected. The assessment focuses on the reasoning built on that knowledge."
       },
       {
-        "heading": "Prepare through practice",
         "body": "Use complete scenarios, create a design within a time limit, and present it to people who will interrupt with questions. Follow a consistent outline covering data, security, integration, delivery lifecycle, and licensing. Record yourself and notice where you avoid a clear decision. Mock boards with practising CTAs help prepare for the actual format."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Salesforce Technical Architect assessment",
     "intro": "Preparation is about applying architecture knowledge and explaining decisions under pressure. Practise these skills with full scenarios.",
     "blocks": [
       {
-        "heading": "Explain each decision",
         "body": "For every component, state the requirement it serves and the alternative you considered."
       },
       {
-        "heading": "Discuss trade-offs",
         "body": "Name the cost or limitation of each design choice and why you accepted it."
       },
       {
-        "heading": "Plan for risk",
         "body": "Consider data volume, integration outages, adoption, and governance, then explain how you would mitigate issues."
       },
       {
-        "heading": "Connect to business outcomes",
         "body": "Start with what the solution achieves, then explain the design in language stakeholders can follow."
       },
       {
-        "heading": "Rehearse aloud",
         "body": "Practise mock boards with people who interrupt and challenge your reasoning; reading alone cannot build this skill."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Architect Certifications",
     "intro": "The two credentials you need before CTA:",
     "links": [
       {

@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Development Lifecycle and Deployment Architect exam?",
     "personas": [
       {
         "label": "Salesforce DevOps engineers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Development Lifecycle and Deployment Architect exam?",
     "summary": "The exam focuses on practical release design: choosing sandboxes, selecting deployment tools, testing changes, and recovering when a production release fails. Pay attention to the limits of each approach.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice planning a release for several teams. Be ready to explain which environment each team needs, what the pipeline should test, and how to recover if a deployment causes a problem."
   },
   "examFormat": {
-    "heading": "Development Lifecycle and Deployment Architect exam format",
     "intro": "The exam is proctored online or at a test center. Questions describe release, environment, and team requirements.",
     "scenarioPercent": "Many questions present a team or a release issue and ask which environment, tool, or sequence best addresses it.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Development Lifecycle and Deployment Architect: core concepts",
     "blocks": [
       {
-        "heading": "Environment Strategy",
         "body": "Choose an environment that fits the work. Developer sandboxes copy metadata and support individual development; Developer Pro provides more space for test data. Partial Copy sandboxes include metadata and a selected sample of data, which can support QA and training. Full sandboxes copy production data and metadata and are useful for realistic user acceptance and performance testing. Scratch orgs are temporary environments created from source and a definition file, typically for package development and automated testing. Review the current limits and refresh intervals for each type."
       },
       {
-        "heading": "Version Control and Source-Driven Development",
         "body": "In a source-driven process, version control is the authoritative record of changes. Developers work in branches, commit changes, and merge reviewed work through a pull request. The team can then deploy the approved source to test and production environments. This preserves history and makes it easier to recreate an environment after a sandbox refresh. Salesforce CLI supports source synchronization and deployment as part of this workflow."
       },
       {
-        "heading": "CI/CD, CLI, and Packages",
         "body": "A continuous integration pipeline can retrieve source, deploy it to a test org, run checks and tests, and report whether the change is ready. Salesforce CLI supports deployment and validation. A validated production deployment may be quick deployed later when it remains eligible. Unlocked packages group metadata into versioned components that can be installed and upgraded. DevOps Center offers a guided interface for Git-based change management. Change sets can still suit simple org-to-org releases but provide fewer controls and no source history."
       },
       {
-        "heading": "Testing Deployments",
         "body": "Production deployments that include Apex must meet the platform’s overall code coverage requirement, and deployed code must have appropriate test coverage. Test levels determine which tests run: RunLocalTests, RunSpecifiedTests, or RunAllTestsInOrg. Under RunSpecifiedTests, each deployed class must meet the applicable coverage requirement from the tests run. Use independent test data so tests do not depend on records in a particular org. Plan integration, acceptance, and regression testing in suitable environments."
       },
       {
-        "heading": "Release Order and Recovery",
         "body": "Deploy prerequisites before components that depend on them, such as fields before layouts or code that references those fields. Some metadata deletions require a destructive changes manifest and deployment tooling that supports it. Salesforce does not provide a universal rollback button for metadata deployments. Keep known-good source in version control and prepare a redeployment or mitigation plan. Feature flags can help disable a new capability while a fix is prepared. Test upcoming seasonal releases in a preview sandbox when appropriate."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Development Lifecycle and Deployment Architect exam",
     "intro": "Look for clues about data needs, team size, deployment frequency, and recovery requirements. Use those clues to choose the environment and release process.",
     "blocks": [
       {
-        "heading": "Match Sandbox to the Work",
         "body": "Use Developer environments for individual development, Partial Copy for representative QA data, and Full for realistic performance or final user testing."
       },
       {
-        "heading": "Know What Change Sets Cannot Do",
         "body": "Change sets have org connection and metadata limits and do not provide version history. For deletion or source-driven workflows, consider CLI deployment or packages."
       },
       {
-        "heading": "Keep Source in Version Control",
         "body": "If work is lost during refreshes or the team cannot trace changes, establish a reviewed source-control workflow and deploy from versioned source."
       },
       {
-        "heading": "Choose a Package Strategy",
         "body": "Unlocked packages can divide a large org into versioned components. Managed packages serve distribution use cases such as ISV products. Understand how scratch orgs and a Dev Hub support package development."
       },
       {
-        "heading": "Build Automated Checks",
         "body": "A CI pipeline can deploy a pull request to a test org and run the required tests before merge. Validate production deployments ahead of the release window when possible."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials for release and deployment architects",
     "intro": "Continue with another Salesforce architecture credential or a role-focused development specialization.",
     "links": [
       {

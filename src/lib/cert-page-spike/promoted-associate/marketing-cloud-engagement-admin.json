@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Marketing Cloud Engagement Administrator exam?",
     "personas": [
       {
         "label": "Marketing Cloud administrators",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Marketing Cloud Engagement Administrator exam?",
     "summary": "This exam covers account setup, security, subscriber data, and email deliverability. Prepare for Business Unit design, role-based access, and sender authentication settings.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Hands-on account administration helps. Practise Business Unit setup, role assignment, sender authentication, and deliverability monitoring in a sandbox before booking."
   },
   "examFormat": {
-    "heading": "Marketing Cloud Engagement Administrator exam format",
     "intro": "The proctored exam is available online or at a test centre. Many questions describe an administrative task or incident.",
     "scenarioPercent": "Scenarios may ask how to configure access in a multi-Business Unit account, diagnose delivery issues, or set data retention rules.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Marketing Cloud Engagement Administrator: topics to review",
     "blocks": [
       {
-        "heading": "Account structure and Business Units",
         "body": "Business Units separate users, subscriber data, sending configuration, and reporting, which can help organize brands or regions. The parent unit can manage shared assets and account-wide settings. Roles determine what users may do in a unit. A Sender Authentication Package can provide branded sending and tracking domains and a dedicated IP. Understand when a separate unit is needed and how permissions and shared data work across units."
       },
       {
-        "heading": "Subscriber records and preferences",
         "body": "All Subscribers is the account-level record of subscriber status; a global unsubscribe applies broadly. Publication lists let subscribers manage preferences by content type. Suppression lists exclude addresses from selected sends, while auto-suppression lists can apply across sends. Data extensions store structured subscriber or event data. Subscriber Key strategy, such as using a CRM ID rather than email, affects deduplication and cross-channel identity. Configure data models and retention according to business and privacy needs."
       },
       {
-        "heading": "IP warming and sender reputation",
         "body": "A new dedicated IP needs a gradual warming schedule, increasing volume over time to establish reputation with mailbox providers. Begin with engaged subscribers and monitor bounces, complaints, and inbox placement. Configure SPF, DKIM, and DMARC with the sender domain. Reply Mail Management can handle replies such as out-of-office messages and unsubscribe requests. Learn which metrics signal reputation problems."
       },
       {
-        "heading": "Roles, permissions, and account security",
         "body": "Access is controlled through roles and permissions at the Business Unit level. Users may have different roles in different units. SSO can connect Marketing Cloud to a corporate identity provider using supported protocols. IP allowlisting restricts where users can sign in; account security can also include multi-factor authentication. Data permissions control access to data extensions. Monitor logins and use installed packages for API integrations."
       },
       {
-        "heading": "Salesforce CRM integration",
         "body": "Marketing Cloud Connect links Engagement with Sales or Service Cloud. Synchronized data extensions can bring Leads, Contacts, Campaigns, and other CRM records into Marketing Cloud. Triggered sends can respond to Salesforce record changes. Journeys may use CRM data or synchronized data extensions as entry sources. Send results can be written back to Salesforce records. Administrators configure connections and sync schedules and troubleshoot synchronization errors."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Marketing Cloud Engagement Administrator exam",
     "intro": "Practise how to configure, secure, and maintain a Marketing Cloud account, including users, data, delivery, and integration.",
     "blocks": [
       {
-        "heading": "Configure account structure",
         "body": "Plan Business Units for brands or regions, understand inherited permissions, and manage shared assets and data extensions."
       },
       {
-        "heading": "Assign least-privilege roles",
         "body": "Review standard roles, custom roles, and which studio or account features each role can access."
       },
       {
-        "heading": "Manage data and retention",
         "body": "Configure data extension retention, maintain subscriber status, and learn Contact Deletion for privacy requests."
       },
       {
-        "heading": "Configure sender authentication",
         "body": "Understand the domains, IP options, and Reply Mail Management included with a Sender Authentication Package and how it differs from shared sending."
       },
       {
-        "heading": "Secure API integrations",
         "body": "Create installed packages with OAuth credentials, restrict IP access where appropriate, and monitor API activity."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Marketing Certifications",
     "intro": "After this marketing certification, consider these related credentials:",
     "links": [
       {

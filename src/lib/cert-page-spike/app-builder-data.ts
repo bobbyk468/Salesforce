@@ -1,3 +1,4 @@
+import { certHeading } from '@/lib/cert-headings'
 import type { AppBuilderSpikeBody } from './types'
 
 export const APP_BUILDER_SLUG = 'app-builder' as const
@@ -5,7 +6,7 @@ export const APP_BUILDER_SLUG = 'app-builder' as const
 export const appBuilderCertPageBody: AppBuilderSpikeBody = {
   template: 'app-builder',
   whoIsThisFor: {
-    heading: 'Who is the Platform App Builder exam for?',
+    heading: certHeading(APP_BUILDER_SLUG, 'whoIsThisFor.heading'),
     personas: [
       { label: 'Admins levelling up', description: 'You have admin experience and want to show that you can build custom apps with Salesforce’s declarative tools.' },
       { label: 'Business app builders', description: 'You build custom objects, flows, and Lightning pages and want a credential for those skills.' },
@@ -13,7 +14,7 @@ export const appBuilderCertPageBody: AppBuilderSpikeBody = {
     ],
   },
   examDifficulty: {
-    heading: 'Is the Platform App Builder Exam Hard?',
+    heading: certHeading(APP_BUILDER_SLUG, 'examDifficulty.heading'),
     summary: 'The exam builds on admin knowledge and asks you to apply data modelling, business logic, and Lightning configuration to app-building scenarios.',
     bullets: [
       '<strong>60 multiple-choice questions</strong> in 105 minutes.',
@@ -25,7 +26,7 @@ export const appBuilderCertPageBody: AppBuilderSpikeBody = {
     passRateGuidance: 'Use timed practice tests to find weak areas. Build a small app yourself to practise the concepts before booking.',
   },
   examFormat: {
-    heading: 'App Builder Exam Format Explained',
+    heading: certHeading(APP_BUILDER_SLUG, 'examFormat.heading'),
     intro: 'You register through Trailhead Academy, and the exam is delivered by Pearson VUE, proctored online or at a test centre. Here is the format:',
     scenarioPercent: 'Many questions use business scenarios. They ask which declarative features, such as objects, relationships, Flow, validation rules, or page layouts, meet a requirement. Some scenarios ask you to choose between automation, approval processes, and a custom component.',
     bestWayToPass: [
@@ -81,59 +82,59 @@ export const appBuilderCertPageBody: AppBuilderSpikeBody = {
     ],
   },
   scenarioTips: {
-    h2: 'How to Pass the Platform App Builder Exam (DEV-402)',
+    h2: certHeading(APP_BUILDER_SLUG, 'scenarioTips.h2'),
     intro:
       'The DEV-402 exam uses business scenarios to test how you choose and configure Salesforce features. Focus on when each declarative tool fits a requirement.',
     blocks: [
       {
-        heading: 'Data Modelling Scenarios',
+        heading: certHeading(APP_BUILDER_SLUG, 'scenarioTips.blocks.1'),
         body: 'Use master-detail when the detail record depends on its master. Deleting a master deletes its detail records, and roll-up summary fields require a master-detail relationship. Use lookup when the related record can exist independently; lookup deletion behavior can be configured. A junction object uses two master-detail relationships to model a many-to-many relationship.',
       },
       {
-        heading: 'Automation Decision Tree',
+        heading: certHeading(APP_BUILDER_SLUG, 'scenarioTips.blocks.2'),
         body: 'For new automation, Salesforce recommends Flow. Record-triggered flows can update fields, create records, and automate work across related records. Approval Processes manage structured human approvals. Workflow Rules and Process Builder are legacy tools; know their capabilities, but use Flow for new automation unless the question gives a specific constraint.',
       },
       {
-        heading: 'Security and Visibility Layering',
+        heading: certHeading(APP_BUILDER_SLUG, 'scenarioTips.blocks.3'),
         body: 'Understand the difference between record access and field access. Organization-Wide Defaults set baseline record access; role hierarchy, sharing rules, and manual sharing can open record access further. Profiles and permission sets control object and field permissions. Page layouts affect how fields appear, not whether a user has permission to access them. Record Types can provide different business processes, picklist values, and page layouts.',
       },
       {
-        heading: 'App Design and Lightning App Builder',
+        heading: certHeading(APP_BUILDER_SLUG, 'scenarioTips.blocks.4'),
         body: 'Know the difference between App Pages, Record Pages, and Home Pages in Lightning App Builder. Dynamic Forms let admins place supported fields on a Record Page and set visibility rules. Standard apps, tabs, and navigation items can be configured without code.',
       },
       {
-        heading: 'Exam Strategy',
+        heading: certHeading(APP_BUILDER_SLUG, 'scenarioTips.blocks.5'),
         body: 'Look for constraints such as “without code,” which points to declarative tools. Compare standard Salesforce features with custom solutions, and distinguish field permissions from record sharing when a scenario limits access. The current listed passing score is 73%. Use timed practice to find gaps before booking.',
       },
     ],
   },
   keyConcepts: {
-    h2: 'Platform App Builder: Key Concepts for the Exam',
+    h2: certHeading(APP_BUILDER_SLUG, 'keyConcepts.h2'),
     blocks: [
       {
-        heading: 'Data Modeling: Objects, Fields, and Relationships',
+        heading: certHeading(APP_BUILDER_SLUG, 'keyConcepts.blocks.1'),
         body: 'Custom objects store business-specific data. Master-detail creates a dependent relationship: the detail record inherits sharing from its master, and the master can have roll-up summary fields. A lookup is more flexible, and the related record can exist independently. Junction Objects implement many-to-many relationships using two master-detail relationships. Schema Builder provides a visual data model canvas. Exam scenarios ask you to choose a relationship and object design for a business need. Compare master-detail and lookup based on record dependency, sharing, deletion behavior, and roll-up summaries.',
       },
       {
-        heading: 'Business Logic and Process Automation',
+        heading: certHeading(APP_BUILDER_SLUG, 'keyConcepts.blocks.2'),
         body: 'Flow is Salesforce’s recommended tool for new automation. Record-triggered flows respond to record changes; screen flows guide users through a process; scheduled flows run at a set time. Approval Processes manage formal human approvals with defined approvers and criteria. Be able to select the tool that fits a scenario, and recognize Workflow Rules and Process Builder as legacy automation.',
       },
       {
-        heading: 'User Interface: Lightning App Builder and Page Layouts',
+        heading: certHeading(APP_BUILDER_SLUG, 'keyConcepts.blocks.3'),
         body: 'Lightning App Builder lets admins arrange standard and custom components on Record Pages, Home Pages, and App Pages. Dynamic Forms place supported fields on a Record Page and allow field visibility rules. Path guides users through stages, and Dynamic Actions can control when actions appear. List Views filter and display records. Know how page layouts differ from Lightning Record Pages and Dynamic Forms.',
       },
       {
-        heading: 'Mobile Design: Compact Layouts and Navigation',
+        heading: certHeading(APP_BUILDER_SLUG, 'keyConcepts.blocks.4'),
         body: 'Compact Layouts choose the fields shown in record highlights and other compact record displays; field order matters. Mobile Navigation controls which items appear in the Salesforce mobile navigation menu. Quick Actions provide shortcuts to common tasks. Know which setting controls each part of the mobile experience.',
       },
       {
-        heading: 'Analytics: Reports, Dashboards, and AppExchange',
+        heading: certHeading(APP_BUILDER_SLUG, 'keyConcepts.blocks.5'),
         body: 'Report Types determine which objects and relationships are available in a report. Tabular reports list records; Summary reports add grouping and subtotals; Matrix reports group by rows and columns; Joined reports combine up to five report blocks. Dashboards show charts, tables, and other components based on report data. AppExchange offers apps, components, and flows. Review permissions and test a package in a sandbox before installing it in production.',
       },
     ],
   },
   moreQuestionsBlock: {
-    h3: 'Request Full DEV-402 Mock Exams & Study Plan',
+    h3: certHeading(APP_BUILDER_SLUG, 'moreQuestionsBlock.h3'),
     paragraphs: [
       { kind: 'segments', segments: [
         { type: 'text', text: 'Use practice exams to check your readiness. A personal target of ' },
@@ -165,7 +166,7 @@ export const appBuilderCertPageBody: AppBuilderSpikeBody = {
   },
   afterCertSection: {
     id: 'app-builder-next-steps-heading',
-    heading: 'After App Builder: Where to Go Next',
+    heading: certHeading(APP_BUILDER_SLUG, 'afterCertSection.heading'),
     intro:
       'After App Builder, consider a consultant credential that matches the work you enjoy. Your next step can depend on whether you build solutions for sales, service, or Experience Cloud users.',
     items: [

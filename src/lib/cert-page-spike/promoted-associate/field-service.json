@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Field Service Consultant exam for?",
     "personas": [
       {
         "label": "Service Cloud consultants expanding scope",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How to Prepare for the Exam",
     "summary": "The exam covers the Field Service and Operations consultant role. The largest listed domains are Managing Scheduling and Optimization (28%) and Managing Work Orders (23%). Review every domain in the current guide.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Use practice questions to find topics to revisit, then check your understanding against the official outline and Salesforce Help. A practice score does not guarantee an exam result."
   },
   "examFormat": {
-    "heading": "Exam Format and Study Approach",
     "intro": "The exam guide lists 60 scored multiple-choice or multiple-select questions, up to five unscored questions, and 105 minutes. Fees are US$200 for registration and US$100 for a retake, plus applicable taxes.",
     "bestWayToPass": [
       "Review every domain in the official exam outline, including scheduling, work orders, mobile, inventory, assets and sharing.",
@@ -59,50 +56,39 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Field Service Consultant: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Core records and relationships",
         "body": "A Work Order describes the work to be done. Work Order Line Items break that work into tasks. A Service Appointment represents the planned visit, and a Service Resource is the person, crew or equipment assigned to it. Assets identify customer equipment. Follow the links between the Case, Work Order, appointment and assigned resource."
       },
       {
-        "heading": "Scheduling and dispatch",
         "body": "Dispatchers use the Dispatcher Console and its Gantt view to review and assign appointments. A Scheduling Policy gives the scheduler rules and objectives. The scheduler can weigh requirements such as skills, territory, availability and travel. Manual assignment and automated optimization are different ways to schedule work."
       },
       {
-        "heading": "Territories, resources and skills",
         "body": "A Service Territory groups work by a geographic or logical area. Service Territory Members connect resources to territories for a period of time. Skills and required skill levels help determine whether a resource is qualified. Check these records along with availability when diagnosing an assignment."
       },
       {
-        "heading": "Mobile work",
         "body": "The Field Service mobile app lets technicians review assigned work and update records from a mobile device. Offline behavior depends on the configured mobile app and its data settings. Confirm which records and actions must be available without a connection."
       },
       {
-        "heading": "Parts and inventory",
         "body": "Product Required records describe parts planned for a Work Order. Product Consumed records track parts actually used. Compare planned and actual quantities when reconciling a job. Inventory locations and transfers support the movement of stock."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "Original Scenario Review",
     "intro": "For each scenario, identify the job, appointment, resource and scheduling constraint before choosing a setting.",
     "blocks": [
       {
-        "heading": "Start with the resource",
         "body": "Check territory membership, required skills and availability before considering a preferred worker."
       },
       {
-        "heading": "Follow the appointment lifecycle",
         "body": "Review the Service Appointment status and required fields before changing scheduling configuration."
       },
       {
-        "heading": "Compare planned and used parts",
         "body": "Product Required records describe expected parts; Product Consumed records capture what the technician used."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Consultant Certifications",
     "intro": "After this consultant certification, you can add adjacent clouds or deepen your specialisation:",
     "links": [
       {

@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Media Cloud Accredited Professional exam for?",
     "personas": [
       {
         "label": "Media & advertising implementers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Media Cloud Accredited Professional Exam Hard?",
     "summary": "This page reviews Media Cloud workflows for ad sales, inventory, subscriptions, rights and campaign delivery.",
     "bullets": [
       "<strong>60 scored questions</strong> in 75 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Review the official objectives and practice distinguishing advertising workflows from subscriptions. For each case, identify the inventory, buyer, audience or billing record the process needs."
   },
   "examFormat": {
-    "heading": "Media Cloud Accredited Professional Exam Format Explained",
     "intro": "The Media Cloud Accredited Professional exam is a timed Salesforce credential exam. Use the format below to plan pacing and practice-test strategy.",
     "scenarioPercent": "Scenarios describe an advertising or subscription need and ask which record or workflow best represents it.",
     "bestWayToPass": [
@@ -57,54 +54,42 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Media Cloud AP: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Advertising Orders and Inventory",
         "body": "An advertising order can include placements with dates, inventory and prices. Because available airtime or space is limited, check availability before confirming a booking."
       },
       {
-        "heading": "Rights and Entitlements",
         "body": "Rights describe how content may be used, including territory, period and permitted distribution. Keep the entitlement details tied to the content and agreement they govern."
       },
       {
-        "heading": "Revenue and Billing",
         "body": "Media revenue can come from advertising and subscriptions. These models use different customers, terms and billing events, so represent the streams clearly."
       },
       {
-        "heading": "Agencies and Partners",
         "body": "Agencies may buy advertising on behalf of advertisers, while distribution partners may deliver content. Model each party according to its role in the transaction."
       },
       {
-        "heading": "Campaign Delivery and Reporting",
         "body": "Compare booked delivery with actual campaign results. Reports can show pacing and performance; shortfalls may require an agreed make-good or other remedy."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce Media Cloud Accredited Professional Exam",
     "intro": "Identify whether a scenario concerns advertising inventory, subscriber relationships, rights or revenue.",
     "blocks": [
       {
-        "heading": "Identify the revenue stream",
         "body": "Decide whether the scenario concerns advertising, subscriptions or both before choosing records."
       },
       {
-        "heading": "Treat inventory as limited",
         "body": "Check availability and delivery timing when an advertiser books placements."
       },
       {
-        "heading": "Track rights precisely",
         "body": "Use territory, time period and permitted-use details to determine what distribution is allowed."
       },
       {
-        "heading": "Compare booked and delivered results",
         "body": "Use campaign reporting to identify pacing problems and determine the agreed response."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "AP credentials pair well with core platform certifications. Consider:",
     "links": [
       {

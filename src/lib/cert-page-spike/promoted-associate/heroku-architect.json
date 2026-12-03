@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Heroku Architect exam for?",
     "personas": [
       {
         "label": "Hands-on practitioners",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Heroku Architect Exam Hard?",
     "summary": "The exam covers Heroku architecture, including dynos, networking, data services, deployment and Salesforce integration. Choose an approach that meets the stated workload and operating requirements.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Use practice tests to find areas to revisit. Before booking, practise explaining how your design would handle a dyno or database failure."
   },
   "examFormat": {
-    "heading": "Heroku Architect Exam Format Explained",
     "intro": "The exam can be taken online with a proctor or at a test centre. Check the current exam guide for the latest requirements.",
     "scenarioPercent": "Scenarios describe an application and its needs, such as scale, network access, data handling or availability. Match the design to those constraints.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Heroku Architect: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Heroku Platform Architecture & Dynos",
         "body": "Heroku apps run in dynos. Web dynos handle HTTP requests, worker dynos run background jobs, and one-off dynos run administrative tasks. Dyno filesystems are ephemeral, so persistent files belong in a database or object store. Heroku’s router imposes a request time limit, so move long-running work to an asynchronous job. Scale an app by adding dynos or selecting a larger dyno type, as supported by the plan."
       },
       {
-        "heading": "Data Services: Heroku Postgres & Redis",
         "body": "Heroku Postgres supports followers for read workloads and high-availability options on eligible plans. A follower is read-only. Connection pooling can reduce the number of database connections used by app processes. Heroku Key-Value Store provides Redis-compatible storage for caching and other fast key-value needs. Check current product availability and plan limits before selecting a service."
       },
       {
-        "heading": "CI/CD, Review Apps & Release Management",
         "body": "A **pipeline** helps a team promote a tested build from one stage to another, such as staging to production. **Review apps** provide temporary environments for pull requests, and **Heroku CI** can run tests. Review how buildpacks or container images produce a release, how **config vars** hold environment-specific settings, and how the **release phase** runs tasks such as migrations before a release is deployed. Practise rolling back when a release fails."
       },
       {
-        "heading": "Security, Compliance & Private Spaces",
         "body": "The **Common Runtime** is shared; **Private Spaces** provide isolated networking in a selected region and offer options such as private connectivity. **Shield Private Spaces** add controls for workloads with stricter requirements. Review Enterprise team permissions and SSO, and restrict access to settings and secrets."
       },
       {
-        "heading": "Architecture Patterns for Salesforce + Heroku",
         "body": "**Heroku Connect** can synchronize Salesforce data and Heroku Postgres. For event-driven integration, compare **Platform Events** with **Change Data Capture**. For direct requests, review the Salesforce REST API, Heroku AppLink, and External Services. Choose a pattern based on data volume, consistency, access, and the system that owns the data."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Heroku Architect Exam",
     "intro": "List the app’s workload, network, security and availability constraints before choosing a Heroku design.",
     "blocks": [
       {
-        "heading": "Use the right process type",
         "body": "Web dynos serve requests; workers handle background jobs; one-off dynos run administrative tasks."
       },
       {
-        "heading": "Keep durable data off dyno disk",
         "body": "Dyno filesystems are ephemeral. Store persistent files in a database or object store."
       },
       {
-        "heading": "Scale data services deliberately",
         "body": "Followers can serve read workloads; high availability and connection pooling address different database needs."
       },
       {
-        "heading": "Select network isolation to fit",
         "body": "Private Spaces provide network isolation and stable outbound IPs; evaluate Shield features against specific compliance requirements."
       },
       {
-        "heading": "Choose the Salesforce link",
         "body": "Heroku Connect syncs mapped Salesforce data with Postgres; events and APIs support other integration patterns."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Architect Certifications",
     "intro": "After Heroku Architect, many people move toward the wider Salesforce architect credentials:",
     "links": [
       {

@@ -2,7 +2,6 @@
   "template": "associate",
   "expertInsight": "This exam is hard because it covers so many ways to connect systems: REST, SOAP, Bulk API, Platform Events, Change Data Capture, outbound messages, MuleSoft and Heroku Connect. The questions that slowed me down were the ones where the scenario was vague about timing. If the question doesn't say the user needs an answer right away, it usually isn't asking for a synchronous callout. Know the callout limits by heart (100 callouts per transaction, 120 seconds total). Also know what happens when a trigger hands work off to @future or Queueable. I got more questions on Connected Apps, OAuth and Canvas than I expected, so don't skip them.",
   "whoIsThisFor": {
-    "heading": "Who should take the Salesforce Integration Architect exam?",
     "personas": [
       {
         "label": "Senior Salesforce developers",
@@ -19,7 +18,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Salesforce Integration Architect exam?",
     "summary": "The exam requires both API knowledge and sound judgment about when to use direct connections, asynchronous messaging, batch processing, or middleware. Many questions describe a business need and ask you to balance timing, volume, reliability, and reuse.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -30,7 +28,6 @@
     "passRateGuidance": "Practice drawing integrations from the scenario. Identify timing, data volume, direction, security, and failure handling before choosing a pattern. Aim for at least 80% on practice questions and be ready to explain the trade-offs."
   },
   "examFormat": {
-    "heading": "Salesforce Integration Architect exam format",
     "intro": "The exam is proctored online or at a test center. Questions focus on designing integrations for business requirements.",
     "scenarioPercent": "Many questions describe data moving between Salesforce and another system. Determine whether the process must be synchronous or asynchronous, how much data is involved, and which system initiates the exchange.",
     "bestWayToPass": [
@@ -78,58 +75,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Salesforce Integration Architect: core concepts",
     "blocks": [
       {
-        "heading": "Integration Patterns",
         "body": "A request-and-reply pattern calls another system and waits for its response, such as validating an address during a save. Fire-and-forget sends a message without waiting for the receiver’s response; Platform Events and outbound messages can support this style. Batch synchronization moves larger data volumes on a schedule, often through Bulk API or an ETL tool. Data virtualization exposes external data without copying it into Salesforce, such as through Salesforce Connect and External Objects. Change notifications can update downstream systems or user interfaces when records change. Choose a pattern using response time, volume, system direction, and failure requirements."
       },
       {
-        "heading": "Salesforce APIs",
         "body": "REST is commonly used for lightweight reads and writes and uses HTTP resources. SOAP provides an XML-based contract, often described with WSDL. Bulk API 2.0 supports asynchronous processing of large data loads. Change Data Capture publishes record change events. Composite API groups related REST operations to reduce round trips and can support transactional behavior when configured. Consider API direction, volume, latency, payload, limits, and the capabilities of the other system when choosing an API."
       },
       {
-        "heading": "Reliability, Idempotency, and Recovery",
         "body": "Plan for timeouts, retries, duplicates, and downstream outages. Retry with increasing delays to avoid overwhelming an unavailable system. Idempotency means processing the same request again does not create duplicate effects; an external ID or request identifier can support this. A dead-letter queue holds messages that still fail and need review. A circuit breaker pauses calls after repeated failures and can queue work until the dependency recovers. Platform Events include replay identifiers so subscribers can resume within the retention window; outbound messages also retry failed delivery for a limited period."
       },
       {
-        "heading": "Platform Events and Change Data Capture",
         "body": "Platform Events carry messages that a publisher defines. Salesforce components or external systems can publish and subscribe, so the publisher need not know which consumers are listening. Change Data Capture (CDC) publishes changes to Salesforce records, including the type of change and changed fields. Subscribers can use supported streaming interfaces such as CometD or Pub/Sub API. Use Platform Events for business messages you define, CDC to communicate record changes, and outbound messages for supported declarative notifications."
       },
       {
-        "heading": "Middleware, MuleSoft, and API Governance",
         "body": "Direct connections may work for a small integration, but many systems and shared transformations can become difficult to manage. Middleware can route, transform, and govern exchanges. MuleSoft API-led connectivity organizes APIs into System, Process, and Experience layers. Exchange supports discovery and reuse of assets, while API management tools apply security and traffic policies. In Salesforce, Named Credentials keep endpoint and authentication configuration out of Apex source. External Services can use an OpenAPI description to make supported external operations available to Flow. Consider how to version and retire APIs without breaking existing consumers."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Salesforce Integration Architect exam",
     "intro": "Read each scenario for timing, volume, data direction, user interaction, security, and failure behavior. Those details narrow the integration pattern and API choices.",
     "blocks": [
       {
-        "heading": "Select an Integration Pattern",
         "body": "Use request-and-reply when a user needs an immediate response. Use asynchronous messaging or batch when the caller can continue without waiting. Consider data virtualization when external data should remain in its source system."
       },
       {
-        "heading": "Compare REST, SOAP, and Bulk API",
         "body": "REST supports common resource operations, SOAP provides an XML service contract, and Bulk API supports large asynchronous data jobs. Streaming and CDC communicate changes to subscribers."
       },
       {
-        "heading": "Distinguish Events from Record Changes",
         "body": "Use Platform Events for a message you define; use CDC to publish Salesforce record changes. Replay identifiers can help subscribers resume after an interruption within the retention period."
       },
       {
-        "heading": "Protect Credentials and Integrations",
         "body": "Keep credentials out of source code. Named Credentials manage endpoint and authentication configuration; use External Services when a supported API spec should be exposed to Flow."
       },
       {
-        "heading": "Plan for Scale and Outages",
         "body": "Use middleware when system count, transformations, reuse, or governance justify it. Include retry, idempotency, queueing, and circuit-breaker behavior for failure scenarios."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related credentials for Salesforce integration architects",
     "intro": "Continue with a Salesforce architecture, identity, or MuleSoft integration credential.",
     "links": [
       {

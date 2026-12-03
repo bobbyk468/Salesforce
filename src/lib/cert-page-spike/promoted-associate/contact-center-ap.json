@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Contact Center AP exam?",
     "personas": [
       {
         "label": "Service Cloud implementers",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Contact Center AP exam hard?",
     "summary": "This exam focuses on how work reaches agents and how agents handle it. Routing is the largest topic, followed by voice, bots, and digital channels.",
     "bullets": [
       "<strong>60 scored questions</strong> in 75 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Hands-on work with Omni-Channel and at least one voice or messaging channel helps. Aim for 80% or higher on timed practice tests before booking."
   },
   "examFormat": {
-    "heading": "Contact Center AP exam format",
     "intro": "Accredited Professional exams are taken online. Here is what to expect:",
     "scenarioPercent": "Questions often describe a contact center problem, such as calls reaching the wrong team or agents receiving too many chats. Choose the setting that fixes it.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Contact Center AP: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Omni-Channel Routing & Queues",
         "body": "**Omni-Channel** routes cases, chats, calls, and other work to available agents. **Queue-based routing** offers work to available members of a queue. **Skills-based routing** matches work to agents with the right skills, such as a language or product. **Omni-Channel Flows** can use logic, such as sending VIP customers to a specialist team. **Routing configurations** set priority and how much capacity each work item uses. Agents choose a **presence status** to show which types of work they can take."
       },
       {
-        "heading": "Service Cloud Voice & CTI Integration",
         "body": "**Service Cloud Voice** brings phone calls into the Service Console alongside the customer record and transcript. It can use **Amazon Connect** or a partner telephony provider. Calls can be routed through Omni-Channel with other work. The **IVR** (phone menu) and contact flows are set up in the telephony system, which can look up Salesforce data. Real-time transcription can help supervisors follow calls and can support AI suggestions."
       },
       {
-        "heading": "Einstein Bots & Digital Engagement",
         "body": "Customers can contact a business through **messaging** such as web chat, in-app messaging, SMS, and WhatsApp. **Bots**, including Einstein Bots and Agentforce agents, can answer common questions, collect details, and hand a conversation to a person. Pass the conversation and details to the agent so the customer does not have to repeat them. Omni-Channel can route messaging sessions as it routes cases and calls."
       },
       {
-        "heading": "Knowledge Management & Deflection",
         "body": "Knowledge articles can support several contact-center channels: agents search for and attach answers to cases, help sites publish self-service content, and bots can suggest articles during chat. When the customer resolves an issue without agent help, the contact center records a deflected interaction. Keep article publishing and audience visibility in mind when planning which answers each channel can surface."
       },
       {
-        "heading": "Reporting & Contact Center Analytics",
         "body": "**Omni Supervisor** lets supervisors monitor queues, agent status, and wait times in real time, and reassign work. Reports and dashboards can show average handle time, first contact resolution, wait time, abandonment rate, and customer satisfaction. Use these measures to review staffing, routing, and bot content."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to pass the Contact Center AP exam",
     "intro": "Many questions ask how to get the right work to the right agent at the right time. Check skills, capacity, and priority before choosing a setting.",
     "blocks": [
       {
-        "heading": "Service Cloud Voice Architecture",
         "body": "Voice uses Amazon Connect or a partner provider. The phone menu is set up in the telephony system, while agents handle calls in the Service Console."
       },
       {
-        "heading": "Omni-Channel Routing for Contact Center",
         "body": "Use queues for straightforward routing, skills when agents have different abilities, and Omni-Channel Flows when routing needs decision logic."
       },
       {
-        "heading": "IVR Design & Self-Service",
         "body": "Use an IVR to identify the caller and reason for calling, then route the call. Offer self-service for simple requests."
       },
       {
-        "heading": "Agent Experience Configuration",
         "body": "Macros, Quick Text, and Knowledge can help agents resolve cases faster in the Service Console."
       },
       {
-        "heading": "Reporting & Analytics",
         "body": "Use Omni Supervisor for live queues and agent status. Reports help track handle time, wait time, resolution, and satisfaction."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Certifications After This AP",
     "intro": "Good next steps after Contact Center:",
     "links": [
       {

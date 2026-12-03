@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the OmniStudio Consultant exam for?",
     "personas": [
       {
         "label": "Hands-on practitioners",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the OmniStudio Consultant Exam Hard?",
     "summary": "The exam asks you to translate Industry Cloud requirements into OmniStudio designs. Be ready to select between guided OmniScripts, contextual FlexCards, DataRaptors, and Integration Procedures, then reason about how the components exchange data.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Build one end-to-end solution and inspect the JSON at each stage. You should be able to explain when an OmniScript calls a Data Mapper, when it calls an Integration Procedure, and what the caller receives."
   },
   "examFormat": {
-    "heading": "OmniStudio Consultant Exam Format Explained",
     "intro": "This proctored exam checks how you design OmniStudio solutions for real business processes. Use the 105-minute limit to work through the requirement, identify the component responsibilities, and trace the data flow.",
     "scenarioPercent": "Questions describe a user journey or data-processing task. Decide whether the solution needs a guided script, a data display, a data operation, or server-side orchestration.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "OmniStudio Consultant: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "FlexCards: Displaying Data Contextually",
         "body": "FlexCards show contextual data from Salesforce records or connected sources within Experience Cloud, Lightning pages, or other OmniStudio experiences. Child cards can surface related records. A custom action can launch an OmniScript, open a Lightning component, or navigate to a record. Data can come from a DataRaptor Extract, Integration Procedure, or Apex. Use a card to give users relevant details where they need them."
       },
       {
-        "heading": "OmniScripts: Guided User Experiences",
         "body": "OmniScripts guide a user through a multi-step process. Steps and groups organize inputs such as text, dates, selections, checkboxes, and lookups. Conditional display rules can reveal elements based on earlier responses; data sources can populate choices or prefill fields. Validation checks business rules before the user continues. Common uses include onboarding, service requests, and claims."
       },
       {
-        "heading": "Integration Procedures: Backend Orchestration",
         "body": "Integration Procedures coordinate backend work without requiring user interaction. OmniScripts and FlexCards can call them, as can other processes. An IP can query or write Salesforce data through DataRaptor actions, call an external REST service through HTTP Action, invoke Apex, set values, and branch or loop. It can combine and transform results from multiple sources before returning them to the caller."
       },
       {
-        "heading": "DataRaptors: Data Access and Transformation",
         "body": "DataRaptors handle reading, writing, or reshaping data. Extract reads Salesforce data into structured JSON; Load creates or updates records; Transform maps between structures without writing to Salesforce; Turbo Extract performs a simpler, optimized read using SOQL. Choose the type to match the operation. A Load can create related parent and child records in one operation."
       },
       {
-        "heading": "OmniStudio Architecture in Industry Clouds",
         "body": "Industry Clouds include Health, Financial Services, Communications, and Energy and Utilities. Their packages can provide industry-specific OmniScripts and FlexCards, which teams configure or extend. These components work with standard Salesforce objects and industry data models. Business Rules Engine offers declarative if-then logic that can guide OmniScript branches without hard-coding those decisions."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Salesforce OmniStudio Consultant Exam",
     "intro": "Start with the business requirement, then choose the OmniStudio components and data flow that fit it.",
     "blocks": [
       {
-        "heading": "Tool Selection Framework",
         "body": "Match each task to its tool. FlexCards display contextual information, OmniScripts guide users through steps, DataRaptors handle Salesforce data, and Integration Procedures coordinate server-side work."
       },
       {
-        "heading": "Business Process to OmniScript Mapping",
         "body": "Break the business process into guided steps and map the data each step needs. Consider a sub-OmniScript when the same process can be reused."
       },
       {
-        "heading": "Data Integration Architecture",
         "body": "Compare DataRaptor Extract with an Integration Procedure when retrieving data. Review transformation needs and whether the procedure must call an external API."
       },
       {
-        "heading": "FlexCard Use Cases",
         "body": "Use FlexCards to present information such as account details or case summaries. Plan states for loading, empty, error, and populated results."
       },
       {
-        "heading": "Performance & Scalability",
         "body": "Review performance by reducing unnecessary DataRaptor steps and server calls. Consider Turbo Extract for simple reads and caching when Integration Procedure results can be reused."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Consultant Certifications",
     "intro": "Build on your OmniStudio knowledge with these related Salesforce credentials:",
     "links": [
       {

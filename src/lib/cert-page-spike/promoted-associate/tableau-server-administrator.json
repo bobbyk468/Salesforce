@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the Tableau Server Administrator exam?",
     "personas": [
       {
         "label": "IT administrators",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the Tableau Server Administrator exam?",
     "summary": "This exam tests Tableau administration, including TSM commands, server processes, and troubleshooting. Hands-on experience with server operations is important; reading documentation alone may leave gaps.",
     "bullets": [
       "<strong>50 scored questions</strong> in 90 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Before booking, practise common TSM operations, troubleshoot a failed extract refresh, configure SAML SSO, and read Admin Views without relying on step-by-step notes."
   },
   "examFormat": {
-    "heading": "Tableau Server Administrator exam format",
     "intro": "The exam is proctored online or at a test centre. Questions describe administrative tasks and server issues:",
     "scenarioPercent": "Scenarios may cover failed refreshes, slow dashboards, authentication errors, or server maintenance and ask for the right diagnostic or corrective action.",
     "bestWayToPass": [
@@ -58,58 +55,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Tableau Server Administrator: concepts to review",
     "blocks": [
       {
-        "heading": "Server architecture and processes",
         "body": "Tableau Server uses processes that can run on one or more nodes. VizQL renders views; Application Server handles web requests and API calls; Data Server manages data connections and caching; Backgrounder runs tasks such as refreshes and subscriptions; Data Engine stores and queries Hyper extracts; and Repository (PostgreSQL) stores users, content, and workgroup metadata. A single-node installation runs processes on one machine; a multi-node cluster distributes them for scale and resilience."
       },
       {
-        "heading": "Installation, configuration, and TSM",
         "body": "Tableau Services Manager (TSM) provides command-line and web-based administration for Tableau Server. TSM commands change configuration and manage backups and restores. The web interface supports common administrative tasks. Installation requires a supported server, an administrator account, and a product key. Initial setup includes an administrator, authentication mode, and SSL/TLS certificates as needed. Identity stores can be local, Active Directory, or LDAP."
       },
       {
-        "heading": "Users and licenses",
         "body": "Site roles define user capabilities: Creator users can create and publish; Explorers can interact and have limited editing; Viewers can view content. License limits depend on the license agreement. Active Directory group synchronization can automate user provisioning and map groups to site roles. Users may belong to multiple sites with different roles. Monitor licence use and reports to stay within the organization’s entitlements."
       },
       {
-        "heading": "Projects, content, and permissions",
         "body": "Projects organize workbooks, data sources, and flows in a hierarchy. Permission capabilities include View, Download, Edit, Publish, Connect, Move, and Delete. Permissions may be allowed, denied, or inherited from a project. Child projects normally inherit from their parent unless configured otherwise. Locked permissions enforce the project’s permission model and prevent content owners from changing permissions on individual items. Design the project structure around governance and business needs."
       },
       {
-        "heading": "Monitoring and troubleshooting",
         "body": "Admin Views show server activity such as background tasks, user activity, traffic to views, and disk use. TSM jobs commands help manage background work. Tableau Server logs provide detail about process activity and can help investigate refresh, rendering, and authentication issues. The repository can support advanced usage analysis. Monitor refresh outcomes and investigate common causes such as credentials, network problems, and query timeouts."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the Tableau Server Administrator exam",
     "intro": "Review installation, configuration, performance monitoring, and troubleshooting. Practise TSM, backup and restore, and user management at scale.",
     "blocks": [
       {
-        "heading": "Use TSM confidently",
         "body": "Practise status, configuration, restart, backup, restore, and site export or import commands."
       },
       {
-        "heading": "Manage users and content",
         "body": "Review local and directory users, site roles, groups, CSV imports, project permissions, and site limits."
       },
       {
-        "heading": "Monitor platform activity",
         "body": "Use Admin Views for background tasks, space use, and view traffic. Learn when the Resource Monitoring Tool and repository data help."
       },
       {
-        "heading": "Plan backup and recovery",
         "body": "Know what a TSM backup contains and how to restore it, including what to do after a node failure."
       },
       {
-        "heading": "Configure authentication",
         "body": "Study local, Active Directory or LDAP, SAML SSO, OpenID Connect, and Kerberos, including their effects on provisioning and sessions."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next Tableau Certifications",
     "intro": "After this Tableau certification, consider other Tableau credentials or CRM Analytics:",
     "links": [
       {

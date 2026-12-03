@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who is the Claude Certified Architect Professional exam for?",
     "personas": [
       {
         "label": "Enterprise AI Architects",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "Is the Claude Certified Architect Professional Exam Hard?",
     "summary": "This page contains independent practice material about enterprise AI architecture, agent orchestration, security, observability and cost controls. The credential details have not been independently confirmed.",
     "bullets": [
       "<strong>Exam details:</strong> Check Anthropic’s current information for availability, eligibility, format, and passing score.",
@@ -27,7 +25,6 @@
     "passRateGuidance": "Use these independent notes to practice comparing architecture choices against security, reliability, observability and cost needs. Credential details are unverified; confirm any official requirements independently."
   },
   "examFormat": {
-    "heading": "Claude Certified Architect Professional Exam Format Explained",
     "intro": "The exam is proctored online. Here is the format:",
     "scenarioPercent": "The practice scenarios set organizational constraints such as data handling, availability, review and budget; compare designs against those constraints.",
     "bestWayToPass": [
@@ -55,54 +52,42 @@
     ]
   },
   "keyConcepts": {
-    "h2": "Claude Certified Architect Professional: Key Concepts for the Exam",
     "blocks": [
       {
-        "heading": "Enterprise Platform Design",
         "body": "Choose a deployment and data-handling design that meets each team’s regional and availability requirements. Define which policies are common and where controlled differences are allowed."
       },
       {
-        "heading": "Agent Orchestration",
         "body": "Use parallel or delegated agents when their work can be separated and evaluated. Make state, deadlines and completion conditions explicit so the workflow can recover."
       },
       {
-        "heading": "Security and Approval",
         "body": "Treat retrieved content as untrusted input. Enforce permissions, spending limits and consequential approvals in controls outside the model."
       },
       {
-        "heading": "Observability and Response",
         "body": "Trace inputs, tool calls, outputs and termination reasons across steps. Define signals and rollback criteria before deploying changes."
       },
       {
-        "heading": "Cost Governance",
         "body": "Attribute spend to models, teams or workflows. Use model routing and limits only when evaluation shows quality remains acceptable."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to Pass the Claude Certified Architect Professional Exam",
     "intro": "Separate requirements that must be enforced by the platform from choices that can vary by team or workflow.",
     "blocks": [
       {
-        "heading": "Map non-negotiable controls",
         "body": "Identify data-residency, access, approval and retention requirements before selecting infrastructure."
       },
       {
-        "heading": "Protect consequential actions",
         "body": "Place authorization checks on the execution path and require human review where the impact warrants it."
       },
       {
-        "heading": "Instrument each workflow step",
         "body": "Use traces and evaluation metrics that show where a run stopped or quality changed."
       },
       {
-        "heading": "Measure cost with quality",
         "body": "Attribute cost by workflow and test cheaper model routes against the task’s quality bar."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Related Claude Certifications",
     "intro": "Explore the full Claude certification program:",
     "links": [
       {

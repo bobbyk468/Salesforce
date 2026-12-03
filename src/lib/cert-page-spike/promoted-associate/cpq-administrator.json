@@ -1,7 +1,6 @@
 {
   "template": "associate",
   "whoIsThisFor": {
-    "heading": "Who should take the CPQ Administrator exam?",
     "personas": [
       {
         "label": "Administrators supporting an existing CPQ org",
@@ -18,7 +17,6 @@
     ]
   },
   "examDifficulty": {
-    "heading": "How challenging is the CPQ Administrator exam?",
     "summary": "The exam asks how Salesforce CPQ handles product configuration, pricing, approvals, and contract changes. General Salesforce administration helps, but CPQ has its own records and pricing sequence, so hands-on practice is valuable.",
     "bullets": [
       "<strong>60 scored questions</strong> in 105 minutes, plus up to five unscored questions that do not count.",
@@ -29,7 +27,6 @@
     "passRateGuidance": "Practice configuring a bundle, adding rules, and testing prices in a CPQ org. Then contract a quote and work through a renewal and an amendment. Aim for at least 75% on practice sets and explain why the chosen configuration fits each requirement."
   },
   "examFormat": {
-    "heading": "Salesforce CPQ Administrator exam format",
     "intro": "The exam is proctored online or at a test center. Questions cover configuration and quoting tasks.",
     "scenarioPercent": "Many questions describe a sales requirement, such as limiting bundle choices, applying tiered discounts, or changing a contract mid-term. Decide which CPQ feature owns that behavior.",
     "bestWayToPass": [
@@ -62,58 +59,45 @@
     ]
   },
   "keyConcepts": {
-    "h2": "CPQ Administrator: core exam concepts",
     "blocks": [
       {
-        "heading": "Product Rules and Price Rules",
         "body": "Product rules control what users can select in a bundle or product search. Validation rules report conditions that must be fixed, selection rules add or change options, alert rules show a warning, and filter rules narrow search results. Price rules use conditions and actions to update quote or quote line fields. Evaluation events determine when a price rule runs, such as Before Calculate or After Calculate. When a scenario asks to control product choices, consider a product rule; when it asks to set a field value, consider a price rule."
       },
       {
-        "heading": "Bundles, Features, and Options",
         "body": "A bundle is a parent product with configurable options, which can be grouped into features. Feature minimum and maximum values control how many options a user can select. An option can have its own quantity and pricing behavior; a bundled option contributes to the parent price instead of showing its own separate total. Configuration attributes let a user make a selection that rules can use to control other options. Nested bundles allow an option to contain another configurable group."
       },
       {
-        "heading": "The Pricing Waterfall",
         "body": "CPQ calculates prices in stages: list price, special price, regular price, customer price, and net price. The price book supplies list price. Contracted prices and block pricing can affect special price; quantity adjustments feed into regular price; discount schedules and manual discounts contribute to customer price; partner or distributor discounts can affect net price. A discount schedule can use slab pricing, where each tier applies to units within that tier, or range pricing, where the reached tier applies to the full quantity."
       },
       {
-        "heading": "Discounts, Contracted Prices, and Approvals",
         "body": "Discount schedules apply configured discounts by volume or term. A contracted price stores a negotiated price for a product and account. Sales users may enter manual discounts, subject to configured limits and approvals. Advanced Approvals supports approval chains and features such as smart approvals, which can skip an approver who already approved an equal or greater discount. Identify whether a question concerns calculating a price or routing a quote for approval."
       },
       {
-        "heading": "Contracts, Subscriptions, Renewals, and Amendments",
         "body": "When a quote is ordered and contracted, CPQ can create subscription records with start and end dates. Renewal forecasting and renewal quoting settings control automatic creation of renewal opportunities and quotes. Amendments change a contract during its active term. The amendment quote uses the contract and its subscriptions as the starting point, and CPQ prorates changes over the remaining term. Keep renewals, which start a new term, separate from amendments, which change the current term."
       }
     ]
   },
   "scenarioTips": {
-    "h2": "How to prepare for the CPQ Administrator exam",
     "intro": "For each scenario, identify whether the requirement concerns product selection, field values, pricing, approval, or contract timing. Then choose the CPQ feature that owns that behavior.",
     "blocks": [
       {
-        "heading": "Choose a Rule by Its Effect",
         "body": "A rule that controls bundle choices is a product rule. A rule that updates a quote field is a price rule. Know what each product rule type does."
       },
       {
-        "heading": "Follow the Pricing Stages",
         "body": "Memorize list, special, regular, customer, and net price in sequence. Practice identifying where contracted prices, discount schedules, and manual discounts are applied."
       },
       {
-        "heading": "Compare Slab and Range",
         "body": "With slab pricing, each tier rate applies to units inside that tier. With range pricing, the reached tier applies to all units. Work through sample quantities to see the difference."
       },
       {
-        "heading": "Recognize Advanced Approvals",
         "body": "Smart approvals and approval chains are Advanced Approvals features. A resubmitted quote may skip an approver who approved an equal or larger discount already."
       },
       {
-        "heading": "Distinguish Amendments from Renewals",
         "body": "An amendment changes the active contract and prorates the change over the remaining term. A renewal creates the next term from the contract subscriptions."
       }
     ]
   },
   "nextCertsAfter": {
-    "heading": "Next credentials for CPQ administrators",
     "intro": "Consider a related product, billing, revenue, or platform credential as your responsibilities grow.",
     "links": [
       {
