@@ -38,6 +38,14 @@ const ALL_95_CERTS = [
       ]
     },
     {
+      "slug": "aiforce-foundations",
+      "full": "Salesforce Certified AIforce Foundations",
+      "short": "AIforce Foundations",
+      "codes": [
+        "AI-102"
+      ]
+    },
+    {
       "slug": "marketing-cloud-engagement-foundations",
       "full": "Salesforce Certified Marketing Cloud Engagement Foundations",
       "short": "Marketing Cloud Engagement Foundations",
@@ -846,12 +854,12 @@ async function run() {
   }
 
   console.log(`\n========================================`);
-  console.log(`Audited ${ALL_95_CERTS.length} certification pages: ${passedPages}/95 passed cleanly.`);
+  console.log(`Audited ${ALL_95_CERTS.length} certification pages: ${passedPages}/${ALL_95_CERTS.length} passed cleanly.`);
   if (failures > 0) {
     console.error(`Total assertion failures: ${failures}`);
     process.exit(1);
   } else {
-    console.log('All 95 certification pages passed mapping, uniqueness, and accuracy checks!');
+    console.log(`All ${ALL_95_CERTS.length} certification pages passed mapping, uniqueness, and accuracy checks!`);
   }
 }
 

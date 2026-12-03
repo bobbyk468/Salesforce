@@ -17,6 +17,7 @@ Trailblaze Prep is an independent Salesforce certification preparation resource.
 
 - [Salesforce Platform Foundations](https://www.trailblazeprep.com/certifications/platform-foundations): Entry-level Salesforce platform knowledge; recommended starting point for all new learners
 - [Salesforce AI Associate](https://www.trailblazeprep.com/certifications/ai-associate): Artificial intelligence fundamentals in Salesforce; free practice questions and study guide
+- [AIforce Foundations](https://www.trailblazeprep.com/certifications/aiforce-foundations): New Winter '27 foundational exam (AI-102) on Headless Toolkit, Slack, Agentforce Coworker and AI skills; study guide and practice questions
 - [Marketing Cloud Engagement Foundations](https://www.trailblazeprep.com/certifications/marketing-cloud-engagement-foundations): Foundational Marketing Cloud knowledge; study guide and practice questions
 - [MuleSoft Integration Foundations](https://www.trailblazeprep.com/certifications/mulesoft-integration-foundations): API and integration basics with MuleSoft; beginner study guide
 

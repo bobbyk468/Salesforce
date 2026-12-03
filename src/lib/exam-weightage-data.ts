@@ -103,6 +103,14 @@ export const EXAM_WEIGHTAGE: Record<string, ExamSection[]> = {
   ],
   // Verified 4 November 2026: help.salesforce.com/s/articleView?id=005298962
   // 40 questions, 65% to pass, 70 minutes.
+  // Verified 3 December 2026: help.salesforce.com/s/articleView?id=005465418
+  // 40 questions, 65% to pass, 70 minutes. New for Winter '27.
+  'aiforce-foundations': [
+    { name: 'AIforce and Headless Toolkit', percentage: 34 },
+    { name: 'AI Skills', percentage: 23 },
+    { name: 'Slack', percentage: 22 },
+    { name: 'Agentforce Coworker', percentage: 21 },
+  ],
   'marketing-cloud-engagement-foundations': [
     { name: 'Marketing Concepts', percentage: 28 },
     { name: 'Marketing Cloud Engagement Basics', percentage: 22 },

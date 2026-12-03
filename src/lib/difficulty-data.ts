@@ -99,6 +99,12 @@ export const DIFFICULTY_DATA: Record<string, SectionDifficulty[]> = {
     { sectionName: 'Navigation and Data Model', difficulty: 'Moderate', tip: 'Object relationships and app navigation. Practise in a Trailhead Playground.' },
     { sectionName: 'Reports and Dashboards', difficulty: 'Easy', tip: 'Basic report types and dashboard filters, equality filters only, no inequality in filters.' },
   ],
+  'aiforce-foundations': [
+    { sectionName: 'AIforce and Headless Toolkit', difficulty: 'Moderate', tip: 'The largest section (34%). Know what HXL, MCP servers, Metadata Grounding and Agentic Identity are each for.' },
+    { sectionName: 'AI Skills', difficulty: 'Easy', tip: 'Skills give agents instructions for a task and work across several products, not just one.' },
+    { sectionName: 'Slack', difficulty: 'Moderate', tip: 'Separate Slackbot, Slack AI features, code channels and custom apps built for Slack.' },
+    { sectionName: 'Agentforce Coworker', difficulty: 'Trap', tip: 'Watch for questions on permissions and data access: controls govern what Coworker can see and do.' },
+  ],
   'marketing-cloud-engagement-foundations': [
     { sectionName: 'Marketing Cloud Overview', difficulty: 'Easy', tip: 'Product roles (Email Studio, Journey Builder, etc.) and how they fit together.' },
     { sectionName: 'Subscriber and Data Management', difficulty: 'Moderate', tip: 'Subscriber keys, data extensions, and list vs data extension, commonly confused.' },

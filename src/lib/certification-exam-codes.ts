@@ -26,6 +26,7 @@ export const SLUG_TO_EXAM_CODE: Record<string, string> = {
   'public-sector-solutions-consultant': 'PubSec-Con-201',
   'agentforce-specialist': 'AI-201',
   'platform-foundations': 'Plat-101',
+  'aiforce-foundations': 'AI-102',
   'slack-administrator': 'Slack-Admn-201',
   'data-360-consultant': 'Data-Con-101',
   'field-service': 'FS-Con-101',
@@ -60,6 +61,7 @@ export const EXAM_CODE_TITLE_LABELS: Record<string, string> = {
   'public-sector-solutions-consultant': 'Public Sector Solutions Consultant',
   'agentforce-specialist': 'Agentforce Specialist',
   'platform-foundations': 'Platform Foundations',
+  'aiforce-foundations': 'AIforce Foundations',
 }
 
 /** Return a code only when the catalog value is an exam alias, not prose. */

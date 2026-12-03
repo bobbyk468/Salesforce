@@ -61,6 +61,13 @@ export const CERT_ALIAS_REGISTRY: Record<string, CertAlias> = {
     title: 'Salesforce AI Associate (AI-101) Historical Exam Guide',
     h1: 'Salesforce Certified AI Associate (AI-101): Historical AI Learning Notes & Practice Questions',
   },
+  'aiforce-foundations': {
+    bare: 'AIforce Foundations',
+    code: 'AI-102',
+    searchAliases: ['Salesforce AIforce Foundations', 'Salesforce Certified AIforce Foundations', 'AI Foundations'],
+    title: 'AIforce Foundations (AI-102) Practice & Study Guide',
+    h1: 'Salesforce Certified AIforce Foundations (AI-102) Study Guide & Practice Questions',
+  },
   'marketing-cloud-engagement-foundations': {
     bare: 'Marketing Cloud Engagement Foundations',
     code: 'MC-101',

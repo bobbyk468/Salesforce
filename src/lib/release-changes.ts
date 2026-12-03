@@ -161,6 +161,7 @@ const ROLE_HIGHLIGHTS: Record<string, ReleaseHighlightId[]> = {
 const SLUG_HIGHLIGHTS: Record<string, ReleaseHighlightId[]> = {
   'agentforce-specialist': ['multi-agent', 'agent-file-uploads', 'agents-as-mcp'],
   'ai-associate': ['multi-agent', 'agent-file-uploads'],
+  'aiforce-foundations': ['agents-as-mcp', 'multi-agent', 'agent-file-uploads'],
   'service-cloud': ['knowledge-blocks', 'agent-file-uploads'],
   'contact-center-ap': ['knowledge-blocks', 'agent-file-uploads'],
   'experience-cloud': ['guest-user-report'],

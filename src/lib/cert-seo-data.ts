@@ -121,6 +121,8 @@ export const SLUG_TO_EXAM_COST: Record<string, string> = {
   // Guide 005298930 (read 14 November 2026): registration was free, retake $50.
   'ai-associate': 'Free',
   'marketing-cloud-engagement-foundations': '$75',
+  // Introductory price US$39 for registrations 1 Dec 2026 to 31 Mar 2027; list fee $75.
+  'aiforce-foundations': '$75',
   'mulesoft-integration-foundations': '$75',
   // $150 (Accredited Professional)
   'advanced-field-service-ap': '$150',
@@ -247,6 +249,7 @@ const SLUG_TO_EXAM_LOGISTICS: Record<string, ExamLogisticsDetail> = {
   'strategy-designer': { questions: 60, passingScore: '70%', duration: '105 min' },
   'ai-associate': { questions: 40, passingScore: '65%', duration: '70 min' },
   'marketing-cloud-engagement-foundations': { questions: 40, passingScore: '65%', duration: '70 min' },
+  'aiforce-foundations': { questions: 40, passingScore: '65%', duration: '70 min' },
   'mulesoft-integration-foundations': { questions: 40, passingScore: '70%', duration: '70 min' },
   'ux-designer': { questions: 60, passingScore: '65%', duration: '105 min' },
   'platform-foundations': { questions: 40, passingScore: '62%', duration: '70 min' },
@@ -432,6 +435,7 @@ export const SLUG_TO_EXAM_GUIDE_URL: Record<string, string> = {
   'marketing-cloud-engagement-admin': 'https://help.salesforce.com/s/articleView?id=005298952&language=en_US&type=1',
   'marketing-cloud-engagement-developer': 'https://help.salesforce.com/s/articleView?id=005298954&language=en_US&type=1',
   'marketing-cloud-engagement-foundations': 'https://help.salesforce.com/s/articleView?id=005298962&language=en_US&type=1',
+  'aiforce-foundations': 'https://help.salesforce.com/s/articleView?id=005465418&language=en_US&type=1',
   'nonprofit-cloud': 'https://help.salesforce.com/s/articleView?id=005298958&language=en_US&type=1',
   'pardot-specialist': 'https://help.salesforce.com/s/articleView?id=005298953&language=en_US&type=1',
   'slack-administrator': 'https://help.salesforce.com/s/articleView?id=005298990&language=en_US&type=1',
@@ -653,6 +657,7 @@ function getLegacyCertMetaTitle(slug: string): string {
     'platform-foundations': 'Salesforce Certified Platform Foundations',
     'ai-associate': 'Salesforce Certified AI Associate',
     'marketing-cloud-engagement-foundations': 'Salesforce Certified Marketing Cloud Engagement Foundations',
+    'aiforce-foundations': 'Salesforce Certified AIforce Foundations',
     'mulesoft-integration-foundations': 'Salesforce Certified MuleSoft Integration Foundations',
     // Marketing
     'email-specialist': 'Salesforce Marketing Cloud Email Specialist',
@@ -1871,6 +1876,24 @@ const CERT_SPECIFIC_FAQS: Record<string, FaqItem[]> = {
     {
       question: 'What\'s the difference between Marketing Cloud Admin and Consultant?',
       answer: 'Admin focuses on day-to-day administration and configuration. Consultant focuses on strategy, solution design, and implementing Marketing Cloud solutions for clients.',
+    },
+  ],
+  'aiforce-foundations': [
+    {
+      question: 'What is the AIforce Foundations exam?',
+      answer: 'Salesforce Certified AIforce Foundations (AI-102) is a foundational exam, new for Winter ’27, for business users who want to show they understand how AI connects Salesforce data, business logic and actions to everyday tools. It covers AIforce and the Headless Toolkit (34%), AI Skills (23%), Slack (22%) and Agentforce Coworker (21%).',
+    },
+    {
+      question: 'How much does the AIforce Foundations exam cost?',
+      answer: 'The list fee is US$75 and retakes are free. Salesforce is offering an introductory price of US$39 for your first attempt if you register between December 1, 2026 and March 31, 2027 and sit the exam by April 30, 2027.',
+    },
+    {
+      question: 'When can I take the AIforce Foundations exam?',
+      answer: 'Registration opened on December 1, 2026. Exam appointments are available from December 21, 2026, online or at a test centre.',
+    },
+    {
+      question: 'Do I need developer or admin experience for AIforce Foundations?',
+      answer: 'No. Salesforce says no developer or admin experience is required, there is no prerequisite credential, and candidates are not expected to have set up the Headless Toolkit, HXL or MCP connections. There is no maintenance requirement at this time.',
     },
   ],
   'marketing-cloud-engagement-foundations': [
@@ -3169,6 +3192,7 @@ export const SLUG_TO_DIFFICULTY: Record<string, CertDifficulty> = {
   'platform-foundations': 'easy',
   'ai-associate': 'easy',
   'marketing-cloud-engagement-foundations': 'easy',
+  'aiforce-foundations': 'easy',
   'mulesoft-integration-foundations': 'easy',
   'sales-foundations': 'easy',
   

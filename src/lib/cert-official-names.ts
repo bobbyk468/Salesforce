@@ -9,6 +9,7 @@ export const OFFICIAL_CERT_NAMES: Record<string, string> = {
   'platform-foundations': 'Salesforce Certified Platform Foundations',
   'ai-associate': 'Salesforce Certified AI Associate',
   'marketing-cloud-engagement-foundations': 'Salesforce Certified Marketing Cloud Engagement Foundations',
+  'aiforce-foundations': 'Salesforce Certified AIforce Foundations',
   'mulesoft-integration-foundations': 'Salesforce Certified MuleSoft Integration Foundations',
   // Administrator (aliases in cert-name-aliases)
   administrator: 'Salesforce Certified Platform Administrator',

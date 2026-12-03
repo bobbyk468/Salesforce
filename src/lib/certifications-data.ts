@@ -30,6 +30,7 @@ const RAW_CERTIFICATION_CATEGORIES: CertificationCategory[] = [
     items: [
       { name: 'Platform Foundations', href: '/certifications/platform-foundations' },
       { name: 'AI Associate', href: '/certifications/ai-associate' },
+      { name: 'AIforce Foundations', href: '/certifications/aiforce-foundations' },
       { name: 'Marketing Cloud Engagement Foundations', href: '/certifications/marketing-cloud-engagement-foundations' },
       { name: 'MuleSoft Integration Foundations', href: '/certifications/mulesoft-integration-foundations' },
     ],
@@ -569,6 +570,7 @@ export const CERT_DIFFICULTY_LEVELS: Record<string, DifficultyLevel> = {
   // ===== BEGINNER (Associate + Foundations) =====
   'platform-foundations': 'beginner',
   'ai-associate': 'beginner',
+  'aiforce-foundations': 'beginner',
   'marketing-cloud-engagement-foundations': 'beginner',
   'mulesoft-integration-foundations': 'beginner',
   'sales-foundations': 'beginner',

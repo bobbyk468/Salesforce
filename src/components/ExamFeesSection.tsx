@@ -81,7 +81,7 @@ export default function ExamFeesSection({ slug }: ExamFeesSectionProps) {
           <div>
             <h3 className="font-semibold text-gray-900 text-sm sm:text-base mb-1">{sharedHeading('fees.validity', { name: bare })}</h3>
             <p className="text-gray-600 text-sm sm:text-base">
-              {slug === 'platform-foundations'
+              {slug === 'platform-foundations' || slug === 'aiforce-foundations'
                 ? 'The official exam guide lists no required maintenance for this certification at this time. Check the issuer’s current credential page before relying on this.'
                 : slug === 'app-builder'
                 ? 'The Platform App Builder exam guide says maintenance is due three times a year. Salesforce’s maintenance schedule lists App Builder in the Winter cycle. Check your Trailblazer profile for your assigned badge and deadline.'

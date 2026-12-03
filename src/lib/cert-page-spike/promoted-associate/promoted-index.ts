@@ -44,6 +44,7 @@ import marketingCloudAdvancedCrossChannelApJson from './marketing-cloud-advanced
 import marketingCloudConsultantJson from './marketing-cloud-consultant.json'
 import marketingCloudEngagementAdminJson from './marketing-cloud-engagement-admin.json'
 import marketingCloudEngagementDeveloperJson from './marketing-cloud-engagement-developer.json'
+import aiforceFoundationsJson from './aiforce-foundations.json'
 import marketingCloudEngagementFoundationsJson from './marketing-cloud-engagement-foundations.json'
 import marketingCloudIntelligenceApJson from './marketing-cloud-intelligence-ap.json'
 import marketingCloudNextConsultantJson from './marketing-cloud-next-consultant.json'
@@ -139,6 +140,7 @@ export const PROMOTED_ASSOCIATE_SLUGS = [
   'marketing-cloud-consultant',
   'marketing-cloud-engagement-admin',
   'marketing-cloud-engagement-developer',
+  'aiforce-foundations',
   'marketing-cloud-engagement-foundations',
   'marketing-cloud-intelligence-ap',
   'marketing-cloud-next-consultant',
@@ -234,6 +236,7 @@ export const promotedAssociateCertBodies: Record<PromotedAssociateSlug, Associat
   'marketing-cloud-consultant': validateAssociateSpikeBody(withCertHeadings('marketing-cloud-consultant', marketingCloudConsultantJson), 'marketing-cloud-consultant'),
   'marketing-cloud-engagement-admin': validateAssociateSpikeBody(withCertHeadings('marketing-cloud-engagement-admin', marketingCloudEngagementAdminJson), 'marketing-cloud-engagement-admin'),
   'marketing-cloud-engagement-developer': validateAssociateSpikeBody(withCertHeadings('marketing-cloud-engagement-developer', marketingCloudEngagementDeveloperJson), 'marketing-cloud-engagement-developer'),
+  'aiforce-foundations': validateAssociateSpikeBody(withCertHeadings('aiforce-foundations', aiforceFoundationsJson), 'aiforce-foundations'),
   'marketing-cloud-engagement-foundations': validateAssociateSpikeBody(withCertHeadings('marketing-cloud-engagement-foundations', marketingCloudEngagementFoundationsJson), 'marketing-cloud-engagement-foundations'),
   'marketing-cloud-intelligence-ap': validateAssociateSpikeBody(withCertHeadings('marketing-cloud-intelligence-ap', marketingCloudIntelligenceApJson), 'marketing-cloud-intelligence-ap'),
   'marketing-cloud-next-consultant': validateAssociateSpikeBody(withCertHeadings('marketing-cloud-next-consultant', marketingCloudNextConsultantJson), 'marketing-cloud-next-consultant'),

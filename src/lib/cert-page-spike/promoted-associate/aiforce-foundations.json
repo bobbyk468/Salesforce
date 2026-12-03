@@ -1,0 +1,232 @@
+{
+  "template": "associate",
+  "whoIsThisFor": {
+    "personas": [
+      {
+        "label": "Business users who work with AI every day",
+        "description": "You use Slack, AI assistants or agents at work and want to show you understand how they connect to Salesforce data and actions."
+      },
+      {
+        "label": "People new to Salesforce AI",
+        "description": "You have up to six months of introductory experience with AI concepts, Salesforce AI features or chat tools such as Slack or Claude."
+      },
+      {
+        "label": "Team leads planning AI adoption",
+        "description": "You want a shared language for the Headless Toolkit, Agentforce Coworker and AI skills before your team starts using them."
+      }
+    ]
+  },
+  "examDifficulty": {
+    "summary": "This is a foundational exam for business users. Salesforce states that no developer or admin experience is required, and candidates are not expected to have set up the Headless Toolkit, the Headless Experience Layer (HXL) or Model Context Protocol (MCP) connections. It checks whether you know why and when to use each capability, not how to build it.",
+    "bullets": [
+      "<strong>40 scored questions</strong> in 70 minutes, plus up to five unscored questions that do not count.",
+      "<strong>65% to pass</strong>, which is 26 correct answers out of 40.",
+      "<strong>Exam fee: US$75</strong>, with an introductory price of US$39 for registrations up to March 31, 2027. Retakes are free.",
+      "<strong>New for Winter ’27.</strong> Registration opened December 1, 2026, and exam appointments start December 21, 2026."
+    ],
+    "passRateGuidance": "The exam is new, so there are few outside study notes yet. Work through Salesforce’s official trail for the exam, then check that you can explain each objective in the exam guide in your own words."
+  },
+  "examFormat": {
+    "intro": "The exam is proctored online or at a test centre. Questions align to the Winter ’27 release and cover four areas: AIforce and the Headless Toolkit (34%), AI Skills (23%), Slack (22%) and Agentforce Coworker (21%).",
+    "scenarioPercent": "Expect short business situations that ask which capability fits, such as whether a task belongs to an AI coworker, a Slack feature or a skill.",
+    "bestWayToPass": [
+      "<strong>Start with the biggest section:</strong> AIforce and the Headless Toolkit is 34% of the exam. Know what HXL, Salesforce-hosted MCP servers, Metadata Grounding and Agentic Identity are for.",
+      "<strong>Learn the boundaries:</strong> Be clear on what Slack, Agentforce Coworker and AI skills each do, and where they overlap.",
+      "<strong>Think about trust:</strong> Several objectives ask how access is controlled, from scoped agent access to Coworker permissions and Slack AI data controls.",
+      "<strong>Use the official trail:</strong> Salesforce recommends the trail Prepare for Your Salesforce Certified AIforce Foundations Certification."
+    ]
+  },
+  "certificationCard": {
+    "code": "AI-102",
+    "description": "A foundational credential for business users on how AI connects Salesforce data, business logic and actions to the tools people use every day. The exam is 40 scored questions in 70 minutes, with a 65% pass mark, weighted towards AIforce and the Headless Toolkit (34%).",
+    "examDetails": {
+      "questions": 40,
+      "passingScore": "65%",
+      "duration": "70 min",
+      "cost": "$75"
+    },
+    "topics": [
+      "Headless Toolkit",
+      "Headless Experience Layer",
+      "MCP Servers",
+      "Agentic Identity",
+      "Slack AI",
+      "Agentforce Coworker",
+      "AI Skills",
+      "Agentforce Vibes"
+    ]
+  },
+  "keyConcepts": {
+    "blocks": [
+      {
+        "body": "AIforce is about letting Salesforce data and actions show up in any app people already use. The Headless Toolkit is the set of capabilities behind that. The exam outline names four parts: the Headless Experience Layer (HXL), Salesforce-hosted Model Context Protocol (MCP) connections, Metadata Grounding and Agentic Identity. HXL brings Salesforce experiences into supported external AI interfaces. You should know the business purpose of each part and the options, prerequisites and connectivity needs for turning them on in external AI apps."
+      },
+      {
+        "body": "Salesforce-hosted MCP servers let AI apps reach Salesforce data and actions through Model Context Protocol. The exam asks you to tell standard servers from custom ones, and to know what each is used for. Agentic Identity covers how agents are registered and connected, how their access is scoped and how they are authorized to act on behalf of a user. When a question asks how an agent is allowed to do something for a person, think Agentic Identity."
+      },
+      {
+        "body": "Slack brings people, agents and apps together. Slackbot can connect to Salesforce and other systems natively, or through Salesforce-hosted and third-party MCP servers. Slack has its own AI features, and you should know when each one helps. Teams use Slack Code and code channels to build, review and change software with agents. The outline also covers how Slack AI keeps data secure and private, how AI access to content is controlled, and how custom AI apps and agents built for Slack can securely search, read and act on Slack data."
+      },
+      {
+        "body": "Agentforce Coworker is an AI coworker that helps across everyday apps. It grounds answers in connected sources, routes tasks to specialized agents and uses skills. It can reach data in first-party sources and in federated third-party enterprise platforms. Controls and permissions govern how it behaves, what data it can access and which actions it can take. For admins, know the setup requirements, the permissions involved and the observability features used to watch what it does."
+      },
+      {
+        "body": "An AI skill gives an agent instructions for a specific kind of task. The exam covers what makes a skill effective, common use cases, and how skills are created, shared and applied across supported AI apps and interfaces. Skills are not tied to one product: they support agent work across the Headless Toolkit, Slack, Agentforce Coworker and Agentforce Vibes."
+      }
+    ]
+  },
+  "scenarioTips": {
+    "intro": "This exam rewards knowing which capability fits a situation. Read each question for who is acting, where the work happens and what access is needed.",
+    "blocks": [
+      {
+        "body": "If a question is about using Salesforce data or actions inside another AI app, look at the Headless Toolkit: HXL for the experience, MCP servers for the connection."
+      },
+      {
+        "body": "If a question is about an agent acting for a person, the answer usually involves Agentic Identity: registration, connectivity, scoped access and authorization."
+      },
+      {
+        "body": "If the work happens in Slack, decide whether it is Slackbot, a Slack AI feature, a code channel or a custom app built for Slack."
+      },
+      {
+        "body": "If the question describes an assistant that works across apps, finds answers in connected sources and hands work to other agents, think Agentforce Coworker."
+      },
+      {
+        "body": "If the question is about teaching an agent how to do a repeatable task, think AI skills, and remember they work across several products."
+      }
+    ]
+  },
+  "nextCertsAfter": {
+    "intro": "Where people usually go after this one:",
+    "links": [
+      {
+        "href": "/certifications/agentforce-specialist",
+        "label": "Agentforce Specialist"
+      },
+      {
+        "href": "/certifications/slack-consultant",
+        "label": "Slack Consultant"
+      },
+      {
+        "href": "/certifications/data-360-consultant",
+        "label": "Data 360 Consultant"
+      }
+    ]
+  },
+  "tocSections": [
+    { "id": "exam-prep", "title": "Exam Prep Content" },
+    { "id": "key-concepts", "title": "Key Concepts" },
+    { "id": "scenario-tips", "title": "How to Pass" },
+    { "id": "difficulty-heatmap", "title": "Difficulty Heatmap" },
+    { "id": "practice-questions", "title": "Practice Questions" },
+    { "id": "more-questions", "title": "Get More Questions" },
+    { "id": "related-certs", "title": "Related Certifications" },
+    { "id": "faq", "title": "Exam FAQs" }
+  ],
+  "sampleQuestions": [
+    {
+      "question": "Which section of the AIforce Foundations exam carries the most weight?",
+      "options": ["Slack", "AIforce and Headless Toolkit", "Agentforce Coworker", "AI Skills"],
+      "correctAnswer": 1,
+      "explanation": "AIforce and Headless Toolkit is 34% of the exam, the largest of the four sections.",
+      "whyWrong": ["Slack is 22% of the exam.", "Agentforce Coworker is 21% of the exam.", "AI Skills is 23% of the exam."]
+    },
+    {
+      "question": "What does Agentic Identity cover?",
+      "options": ["How agents are registered, connected, given scoped access and authorized to act for a user", "How users reset their passwords", "How reports are shared with a team", "How Slack channels are archived"],
+      "correctAnswer": 0,
+      "explanation": "The exam outline says Agentic Identity enables agent registration, agent connectivity, scoped access and authorization for agents to act on behalf of users.",
+      "whyWrong": ["Password resets are user login settings, not agent identity.", "Report sharing is a reporting feature, not agent identity.", "Archiving channels is Slack housekeeping, not agent identity."]
+    },
+    {
+      "question": "What does the Headless Experience Layer (HXL) do?",
+      "options": ["Stores files for Slack messages", "Replaces the Salesforce mobile app", "Brings Salesforce experiences into supported external AI interfaces", "Runs scheduled data imports"],
+      "correctAnswer": 2,
+      "explanation": "The outline says HXL enables Salesforce experiences across supported external AI interfaces.",
+      "whyWrong": ["File storage is not the purpose of HXL.", "HXL is about external AI interfaces, not replacing the mobile app.", "Scheduled imports are a data tool, not HXL."]
+    },
+    {
+      "question": "A team wants a Salesforce-hosted MCP server that offers the specific tools it chooses, rather than the set Salesforce provides. Which type fits?",
+      "options": ["A Slack canvas", "A standard MCP server", "A sandbox", "A custom MCP server"],
+      "correctAnswer": 3,
+      "explanation": "The exam asks you to tell standard Salesforce-hosted MCP servers from custom ones. A custom server is the one you set up with your own choice of tools.",
+      "whyWrong": ["A canvas is a Slack document, not an MCP server.", "A standard server comes with the capabilities Salesforce provides.", "A sandbox is a test org, not an MCP server."]
+    },
+    {
+      "question": "How can Slackbot connect to Salesforce and other systems?",
+      "options": ["Only through email", "Natively, or through Salesforce-hosted and third-party MCP servers", "Only through a nightly file export", "It cannot connect to other systems"],
+      "correctAnswer": 1,
+      "explanation": "The outline says Slackbot connects to Salesforce and other systems natively or through Salesforce-hosted and third-party MCP servers.",
+      "whyWrong": ["Email is not how Slackbot connects.", "A file export is not a live connection.", "Slackbot can connect to other systems."]
+    },
+    {
+      "question": "What do teams use Slack Code and Slack code channels for?",
+      "options": ["Building, reviewing and changing software", "Setting up user passwords", "Printing reports", "Booking certification exams"],
+      "correctAnswer": 0,
+      "explanation": "The outline says teams use Slack Code and code channels to build, review and change software.",
+      "whyWrong": ["Passwords are not managed in code channels.", "Code channels are for software work, not printing.", "Exams are booked through Trailhead Academy."]
+    },
+    {
+      "question": "Agentforce Coworker gets a request that a specialized agent handles better. What can it do?",
+      "options": ["Delete the request", "Ask the user to rewrite it as code", "Route the task to the specialized agent", "Send it to every user in the org"],
+      "correctAnswer": 2,
+      "explanation": "Salesforce describes Agentforce Coworker as able to route tasks to specialized agents, as well as ground answers in connected sources and use skills.",
+      "whyWrong": ["Coworker routes the task instead of dropping it.", "No code is needed to hand off a task.", "Routing goes to the right agent, not to every user."]
+    },
+    {
+      "question": "Where can Agentforce Coworker access data from?",
+      "options": ["Only spreadsheets on the user's laptop", "Only Salesforce reports", "Only public websites", "First-party sources and federated third-party enterprise platforms"],
+      "correctAnswer": 3,
+      "explanation": "The outline covers Coworker's data access across first-party sources and federated third-party enterprise platforms.",
+      "whyWrong": ["Local spreadsheets are not the sources the outline names.", "Reports are not its only source.", "Public websites are not the sources the outline names."]
+    },
+    {
+      "question": "What governs how Agentforce Coworker behaves, what data it reaches and which actions it can take?",
+      "options": ["The user's screen size", "Coworker controls and permissions", "The order of Slack channels", "The browser's language"],
+      "correctAnswer": 1,
+      "explanation": "The outline says Agentforce Coworker controls and permissions govern agent behavior, data access and available actions.",
+      "whyWrong": ["Screen size has no effect on access.", "Channel order has no effect on access.", "Browser language has no effect on access."]
+    },
+    {
+      "question": "What is the main purpose of an AI skill?",
+      "options": ["To give an agent instructions for a specific kind of task", "To store customer records", "To replace user licenses", "To schedule meetings in a calendar"],
+      "correctAnswer": 0,
+      "explanation": "AI skills provide instructions to agents. The exam also covers what makes a skill effective and common use cases.",
+      "whyWrong": ["Records are stored in objects, not skills.", "Skills do not replace licenses.", "Scheduling meetings is not what a skill is."]
+    },
+    {
+      "question": "Where do AI skills support agent work, according to the exam outline?",
+      "options": ["Only in Slack", "Only in Agentforce Coworker", "Across the Headless Toolkit, Slack, Agentforce Coworker and Agentforce Vibes", "Only in Salesforce reports"],
+      "correctAnswer": 2,
+      "explanation": "The outline describes how AI skills support agent capabilities and workflows across the Headless Toolkit, Slack, Agentforce Coworker and Agentforce Vibes.",
+      "whyWrong": ["Skills are not limited to Slack.", "Skills are not limited to Coworker.", "Reports are not where skills are used."]
+    },
+    {
+      "question": "Who is the AIforce Foundations exam designed for?",
+      "options": ["Certified Technical Architects only", "Developers who write Apex every day", "Admins with five years of experience", "Business users, with no developer or admin experience required"],
+      "correctAnswer": 3,
+      "explanation": "Salesforce designed the exam for AI-savvy business users and states that no developer or admin experience is required.",
+      "whyWrong": ["Architects can take it, but it is not aimed at them.", "Coding is not required.", "Admin experience is not required."]
+    },
+    {
+      "question": "Which of these is one of the Headless Toolkit concepts named in the exam outline?",
+      "options": ["Page layout assignment", "Metadata Grounding", "Data Loader", "Sandbox refresh"],
+      "correctAnswer": 1,
+      "explanation": "The outline lists HXL, Salesforce-hosted MCP connections, Metadata Grounding and Agentic Identity as Headless Toolkit concepts.",
+      "whyWrong": ["Page layouts are an admin setup task.", "Data Loader is a data import tool.", "Sandbox refresh is an environment task."]
+    },
+    {
+      "question": "What does the exam outline expect you to know about custom AI apps and agents built for Slack?",
+      "options": ["They cannot use Slack data", "They read Slack data only after a CSV export", "They can securely search, read and act on Slack data", "They act on data without any permissions"],
+      "correctAnswer": 2,
+      "explanation": "The outline asks you to describe how custom AI apps and agents built for Slack securely search, read and act on Slack data.",
+      "whyWrong": ["They can use Slack data.", "No export is needed.", "Access is still controlled; it is done securely."]
+    },
+    {
+      "question": "Before taking the AIforce Foundations exam, which credential must you hold?",
+      "options": ["None; the exam has no prerequisite", "Platform Administrator", "Agentforce Specialist", "Platform Developer"],
+      "correctAnswer": 0,
+      "explanation": "The exam guide lists the prerequisite as none.",
+      "whyWrong": ["Platform Administrator is not required.", "Agentforce Specialist is not required.", "Platform Developer is not required."]
+    }
+  ]
+}

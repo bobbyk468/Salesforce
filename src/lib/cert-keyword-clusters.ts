@@ -33,6 +33,7 @@ export interface CertKeywordCluster {
 export const CERT_KEYWORD_CLUSTERS: Record<string, CertKeywordCluster> = {
   'platform-foundations': { bare: "Platform Foundations", vendor: 'Salesforce', aliases: ["Plat-101", "Salesforce Associate"] },
   'ai-associate': { bare: "AI Associate", vendor: 'Salesforce', aliases: ["AI-101"] },
+  'aiforce-foundations': { bare: "AIforce Foundations", vendor: 'Salesforce', aliases: ["AI-102"] },
   'marketing-cloud-engagement-foundations': { bare: "Marketing Cloud Engagement Foundations", vendor: 'Salesforce', aliases: ["MC-101", "Marketing Associate"] },
   'mulesoft-integration-foundations': { bare: "MuleSoft Integration Foundations", vendor: 'Salesforce', aliases: ["Mule-101", "MuleSoft Associate"] },
   'administrator': { bare: "Platform Administrator", vendor: 'Salesforce', aliases: ["Plat-Admn-201", "ADM-201", "Salesforce Administrator"] },

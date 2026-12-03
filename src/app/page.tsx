@@ -16,7 +16,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.trailblazeprep.
 
 export const metadata: Metadata = {
   title: { absolute: 'Trailblaze Prep: Free Salesforce Practice Exams & Guides' },
-  description: '2026 Salesforce certification list with free practice questions, study guides, pass mark, exam fee, and prerequisites for all 95 Salesforce certifications.',
+  description: '2026 Salesforce certification list with free practice questions, study guides, pass mark, exam fee, and prerequisites for all 96 Salesforce certifications.',
   alternates: {
     canonical: siteUrl,
     languages: { 'en-US': siteUrl, 'x-default': siteUrl },
@@ -34,6 +34,7 @@ const certificationCategories = [
     certifications: [
       { name: 'Platform Foundations', href: '/certifications/platform-foundations' },
       { name: 'AI Associate (retired)', href: '/certifications/ai-associate' },
+      { name: 'AIforce Foundations', href: '/certifications/aiforce-foundations' },
       { name: 'Marketing Cloud Engagement Foundations', href: '/certifications/marketing-cloud-engagement-foundations' },
       { name: 'MuleSoft Integration Foundations', href: '/certifications/mulesoft-integration-foundations' },
     ],

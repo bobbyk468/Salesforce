@@ -19,7 +19,7 @@ export const CONTACT_FAQS: FaqItem[] = [
   {
     question: 'What certifications do you cover?',
     answer:
-      'All 95 Salesforce and partner credentials across eleven role tracks: Administrator, Developer, Consultant, Architect, Marketing, Associate, Sales, Designer, Tableau, Accredited Professional, and Anthropic Claude partner certifications. That includes the full architect path up to CTA, the MuleSoft and Slack credentials, all 23 Accredited Professional exams, and retired exams such as AI Associate, which we keep as historical guides rather than delete.',
+      'All 96 Salesforce and partner credentials across eleven role tracks: Administrator, Developer, Consultant, Architect, Marketing, Associate, Sales, Designer, Tableau, Accredited Professional, and Anthropic Claude partner certifications. That includes the full architect path up to CTA, the MuleSoft and Slack credentials, all 23 Accredited Professional exams, and retired exams such as AI Associate, which we keep as historical guides rather than delete.',
   },
   {
     question: 'Do you offer refunds?',

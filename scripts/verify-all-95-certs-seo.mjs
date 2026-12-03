@@ -52,6 +52,7 @@ function assertCheck(condition, label, detail = "") {
 const CLUSTER_MAP = {
   "platform-foundations": { bare: "Platform Foundations", vendor: "Salesforce", aliases: ["Plat-101", "Salesforce Associate"] },
   "ai-associate": { bare: "AI Associate", vendor: "Salesforce", aliases: ["AI-101"] },
+  "aiforce-foundations": { bare: "AIforce Foundations", vendor: "Salesforce", aliases: ["AI-102"] },
   "marketing-cloud-engagement-foundations": { bare: "Marketing Cloud Engagement Foundations", vendor: "Salesforce", aliases: ["MC-101", "Marketing Associate"] },
   "mulesoft-integration-foundations": { bare: "MuleSoft Integration Foundations", vendor: "Salesforce", aliases: ["Mule-101", "MuleSoft Associate"] },
   "administrator": { bare: "Platform Administrator", vendor: "Salesforce", aliases: ["Plat-Admn-201", "ADM-201", "Salesforce Administrator"] },
@@ -152,6 +153,7 @@ const PAGE_SPECS = {
   // Track 1: Associate & Foundations (#1 - #4)
   "platform-foundations": { title: ["Platform Foundations", "Plat-101"], must: ["Plat-101", "62%", "32%", "28%", "Dynamic Forms", "AgentExchange"], forbid: ["All four sections are 25%"] },
   "ai-associate": { title: ["AI Associate"], must: ["AI-101", "Retired", "39%", "36%", "17%", "8%"], forbid: [] },
+  "aiforce-foundations": { title: ["AIforce Foundations", "AI-102"], must: ["AI-102", "65%", "34%", "23%", "22%", "21%", "$39"], forbid: [] },
   "marketing-cloud-engagement-foundations": { title: ["Marketing Cloud Engagement Foundations", "MC-101"], must: ["MC-101", "65%", "28%", "22%"], forbid: ["around 62%", "overview (30%)"] },
   "mulesoft-integration-foundations": { title: ["MuleSoft Integration Foundations", "Mule-101"], must: ["Mule-101", "70%", "$75", "20%", "18%"], forbid: ["Integration Concepts and Anypoint Platform are 70%", "$200 fee"] },
 
@@ -492,7 +494,7 @@ async function verifyHomepageAndRedirects() {
   assertCheck(homeRes.status === 200, "[Homepage] HTTP 200");
   const homepage = parseDocument(homeHtml);
   const cards = selectAll('section[id^="certification-track-"] li > div', homepage);
-  assertCheck(cards.length === 95, "[Homepage] 95 certification cards", `Found ${cards.length}`);
+  assertCheck(cards.length === 96, "[Homepage] 96 certification cards", `Found ${cards.length}`);
   assertCheck(selectAll("main time", homepage).some((node) => DomUtils.textContent(node) === "14 November 2026"),
     "[Homepage] Last updated 14 November 2026");
   const retirementCards = cards.filter((card) => /retires Feb 1, 2027/.test(DomUtils.textContent(card)));
@@ -613,7 +615,7 @@ async function verifyHomepageAndRedirects() {
 
 (async () => {
   const slugs = Object.keys(PAGE_SPECS);
-  assertCheck(slugs.length === 95, "Verifier covers 95 certification slugs");
+  assertCheck(slugs.length === 96, "Verifier covers 96 certification slugs");
   console.log(`Verifying all ${slugs.length} certification pages individually...`);
   for (const slug of slugs) {
     await verifySingleCertPage(slug);
@@ -622,7 +624,7 @@ async function verifyHomepageAndRedirects() {
   console.log("\n==========================================");
   console.log(`Checks passed: ${passed} | Checks failed: ${failures}`);
   if (failures === 0) {
-    console.log("SUCCESS: All 95 certification pages, homepage cards, role hubs, exam logistics pages, and permanent redirects passed with 0 failures!");
+    console.log("SUCCESS: All 96 certification pages, homepage cards, role hubs, exam logistics pages, and permanent redirects passed with 0 failures!");
     process.exit(0);
   } else {
     console.error(`FAILED: ${failures} check(s) failed.`);

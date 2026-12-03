@@ -606,6 +606,11 @@ export const CERT_PREREQUISITES: Record<string, CertPrerequisite> = {
     noPrerequisite: true,
   },
 
+  'aiforce-foundations': {
+    slug: 'aiforce-foundations',
+    noPrerequisite: true,
+  },
+
   'marketing-cloud-engagement-foundations': {
     slug: 'marketing-cloud-engagement-foundations',
     noPrerequisite: true,

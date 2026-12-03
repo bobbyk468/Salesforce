@@ -158,6 +158,24 @@ export const CERT_HEADINGS: Record<string, Record<string, string>> = {
     "scenarioTips.blocks.5": "Generative AI & Grounding",
     "nextCertsAfter.heading": "Next Certifications After Associate"
   },
+  "aiforce-foundations": {
+    "whoIsThisFor.heading": "Who should take the AIforce Foundations exam?",
+    "examDifficulty.heading": "How challenging is the AIforce Foundations exam?",
+    "examFormat.heading": "AIforce Foundations exam format",
+    "keyConcepts.h2": "AIforce Foundations: concepts to know",
+    "keyConcepts.blocks.1": "AIforce and the Headless Toolkit",
+    "keyConcepts.blocks.2": "MCP servers and Agentic Identity",
+    "keyConcepts.blocks.3": "Slack, Slackbot and code channels",
+    "keyConcepts.blocks.4": "Agentforce Coworker",
+    "keyConcepts.blocks.5": "AI skills",
+    "scenarioTips.h2": "How to prepare for the AIforce Foundations exam",
+    "scenarioTips.blocks.1": "Spot Headless Toolkit questions",
+    "scenarioTips.blocks.2": "Agents acting for people",
+    "scenarioTips.blocks.3": "Place the Slack feature",
+    "scenarioTips.blocks.4": "Recognize Agentforce Coworker",
+    "scenarioTips.blocks.5": "Know when a skill is the answer",
+    "nextCertsAfter.heading": "Next Certifications After AIforce Foundations"
+  },
   "app-builder": {
     "whoIsThisFor.heading": "Who is the Platform App Builder exam for?",
     "examDifficulty.heading": "Is the Platform App Builder Exam Hard?",
