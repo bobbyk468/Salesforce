@@ -315,15 +315,22 @@ export function getComparisonHubJsonLd({
   return article
 }
 
-/** schema.org salary shape: a yearly USD MonetaryAmountDistribution (estimatedSalary rejects PriceSpecification). */
+/**
+ * schema.org salary shape: a yearly USD MonetaryAmount whose value is a
+ * QuantitativeValue range. Not MonetaryAmountDistribution: that type has no
+ * minValue/maxValue (Semrush flagged them on 2026-12-09), and `duration` is
+ * not valid on MonetaryAmount, so the period goes in unitText instead.
+ * estimatedSalary also rejects PriceSpecification.
+ */
 function getUsAnnualSalaryDistribution(median: number, minValue?: number, maxValue?: number) {
   return {
-    '@type': 'MonetaryAmountDistribution',
-    name: 'base',
+    '@type': 'MonetaryAmount',
     currency: 'USD',
-    duration: 'P1Y',
-    median,
-    ...(minValue && maxValue ? { minValue, maxValue } : {}),
+    value: {
+      '@type': 'QuantitativeValue',
+      ...(minValue && maxValue ? { minValue, maxValue } : { value: median }),
+      unitText: 'YEAR',
+    },
   }
 }
 

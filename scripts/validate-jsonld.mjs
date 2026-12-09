@@ -41,7 +41,8 @@ const REQUIRED = {
   Person: ['name'],
   ItemList: ['itemListElement'],
   Occupation: ['name', 'estimatedSalary', 'occupationLocation'],
-  MonetaryAmountDistribution: ['currency', 'duration'],
+  MonetaryAmount: ['currency', 'value'],
+  QuantitativeValue: [],
   Dataset: ['name', 'description'],
   DataDownload: ['contentUrl', 'encodingFormat'],
   Course: ['name', 'description', 'provider'],
@@ -80,6 +81,9 @@ const check = (node, at, page) => {
       }
       // A Quiz question is answered by acceptedAnswer; a FAQ question also needs its text.
       if (type === 'Question' && node.name === undefined && node.text === undefined) errors.push(`${page}: Question has neither name nor text at ${at}`)
+      // Properties schema.org does not define on these types (Semrush flags them).
+      if (type === 'MonetaryAmountDistribution') for (const p of ['minValue', 'maxValue']) if (p in node) errors.push(`${page}: ${p} is not a MonetaryAmountDistribution property at ${at}`)
+      if (type === 'MonetaryAmount' && 'duration' in node) errors.push(`${page}: duration is not a MonetaryAmount property at ${at}`)
       if (type === 'ListItem' && node.item === undefined && node.url === undefined && node.name === undefined) errors.push(`${page}: ListItem has no item, url or name at ${at}`)
     }
   }
