@@ -118,6 +118,17 @@ export default function SalesforceListPage() {
         <p>
           If you are new to Salesforce, compare Associate, Administrator, and Platform App Builder options. If you already work on Salesforce projects, use the role groups below to find a credential that fits your product area, budget, and experience.
         </p>
+        <p className="mt-3">
+          Need this list as data? Download the{' '}
+          <a href="/datasets/salesforce-certifications.csv" type="text/csv" download className="text-salesforce-blue hover:underline font-medium">
+            Salesforce certifications CSV
+          </a>{' '}
+          (exam fees, durations, question counts, and prerequisites for every credential), or see the{' '}
+          <Link href="/salesforce-certification-report" className="text-salesforce-blue hover:underline font-medium">
+            certification benchmark report
+          </Link>{' '}
+          for the full dataset in JSON.
+        </p>
       </section>
 
       {/* Summary stats */}

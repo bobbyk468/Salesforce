@@ -31,7 +31,7 @@ const ROLE_TITLES: Record<string, string> = {
   'accredited-professional': `Salesforce Accredited Professional Salary Guide (${RELEASE_YEAR})`,
   sales:                  `Salesforce Sales Career Path & Salary Guide (${RELEASE_YEAR})`,
   designer:               `Salesforce Designer Career Path & Salary Guide (${RELEASE_YEAR})`,
-  claude:                 `Anthropic Claude Career Path & Salary Guide (${RELEASE_YEAR})`,
+  claude:                 'Claude AI Certifications: Associate, Developer & Architect',
 }
 
 /** Grammatical person-noun for "What Does a ___ Do Day-to-Day?", category.name alone reads
@@ -611,6 +611,23 @@ function fitRoleTitle(title: string, roleName: string): string {
     ?? `${roleName} Certification Career Path & Guide`
 }
 
+/** Hand-written descriptions where the generic template misses the hub's
+ *  search intent: the Claude hub answers "Claude AI certification" searches,
+ *  and the Administrator hub is the career page, leaving exam searches to
+ *  /certifications/administrator. Keep each 100–130 characters. */
+const ROLE_DESCRIPTIONS: Record<string, string> = {
+  claude:
+    'Claude AI certification guide: compare Anthropic\u2019s Associate, Developer and Architect exams and pick the right Claude credential.',
+  administrator:
+    'Salesforce Administrator career path: salary, the admin certification sequence after ADM-201, and which exam to take next.',
+}
+
+/** H1 overrides; every other hub renders "{name} Certifications". */
+const ROLE_H1: Record<string, string> = {
+  claude: 'Claude AI Certifications',
+  administrator: 'Salesforce Administrator Career Path & Certifications',
+}
+
 function fitRoleDescription(roleName: string): string {
   const candidates = [
     `${roleName} certifications: compare credentials, career paths, role responsibilities, and study guides to plan your next step.`,
@@ -633,7 +650,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ROLE_TITLES[slug] || `Salesforce ${category.name} Certifications (${RELEASE_YEAR})`,
     category.name,
   )
-  const description = fitRoleDescription(category.name)
+  const description = ROLE_DESCRIPTIONS[slug] ?? fitRoleDescription(category.name)
   
   return {
     title: { absolute: title },
@@ -730,7 +747,7 @@ export default async function RoleCertificationsPage({ params }: Props) {
     ROLE_TITLES[slug] || `Salesforce ${category.name} Certifications (${RELEASE_YEAR})`,
     category.name,
   )
-  const description = fitRoleDescription(category.name)
+  const description = ROLE_DESCRIPTIONS[slug] ?? fitRoleDescription(category.name)
 
   const breadcrumb = [
     { name: 'Home', url: '/' },
@@ -776,7 +793,7 @@ export default async function RoleCertificationsPage({ params }: Props) {
       <ContentPageAuthor />
 
       <div data-lcp-header className="mb-10">
-        <h1 className="text-4xl font-bold text-gray-900 mb-2">{category.name} Certifications</h1>
+        <h1 className="text-4xl font-bold text-gray-900 mb-2">{ROLE_H1[slug] ?? `${category.name} Certifications`}</h1>
         <LastUpdated />
         <p className="text-xl text-gray-600 mb-2">
           {roleCertCount} certification{roleCertCount !== 1 ? 's' : ''} in this role.{' '}
@@ -787,6 +804,19 @@ export default async function RoleCertificationsPage({ params }: Props) {
             'Each certification has its own study guide, exam weightage, and practice questions. Start with the one that matches your goal.'}
         </p>
       </div>
+
+      {slug === 'administrator' && (
+        <div className="mb-8 rounded-xl border border-blue-100 bg-blue-50 p-5 text-sm leading-6 text-gray-700">
+          <p>
+            <span className="font-semibold text-gray-900">Preparing for the ADM-201 exam?</span> This page covers the
+            administrator career path and what comes after the first credential. The{' '}
+            <Link href="/certifications/administrator" className="font-medium text-salesforce-blue hover:underline">
+              Salesforce Certified Platform Administrator practice exam and study guide
+            </Link>{' '}
+            has the exam outline, section weightage, and free practice questions.
+          </p>
+        </div>
+      )}
 
       <section className="rounded-xl border border-gray-100 bg-white p-6 mb-8">
         <h2 className="text-xl font-bold text-gray-900 mb-3">How to Use This {category.name} Certification Hub</h2>
