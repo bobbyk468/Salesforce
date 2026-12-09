@@ -396,17 +396,18 @@ async function verifySingleCertPage(slug) {
     `TOC: ${positions.map((x) => x.id).join(" > ")} | DOM: ${inDocumentOrder.join(" > ")}`);
 
   // 5b. The four universal-template checks: the same disambiguation intro,
-  // dumps section and dumps FAQ on every page, no generic track banner left,
+  // no dumps section or FAQ, no generic track banner left,
   // and no section heading repeated immediately by its own subheading.
   const textOnly = content("main", document);
   assertCheck(textOnly.includes("You are in the right place whether you searched for"),
     `[${slug}] Renders the shared disambiguation intro`);
   assertCheck(!textOnly.includes("New to this track? Our"),
     `[${slug}] No generic "New to this track?" banner`);
-  assertCheck(textOnly.includes("Official Exam Code of Conduct: Practice Questions vs. Exam Dumps"),
-    `[${slug}] Renders the dumps code-of-conduct section`);
-  assertCheck(textOnly.includes("practice questions instead of exam dumps?"),
-    `[${slug}] Renders the dumps FAQ question`);
+  // The dumps section and FAQ were removed on 2026-12-09.
+  assertCheck(!textOnly.includes("Practice Questions vs. Exam Dumps"),
+    `[${slug}] No dumps code-of-conduct section`);
+  assertCheck(!textOnly.includes("instead of exam dumps?"),
+    `[${slug}] No dumps FAQ question`);
   const headings = selectAll("main h2, main h3", document)
     .map((h) => DomUtils.textContent(h).replace(/\s+/g, " ").trim().toLowerCase())
     .filter(Boolean);
