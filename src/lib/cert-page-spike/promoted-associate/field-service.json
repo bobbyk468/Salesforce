@@ -155,9 +155,9 @@
       "correctAnswer": 3,
       "explanation": "Service Resource is the best fit because a Service Resource represents a person or other resource used in field operations. Availability is affected by related configuration and is not simply a property of the record alone.",
       "whyWrong": [
-        "A booked customer visit is not the best choice because service Appointment represents scheduled work, not technician availability itself.",
-        "A geographic service area is not the best choice because service Territory defines a geographic/logical area, not individual technician availability.",
-        "A schedule of working times is not the best choice because operating Hours define when a resource/location is generally open, but Service Resource specifically represents the technician's availability record."
+        "A booked customer visit is not the best choice because Service Appointment represents scheduled work, not technician availability itself.",
+        "A geographic service area is not the best choice because Service Territory defines a geographic/logical area, not individual technician availability.",
+        "A schedule of working times is not the best choice because Operating Hours define when a resource/location is generally open, but Service Resource specifically represents the technician's availability record."
       ]
     },
     {
@@ -187,9 +187,9 @@
       "correctAnswer": 1,
       "explanation": "Field Service Mobile is the best fit because the Field Service Mobile App allows technicians to access schedules, update work orders, and capture signatures even without internet connectivity.",
       "whyWrong": [
-        "Service Console for desktop agents is not the best choice because service Console is a general Salesforce interface, not the mobile offline-capable app for technicians.",
-        "Lightning Experience for office users is not the best choice because lightning Experience is the general desktop interface, not the mobile offline app for field technicians.",
-        "Dispatcher Console for dispatchers is not the best choice because dispatcher Console is used by dispatchers in the office, not by field technicians in the field."
+        "Service Console for desktop agents is not the best choice because Service Console is a general Salesforce interface, not the mobile offline-capable app for technicians.",
+        "Lightning Experience for office users is not the best choice because Lightning Experience is the general desktop interface, not the mobile offline app for field technicians.",
+        "Dispatcher Console for dispatchers is not the best choice because Dispatcher Console is used by dispatchers in the office, not by field technicians in the field."
       ]
     },
     {
@@ -203,9 +203,9 @@
       "correctAnswer": 3,
       "explanation": "Skills and territory membership is the best fit because skill Requirements on the Work Type and Service Territory membership determine which Service Resources are eligible for scheduling.",
       "whyWrong": [
-        "The technician’s Salesforce profile is not the best choice because user Profile alone controls broad access, not the specific scheduling eligibility criteria.",
-        "Permission sets assigned to the technician is not the best choice because permission Sets grant feature access, not specifically scheduling eligibility.",
-        "The technician’s place in the role hierarchy is not the best choice because role Hierarchy determines record visibility, not specifically technician scheduling eligibility."
+        "The technician’s Salesforce profile is not the best choice because User Profile alone controls broad access, not the specific scheduling eligibility criteria.",
+        "Permission sets assigned to the technician is not the best choice because Permission Sets grant feature access, not specifically scheduling eligibility.",
+        "The technician’s place in the role hierarchy is not the best choice because Role Hierarchy determines record visibility, not specifically technician scheduling eligibility."
       ]
     },
     {
@@ -219,9 +219,9 @@
       "correctAnswer": 3,
       "explanation": "Dispatcher Console Gantt is the best fit because the Dispatcher Console Gantt shows a visual timeline of scheduled appointments across service resources.",
       "whyWrong": [
-        "A calendar list showing appointment dates is not the best choice because calendar View shows a different, less operationally detailed schedule view.",
-        "A record list sorted by appointment time is not the best choice because list View shows tabular data, not the visual timeline dispatchers use.",
-        "A territory map showing service locations is not the best choice because map View shows geographic location, not the visual scheduling timeline being described."
+        "A calendar list showing appointment dates is not the best choice because Calendar View shows a different, less operationally detailed schedule view.",
+        "A record list sorted by appointment time is not the best choice because List View shows tabular data, not the visual timeline dispatchers use.",
+        "A territory map showing service locations is not the best choice because Map View shows geographic location, not the visual scheduling timeline being described."
       ]
     },
     {
@@ -251,9 +251,9 @@
       "correctAnswer": 1,
       "explanation": "Service Appointment under its Work Order is the best fit because service Appointments are child records of Work Orders.",
       "whyWrong": [
-        "A Service Resource assigned to the job is not the best choice because service Resource represents the technician, not the object linking appointment to work order.",
-        "Operating Hours linked to the territory is not the best choice because operating Hours define availability windows, not the appointment-to-work-order link.",
-        "A Service Territory linked to the customer is not the best choice because service Territory defines a geographic area, not the appointment-to-work-order link."
+        "A Service Resource assigned to the job is not the best choice because Service Resource represents the technician, not the object linking appointment to work order.",
+        "Operating Hours linked to the territory is not the best choice because Operating Hours define availability windows, not the appointment-to-work-order link.",
+        "A Service Territory linked to the customer is not the best choice because Service Territory defines a geographic area, not the appointment-to-work-order link."
       ]
     },
     {
@@ -283,8 +283,8 @@
       "correctAnswer": 1,
       "explanation": "Dispatcher Console Gantt is the best fit because the Gantt allows manual drag-and-drop scheduling.",
       "whyWrong": [
-        "A list view used to edit records is not the best choice because list View alone doesn't support drag-and-drop scheduling, that's the Gantt's specific function.",
-        "A map view used to locate service addresses is not the best choice because map View alone doesn't support drag-and-drop scheduling, that's the Gantt's specific function.",
+        "A list view used to edit records is not the best choice because List View alone doesn't support drag-and-drop scheduling, that's the Gantt's specific function.",
+        "A map view used to locate service addresses is not the best choice because Map View alone doesn't support drag-and-drop scheduling, that's the Gantt's specific function.",
         "A report used to summarize appointment history is not the best choice because reports display data, they don't support interactive drag-and-drop scheduling."
       ]
     },
@@ -349,7 +349,7 @@
       "whyWrong": [
         "Manual assignment by a dispatcher only is not the best choice because manual assignment is the opposite of the automated optimization being asked about.",
         "The Gantt display with no scheduling service is not the best choice because gantt alone is a visualization tool, not the automated scheduling engine itself.",
-        "A map that only shows service locations is not the best choice because map View alone is a visualization tool, not the automated scheduling engine itself."
+        "A map that only shows service locations is not the best choice because Map View alone is a visualization tool, not the automated scheduling engine itself."
       ]
     },
     {
@@ -379,9 +379,9 @@
       "correctAnswer": 3,
       "explanation": "Service Contracts and Entitlements is the best fit because service Contracts and Entitlements define SLAs and covered services.",
       "whyWrong": [
-        "Work Types to define expected job details is not the best choice because work Type alone defines job templates, not entitlement/SLA tracking.",
-        "Operating Hours to set availability windows is not the best choice because operating Hours alone define availability windows, not entitlement/SLA tracking.",
-        "Service Resources to list assigned workers is not the best choice because service Resource alone represents technicians, not entitlement/SLA tracking."
+        "Work Types to define expected job details is not the best choice because Work Type alone defines job templates, not entitlement/SLA tracking.",
+        "Operating Hours to set availability windows is not the best choice because Operating Hours alone define availability windows, not entitlement/SLA tracking.",
+        "Service Resources to list assigned workers is not the best choice because Service Resource alone represents technicians, not entitlement/SLA tracking."
       ]
     },
     {

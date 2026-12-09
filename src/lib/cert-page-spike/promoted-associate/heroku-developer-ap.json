@@ -307,7 +307,7 @@
       "whyWrong": [
         "Put the password in source code is not the best choice because it does not meet the scenario as directly as Read the DATABASE_URL config var set by the add-on.",
         "Scan the network for a database is not the best choice because apps don't need to search for the database.",
-        "Retrieve the URL from email is not the best choice because heroku doesn't send connection details by email."
+        "Retrieve the URL from email is not the best choice because Heroku doesn't send connection details by email."
       ]
     },
     {
@@ -323,7 +323,7 @@
       "whyWrong": [
         "Push source code to production again is not the best choice because pushing again creates a new build that might differ.",
         "Build a new slug with a different buildpack is not the best choice because a new buildpack produces a different build.",
-        "Copy the files to production over FTP is not the best choice because heroku doesn't deploy by FTP."
+        "Copy the files to production over FTP is not the best choice because Heroku doesn't deploy by FTP."
       ]
     },
     {

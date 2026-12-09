@@ -178,7 +178,7 @@
       "whyWrong": [
         "The images exceed a size limit is not the best choice because the images weren't in the database.",
         "The database is full is not the best choice because it does not meet the scenario as directly as Dyno disk is temporary and is cleared on restart.",
-        "Heroku removes images by policy is not the best choice because heroku doesn't target images. The whole local disk is temporary."
+        "Heroku removes images by policy is not the best choice because Heroku doesn't target images. The whole local disk is temporary."
       ]
     },
     {

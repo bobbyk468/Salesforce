@@ -162,8 +162,8 @@
       "explanation": "Customer Service is the best fit because the Customer Service template is optimised for self-service portals, it includes pre-built components for case creation, case tracking, Knowledge article search, and community discussion.",
       "whyWrong": [
         "Build Your Own is not the best choice because 'Build Your Own' requires custom development, not the purpose-built self-service case template being asked about.",
-        "Partner Central is not the best choice because partner Central is designed for partner relationship management, not general customer self-service case tracking.",
-        "Help Center is not the best choice because help Center is more focused on knowledge/FAQ browsing than the case submission/tracking workflow described."
+        "Partner Central is not the best choice because Partner Central is designed for partner relationship management, not general customer self-service case tracking.",
+        "Help Center is not the best choice because Help Center is more focused on knowledge/FAQ browsing than the case submission/tracking workflow described."
       ]
     },
     {
@@ -193,9 +193,9 @@
       "correctAnswer": 2,
       "explanation": "Sharing Sets is the best fit because sharing Sets grant external users (Customer Community or Partner Community licence holders) access to records that match their Account or Contact via a defined access mapping, without requiring sharing rules or roles.",
       "whyWrong": [
-        "Manual record sharing is not the best choice because manual Sharing is a one-off mechanism, not the systematic Account/Contact-based access mechanism being asked about.",
-        "Role hierarchy is not the best choice because role Hierarchy is an internal Salesforce access structure, not designed for external user access.",
-        "External Account Hierarchy is not the best choice because sharing Sets grant access based on criteria matching, not specifically Account/Contact relationship."
+        "Manual record sharing is not the best choice because Manual Sharing is a one-off mechanism, not the systematic Account/Contact-based access mechanism being asked about.",
+        "Role hierarchy is not the best choice because Role Hierarchy is an internal Salesforce access structure, not designed for external user access.",
+        "External Account Hierarchy is not the best choice because Sharing Sets grant access based on criteria matching, not specifically Account/Contact relationship."
       ]
     },
     {
@@ -209,7 +209,7 @@
       "correctAnswer": 3,
       "explanation": "Show Knowledge before case submission is the best fit because case deflection presents Knowledge Articles to users before they submit a case, suggesting solutions that may resolve the issue without agent involvement. Knowledge must be enabled and articles published to the site for deflection to work.",
       "whyWrong": [
-        "Classify incoming cases with Einstein is not the best choice because einstein Case Classification routes cases after creation, it doesn't itself deflect cases from being created.",
+        "Classify incoming cases with Einstein is not the best choice because Einstein Case Classification routes cases after creation, it doesn't itself deflect cases from being created.",
         "Route emails into Salesforce is not the best choice because email-to-Case with routing is about processing submitted cases, not deflecting them before submission.",
         "Use Web-to-Case without Knowledge is not the best choice because web-to-Case captures cases from a public form, it doesn't deflect case creation through self-service."
       ]
@@ -226,8 +226,8 @@
       "explanation": "Deal Registration is the best fit because deal Registration allows channel partners to claim credit for potential deals by registering them through the partner portal. It prevents channel conflict and ensures partners receive appropriate credit when a deal closes.",
       "whyWrong": [
         "Opportunity tracking is not the best choice because 'Deal Registration' is the correct answer: Partner Relationship Management is the broader category, not the specific feature name being tested here.",
-        "Lead conversion is not the best choice because lead Conversion is a Sales Cloud process, unrelated to partner deal tracking.",
-        "Partner management is not the best choice because opportunity Management alone is a general sales feature, not the partner-specific deal registration capability being asked about."
+        "Lead conversion is not the best choice because Lead Conversion is a Sales Cloud process, unrelated to partner deal tracking.",
+        "Partner management is not the best choice because Opportunity Management alone is a general sales feature, not the partner-specific deal registration capability being asked about."
       ]
     },
     {
@@ -273,9 +273,9 @@
       "correctAnswer": 3,
       "explanation": "Salesforce CMS is the best fit because salesforce CMS is a headless content management system that enables content teams to create and publish structured content (news articles, product descriptions, banners) and deliver it to Experience Cloud sites, Marketing Cloud, and external channels via APIs.",
       "whyWrong": [
-        "Document Generation is not the best choice because chatter Groups are for collaboration, not structured multi-channel content publishing.",
+        "Document Generation is not the best choice because Chatter Groups are for collaboration, not structured multi-channel content publishing.",
         "Chatter Groups is not the best choice because it does not meet the scenario as directly as Salesforce CMS.",
-        "Salesforce Knowledge is not the best choice because salesforce Knowledge manages articles but isn't the cross-channel structured content management system being described."
+        "Salesforce Knowledge is not the best choice because Salesforce Knowledge manages articles but isn't the cross-channel structured content management system being described."
       ]
     },
     {
@@ -338,8 +338,8 @@
       "explanation": "Audience visibility rules is the best fit because audience-Based Visibility in Experience Builder allows admins to define when a component or page is visible, such as showing a login prompt to guests and a personalised dashboard to authenticated members. Audiences can be based on login status, user attributes, or record data.",
       "whyWrong": [
         "Profile-based page assignments is not the best choice because it does not meet the scenario as directly as Audience-based component or page visibility.",
-        "Record page layouts is not the best choice because record Detail Page Layouts control field display on records, not member-vs-guest content differentiation.",
-        "Site.com Studio is not the best choice because site.com Studio is a legacy tool, not the current Experience Cloud mechanism for audience-based content visibility."
+        "Record page layouts is not the best choice because Record Detail Page Layouts control field display on records, not member-vs-guest content differentiation.",
+        "Site.com Studio is not the best choice because Site.com Studio is a legacy tool, not the current Experience Cloud mechanism for audience-based content visibility."
       ]
     },
     {
@@ -369,8 +369,8 @@
       "correctAnswer": 1,
       "explanation": "Reports and dashboards with sharing is the best fit because standard Salesforce Reports and Dashboards can be made accessible in Experience Cloud sites by adding the Reports tab and configuring sharing so external users see only their own data. For more advanced analytics, CRM Analytics can be embedded within site pages.",
       "whyWrong": [
-        "CRM Analytics in an iframe only is not the best choice because chatter Feed analytics tracks post engagement, not general business reporting.",
-        "Chatter engagement metrics is not the best choice because salesforce CMS publishing metrics track content performance, not general business reports/dashboards.",
+        "CRM Analytics in an iframe only is not the best choice because Chatter Feed analytics tracks post engagement, not general business reporting.",
+        "Chatter engagement metrics is not the best choice because Salesforce CMS publishing metrics track content performance, not general business reports/dashboards.",
         "CMS publishing metrics is not the best choice because it does not meet the scenario as directly as External-user access to Reports and Dashboards, with sharing configured."
       ]
     },

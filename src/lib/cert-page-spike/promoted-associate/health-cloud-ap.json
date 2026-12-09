@@ -192,9 +192,9 @@
       "correctAnswer": 2,
       "explanation": "FHIR is the best fit because health Cloud's clinical data model is aligned with FHIR, the common standard for exchanging health data.",
       "whyWrong": [
-        "OAuth is not the best choice because oAuth is for authorising app access.",
-        "SOAP is not the best choice because sOAP is a web service protocol, not a health data standard.",
-        "SAML is not the best choice because sAML is for single sign-on."
+        "OAuth is not the best choice because OAuth is for authorising app access.",
+        "SOAP is not the best choice because SOAP is a web service protocol, not a health data standard.",
+        "SAML is not the best choice because SAML is for single sign-on."
       ]
     },
     {
@@ -241,8 +241,8 @@
       "explanation": "Intelligent Appointment Management is the best fit because intelligent appointment management matches patients with providers by availability, skills and location, including self-service booking.",
       "whyWrong": [
         "Price Book for provider services and rates is not the best choice because it does not meet the scenario as directly as Intelligent Appointment Management.",
-        "Chatter group for patient booking requests is not the best choice because chatter groups are for collaboration.",
-        "Web-to-Lead form for new patient referrals is not the best choice because web-to-lead captures sales leads."
+        "Chatter group for patient booking requests is not the best choice because Chatter groups are for collaboration.",
+        "Web-to-Lead form for new patient referrals is not the best choice because Web-to-Lead captures sales leads."
       ]
     },
     {
@@ -257,7 +257,7 @@
       "explanation": "Open the Patient Timeline for ordered events is the best fit because the timeline shows a patient's events in order on their record.",
       "whyWrong": [
         "Build a dashboard for every patient is not the best choice because it does not meet the scenario as directly as Open the Patient Timeline for ordered events.",
-        "Review the Setup Audit Trail is not the best choice because audit Trail tracks setup changes.",
+        "Review the Setup Audit Trail is not the best choice because Audit Trail tracks setup changes.",
         "Create a report instead of using the timeline is not the best choice because building a report each time is slow."
       ]
     },
@@ -306,7 +306,7 @@
       "whyWrong": [
         "Set sharing to Public Read/Write is not the best choice because it does not meet the scenario as directly as Restrict sharing, encrypt data and audit access.",
         "Use one shared staff login is not the best choice because shared logins remove accountability.",
-        "Store records in Chatter is not the best choice because chatter isn't a secure store for clinical data."
+        "Store records in Chatter is not the best choice because Chatter isn't a secure store for clinical data."
       ]
     },
     {
