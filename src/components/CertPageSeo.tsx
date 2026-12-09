@@ -8,8 +8,7 @@ import {
 } from '@/lib/cert-seo-data'
 import { getRoleSlugForCert, getCategoryBySlug } from '@/lib/certifications-data'
 import { getArticleJsonLd, getFaqPageJsonLd, getLearningResourceJsonLd } from '@/lib/schema-data'
-import { getCertKeywordCluster, getDumpsFaqItem } from '@/lib/cert-keyword-clusters'
-import CertDumpsComparison from '@/components/CertDumpsComparison'
+import { getCertKeywordCluster } from '@/lib/cert-keyword-clusters'
 import CertReleaseHighlights from '@/components/CertReleaseHighlights'
 
 /** Schema and visible FAQ use the same slice. */
@@ -23,16 +22,14 @@ interface CertPageSeoProps {
 }
 
 /**
- * The five editorial FAQs plus the NDA-compliance answer for "<name> dumps".
- * The visible accordion and the FAQPage JSON-LD both read from here, so the
- * dumps question cannot appear in one and be missing from the other.
+ * The editorial FAQs. The visible accordion and the FAQPage JSON-LD both read
+ * from here. Since 2026-12-09 cert pages carry no "dumps" FAQ or section: the
+ * term sits next to a category Google demotes, so it stays off exam pages.
  */
 function getCertPageFaqItems(slug: string, certTitle: string) {
-  const dumpsFaq = getDumpsFaqItem(slug)
-  const editorial = getCertFaq(slug, certTitle)
-    .filter((item) => !/\bdumps\b/i.test(item.question))
+  return getCertFaq(slug, certTitle)
+    .filter((item) => !/dumps/i.test(item.question))
     .slice(0, VISIBLE_FAQ_COUNT)
-  return dumpsFaq ? [...editorial, dumpsFaq] : editorial
 }
 
 export default function CertPageSeo({ slug, certTitle }: CertPageSeoProps) {
@@ -132,7 +129,6 @@ export function CertPageFaq({ slug, certTitle }: CertPageSeoProps) {
   return (
     <>
     <CertReleaseHighlights slug={slug} />
-    <CertDumpsComparison slug={slug} />
     <section id="faq" className="mt-12 rounded-xl border border-gray-100 bg-gray-50/50 p-6 scroll-mt-24" aria-labelledby="cert-faq-heading">
       <h2 id="cert-faq-heading" className="text-xl font-bold text-gray-900 mb-4">
         {faqHeading}

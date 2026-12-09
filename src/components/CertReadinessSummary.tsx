@@ -33,8 +33,8 @@ export default function CertReadinessSummary({ slug }: { slug: string }) {
             : 'Work through timed mocks until you can explain every wrong answer before scheduling.'}
         </p>
         <p className="rounded-lg bg-emerald-50 p-3 text-gray-700">
-          <strong className="block text-gray-900">Use Practice, Not Dumps</strong>
-          Original practice questions build skill without risking your credential.
+          <strong className="block text-gray-900">Explain Every Answer</strong>
+          Original scenario questions build the reasoning the exam tests when the details change.
         </p>
       </div>
       {logistics && (

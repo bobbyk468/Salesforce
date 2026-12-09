@@ -199,8 +199,6 @@ export interface ResolvedCertCluster {
   legacyNames: string[]
   /** Every code and alias, for the disambiguation lead. */
   aliases: string[]
-  /** The exact "... dumps" phrases a searcher types, for the NDA section. */
-  dumpPhrases: string[]
   /** JSON-LD `alternateName`. */
   alternateNames: string[]
   /** JSON-LD `keywords`. */
@@ -270,11 +268,6 @@ export function getCertKeywordCluster(slug: string): ResolvedCertCluster | undef
     ]),
   ].filter((name) => !/^salesforce salesforce/i.test(name))
 
-  const dumpPhrases = [
-    ...nameForms.map((name) => `${name} dumps`),
-    ...codes.map((code) => `${code} dumps`),
-  ]
-
   const questionPhrases = [
     ...nameForms.map((name) => `${name} questions`),
     ...codes.map((code) => `${code} questions`),
@@ -295,8 +288,6 @@ export function getCertKeywordCluster(slug: string): ResolvedCertCluster | undef
     `${vendorName} certification`,
     `${bare} study guide`,
     `${bare} practice questions`,
-    `${bare} dumps`,
-    `${vendorName} dumps`,
     ...codes,
     ...legacyNames,
   ])]
@@ -314,7 +305,6 @@ export function getCertKeywordCluster(slug: string): ResolvedCertCluster | undef
     codes,
     legacyNames,
     aliases: [...codes, ...legacyNames],
-    dumpPhrases,
     alternateNames,
     keywords,
   }
@@ -326,30 +316,6 @@ export function listNames(names: string[]): string {
   return `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`
 }
 
-/**
- * The NDA-compliance FAQ item appended to every certification page's visible
- * FAQ and FAQPage JSON-LD, so "<name> dumps" queries land on an answer that
- * states the credential risk instead of on a braindump site.
- */
-export function getDumpsFaqItem(slug: string): { question: string; answer: string } | undefined {
-  const cluster = getCertKeywordCluster(slug)
-  if (!cluster) return undefined
-  const { shortTitle, vendor } = cluster
-  const issuer = vendor === 'Anthropic' ? 'Anthropic' : 'Salesforce'
-  // Plain wording since 2026-12-03. The answer used to list every
-  // "<name> dumps" phrasing to rank for those queries; they brought almost no
-  // clicks and put the page in a braindump neighbourhood.
-  return {
-    question: `Why use ${shortTitle} practice questions instead of exam dumps?`,
-    answer:
-      `Exam dumps are recalled live exam content. Using them violates the certification ` +
-      `non-disclosure agreement (NDA) you accept with ${issuer} when you register, and can lead to ` +
-      `permanent credential revocation. Dumps also carry stale answers from older release cycles. ` +
-      `The questions on this page are original, scenario-based items written from the published ` +
-      `exam outline, each with a worked explanation, which prepares you for the live proctored ` +
-      `exam safely.`,
-  }
-}
 
 /**
  * The naming-variant lead that sits directly under each page's H1.

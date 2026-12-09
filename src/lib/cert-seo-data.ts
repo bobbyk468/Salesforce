@@ -1269,10 +1269,6 @@ const CERT_SPECIFIC_FAQS: Record<string, FaqItem[]> = {
       answer: 'The Platform Administrator exam has 60 scored questions. You have 105 minutes and need 68% (about 41 correct answers) to pass. Salesforce may include up to 5 unscored questions.',
     },
     {
-      question: 'Why does Salesforce prohibit braindumps for the Plat-Admn-201 exam?',
-      answer: 'Exam dumps violate the Salesforce certification NDA and can result in your certification being revoked. More importantly, dumps are often outdated and don\'t help you learn the material. Original practice questions with detailed explanations are a safer and more effective way to prepare.',
-    },
-    {
       question: 'How long should I study for the ADM-201 exam?',
       answer: 'Most candidates study for 4–6 weeks with a structured plan. Focus on high-weight sections first (Data and Analytics Management at 17%, then Configuration and Setup, Object Manager and Lightning App Builder, and Automation at 15% each). Use Trailhead modules, hands-on practice, and mock exams to gauge readiness.',
     },

@@ -17,8 +17,7 @@ export const CERT_HEADINGS: Record<string, Record<string, string>> = {
     "format.scenarioShare": "How Many Questions Are Scenario-Based?",
     "format.bestWay": "Best Way to Pass on Your First Attempt",
     "difficulty.heading": "Is the {name} Exam Hard?",
-    "whatsNew.heading": "What's New in {release} for {name} Candidates",
-    "dumps.heading": "Official Exam Code of Conduct: Practice Questions vs. Exam Dumps"
+    "whatsNew.heading": "What's New in {release} for {name} Candidates"
   },
   "administrator": {
     "page.1": "Salesforce Certified Platform Administrator (Plat-Admn-201 / ADM-201) Exam Questions & Study Guide",
