@@ -101,7 +101,6 @@ const html = `<!doctype html>
     <a class="btn" href="${SITE}/">Free practice questions &amp; study guides</a>
     <a class="btn alt" href="${SITE}/salesforce-certification-report">2027 Benchmark Report</a>
     <a class="btn alt" href="${SITE}/tools/score-calculator">Exam score calculator</a>
-    <a class="btn alt" href="${SITE}/datasets/salesforce-certifications.csv">Dataset (CSV)</a>
   </div>
 
   <p><strong>An empty cell means Salesforce does not publish that figure</strong> &mdash; it is not a zero.
@@ -118,7 +117,6 @@ ${sections}
 
   <footer>
     Data: <a href="${SITE}/datasets/salesforce-certifications.json">JSON</a> &middot;
-    <a href="${SITE}/datasets/salesforce-certifications.csv">CSV</a> &middot;
     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
     Compiled by <a href="${SITE}/">Trailblaze Prep</a> from each credential's own Salesforce page.
     Independent; not affiliated with Salesforce. Salesforce, Trailblazer and Trailhead are trademarks of

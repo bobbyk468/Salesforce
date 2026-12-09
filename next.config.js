@@ -151,8 +151,14 @@ const nextConfig = {
         permanent: true,
       },
       {
+        // The CSV download was retired on 2026-12-09; the JSON stays.
         source: '/datasets/salesforce-certifications-2026.csv',
-        destination: '/datasets/salesforce-certifications.csv',
+        destination: '/salesforce-certification-report',
+        permanent: true,
+      },
+      {
+        source: '/datasets/salesforce-certifications.csv',
+        destination: '/salesforce-certification-report',
         permanent: true,
       },
       {

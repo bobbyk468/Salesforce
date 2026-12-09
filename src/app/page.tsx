@@ -369,7 +369,7 @@ export default async function Home() {
               2027 Salesforce Certification Benchmark Report
             </Link>{' '}
             totals the exam fees, questions and exam hours for every role track, tracks
-            the renames, and publishes the whole table as JSON and CSV under CC BY 4.0 for
+            the renames, and publishes the whole table as JSON under CC BY 4.0 for
             anyone to reuse.
           </p>
 

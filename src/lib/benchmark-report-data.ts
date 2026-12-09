@@ -170,16 +170,6 @@ export function getDatasetRows() {
   )
 }
 
-export function datasetToCsv(rows: ReturnType<typeof getDatasetRows>): string {
-  const headers = Object.keys(rows[0]) as (keyof (typeof rows)[number])[]
-  const escape = (value: unknown) => {
-    if (value === null || value === undefined) return ''
-    const text = String(value)
-    return /[",\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text
-  }
-  return [headers.join(','), ...rows.map((row) => headers.map((h) => escape(row[h])).join(','))].join('\n')
-}
-
 /** Min / median / max over a list, or nulls when the list is empty. */
 function spread(values: number[]): { min: number | null; median: number | null; max: number | null; count: number } {
   if (!values.length) return { min: null, median: null, max: null, count: 0 }

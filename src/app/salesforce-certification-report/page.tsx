@@ -91,7 +91,6 @@ export default function BenchmarkReportPage() {
     creator: { '@type': 'Organization', name: 'Trailblaze Prep', url: siteUrl },
     distribution: [
       { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${siteUrl}/datasets/salesforce-certifications.json` },
-      { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${siteUrl}/datasets/salesforce-certifications.csv` },
     ],
   }
 
@@ -379,15 +378,12 @@ export default function BenchmarkReportPage() {
 
         <h2 className="mt-12 text-2xl font-bold text-gray-900">Download the dataset</h2>
         <p className="mt-2 text-gray-700">
-          The dataset includes {summary.totalCertifications} rows. An empty cell means
+          The dataset includes {summary.totalCertifications} records. An empty field means
           Salesforce does not publish that figure; it does not mean zero.
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
           <a href="/datasets/salesforce-certifications.json" type="application/json" download className="inline-flex min-h-11 items-center rounded-lg bg-salesforce-blue px-5 text-sm font-semibold text-white hover:bg-salesforce-dark">
             Download JSON
-          </a>
-          <a href="/datasets/salesforce-certifications.csv" type="text/csv" download className="inline-flex min-h-11 items-center rounded-lg border border-gray-300 bg-white px-5 text-sm font-semibold text-gray-800 hover:border-salesforce-blue hover:text-salesforce-blue">
-            Download CSV
           </a>
         </div>
 
