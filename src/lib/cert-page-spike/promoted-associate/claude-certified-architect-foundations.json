@@ -146,9 +146,9 @@
       "correctAnswer": 0,
       "explanation": "A coordinator can delegate distinct stages and review their results; legal revisions still need appropriate human review.",
       "whyWrong": [
-        "Several agents edit the same contract at once is not the best choice because the scenario calls for A coordinator assigns each stage to a scoped subagent.",
-        "One agent repeats the full task until output stops changing is not the best choice because the scenario calls for A coordinator assigns each stage to a scoped subagent.",
-        "One prompt performs every stage without intermediate review is not the best choice because the scenario calls for A coordinator assigns each stage to a scoped subagent."
+        "Concurrent edits to the same contract create conflicts and blur who changed what.",
+        "Repeating the whole task does not separate the stages, and output that stops changing is not proof it is right.",
+        "A single prompt for every stage leaves no point to check extraction or risk before drafting."
       ]
     },
     {
@@ -162,9 +162,9 @@
       "correctAnswer": 2,
       "explanation": "Limiting tools reduces the actions an agent can take and makes its behavior easier to control.",
       "whyWrong": [
-        "Every MCP host requires this before connection is not the best choice because the scenario calls for It removes the need for instructions.",
-        "It limits unintended actions and makes behavior more predictable is not the best choice because the scenario calls for It removes the need for instructions.",
-        "It guarantees shorter responses is not the best choice because the scenario calls for It removes the need for instructions."
+        "Tool scoping is a design choice, not a connection requirement of MCP hosts.",
+        "A subagent still needs clear instructions; fewer tools does not tell it what to do.",
+        "The number of tools available does not control how long a response is."
       ]
     },
     {
@@ -178,9 +178,9 @@
       "correctAnswer": 2,
       "explanation": "Reducing irrelevant context addresses the source of the problem while preserving a path to retrieve details.",
       "whyWrong": [
-        "Ask the agent to infer missing fields is not the best choice because the scenario calls for Return a filtered summary and provide details on demand.",
-        "Increase context and continue sending the full payload is not the best choice because the scenario calls for Return a filtered summary and provide details on demand.",
-        "Move the same response to another server is not the best choice because the scenario calls for Return a filtered summary and provide details on demand."
+        "Guessing missing fields adds errors and does nothing about the oversized payload.",
+        "A bigger context window still fills with irrelevant JSON, so focus keeps slipping.",
+        "Moving the same payload to another server leaves the agent with the same amount of context."
       ]
     },
     {
@@ -194,9 +194,9 @@
       "correctAnswer": 3,
       "explanation": "Resources expose content, while tools are callable operations.",
       "whyWrong": [
-        "A resource is always faster is not the best choice because the scenario calls for A resource provides content to read; a tool performs an operation.",
-        "A resource can only be created by the host is not the best choice because the scenario calls for A resource provides content to read; a tool performs an operation.",
-        "Tools never require access controls is not the best choice because the scenario calls for A resource provides content to read; a tool performs an operation."
+        "Speed is not what separates them; a resource can be slow and a tool fast.",
+        "Resources are exposed by MCP servers, not created only by the host.",
+        "Tools take actions, so they need access controls at least as much as resources do."
       ]
     },
     {
@@ -210,9 +210,9 @@
       "correctAnswer": 0,
       "explanation": "Repository configuration is shared, reviewable and versioned with the project.",
       "whyWrong": [
-        "Ask every developer to copy global settings by hand is not the best choice because the scenario calls for Commit the project configuration and instructions to the repository.",
-        "Have one person run every session is not the best choice because the scenario calls for Commit the project configuration and instructions to the repository.",
-        "Keep the rules only in an unversioned wiki is not the best choice because the scenario calls for Commit the project configuration and instructions to the repository."
+        "Copying settings by hand drifts over time and is not reviewed or versioned with the code.",
+        "Routing every session through one person does not scale and does not share the conventions.",
+        "An unversioned wiki is not loaded into sessions and can fall out of step with the repository."
       ]
     },
     {
@@ -226,9 +226,9 @@
       "correctAnswer": 1,
       "explanation": "A hook is enforced by the harness rather than relying on the model to follow an instruction.",
       "whyWrong": [
-        "Hooks run only after the session ends is not the best choice because the scenario calls for The harness invokes the hook as part of the workflow.",
-        "Hooks can only be set by a central administrator is not the best choice because the scenario calls for The harness invokes the hook as part of the workflow.",
-        "Hooks always use fewer tokens is not the best choice because the scenario calls for The harness invokes the hook as part of the workflow."
+        "Hooks can run before or after tool use, not only when a session ends.",
+        "Hooks can be configured at project or user level, not only by a central administrator.",
+        "Token use is not the point; the advantage is that the harness runs the hook every time."
       ]
     },
     {
@@ -242,9 +242,9 @@
       "correctAnswer": 2,
       "explanation": "Conflicting examples make the intended behavior ambiguous and should be corrected.",
       "whyWrong": [
-        "Whether headings should be moved to the end is not the best choice because the scenario calls for Whether the examples conflict.",
-        "Whether the glossary is alphabetized is not the best choice because the scenario calls for Whether the examples conflict.",
-        "Whether all prose should become bullet points is not the best choice because the scenario calls for Whether the examples conflict."
+        "Moving headings does not resolve examples that point in different directions.",
+        "Glossary order has little effect on behavior compared with contradictory examples.",
+        "Turning prose into bullets keeps the conflicting examples in place."
       ]
     },
     {
@@ -258,9 +258,9 @@
       "correctAnswer": 3,
       "explanation": "A growing delay between retries helps handle transient failures without repeatedly adding load.",
       "whyWrong": [
-        "A wrong response schema is not the best choice because the scenario calls for Temporary failures without adding pressure to an overloaded service.",
-        "A lack of context is not the best choice because the scenario calls for Temporary failures without adding pressure to an overloaded service.",
-        "An ambiguous prompt is not the best choice because the scenario calls for Temporary failures without adding pressure to an overloaded service."
+        "A wrong schema fails the same way on every retry, so waiting longer does not fix it.",
+        "Missing context is a design problem; retrying the same input returns the same result.",
+        "An ambiguous prompt needs rewriting; retrying it later does not remove the ambiguity."
       ]
     },
     {
@@ -274,9 +274,9 @@
       "correctAnswer": 0,
       "explanation": "A concise, structured handoff gives the next agent the needed context without carrying irrelevant history.",
       "whyWrong": [
-        "The full transcript, including every tool response is not the best choice because the scenario calls for A structured summary with the findings the draft needs.",
-        "Only the final sentence is not the best choice because the scenario calls for A structured summary with the findings the draft needs.",
-        "A live reference that lets the drafting agent query the other agent is not the best choice because the scenario calls for A structured summary with the findings the draft needs."
+        "The full transcript buries the useful findings in tool output the drafting agent does not need.",
+        "One sentence drops the findings and sources the draft depends on.",
+        "A live link couples the two agents and makes the handoff depend on the research agent staying available."
       ]
     },
     {
@@ -290,9 +290,9 @@
       "correctAnswer": 1,
       "explanation": "Decomposition helps when stages can be scoped and evaluated separately.",
       "whyWrong": [
-        "Whenever a task calls more than one tool is not the best choice because the scenario calls for When stages need different tools or have different success criteria.",
-        "Whenever a task takes longer than a minute is not the best choice because the scenario calls for When stages need different tools or have different success criteria.",
-        "Whenever the prompt exceeds a few hundred words is not the best choice because the scenario calls for When stages need different tools or have different success criteria."
+        "Many single-agent tasks use several tools; tool count alone is not a reason to split.",
+        "How long a task runs does not decide whether its stages can be scoped and evaluated separately.",
+        "Prompt length is not a sign that the work has separable stages."
       ]
     },
     {

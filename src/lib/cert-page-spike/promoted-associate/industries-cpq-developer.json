@@ -161,9 +161,9 @@
       "correctAnswer": 0,
       "explanation": "Configuration attributes represent the choices, and rules can guide or restrict combinations while the offer is being configured.",
       "whyWrong": [
-        "A separate product record for every possible combination is not the best choice because the scenario calls for A configurable product with attributes and rules.",
-        "A text note where sales staff list selections is not the best choice because the scenario calls for A configurable product with attributes and rules.",
-        "A post-order check that rejects combinations is not the best choice because the scenario calls for A configurable product with attributes and rules."
+        "One record per combination makes the catalog grow quickly and become hard to maintain.",
+        "A free-text note cannot drive valid choices or pricing.",
+        "Rejecting combinations after the order is placed is too late; rules should guide choices during configuration."
       ]
     },
     {
@@ -193,9 +193,9 @@
       "correctAnswer": 2,
       "explanation": "A configuration rule can prevent an invalid combination while the product is being built.",
       "whyWrong": [
-        "A nightly report for sales managers is not the best choice because the scenario calls for A configuration rule that excludes the incompatible choice.",
-        "A trigger that silently removes one option after save is not the best choice because the scenario calls for A configuration rule that excludes the incompatible choice.",
-        "A user confirmation checkbox on the order is not the best choice because the scenario calls for A configuration rule that excludes the incompatible choice."
+        "A report finds the invalid combination only after it has been sold.",
+        "Silently removing an option changes the customer's selection without telling anyone.",
+        "A checkbox relies on the user and does not stop the invalid combination."
       ]
     },
     {
@@ -209,9 +209,9 @@
       "correctAnswer": 3,
       "explanation": "Pricing elements or matrices map configured values to the price that applies.",
       "whyWrong": [
-        "Store the customer’s payment terms is not the best choice because the scenario calls for Resolve a price from the selected attributes.",
-        "Choose which sales user can approve a discount is not the best choice because the scenario calls for Resolve a price from the selected attributes.",
-        "List products available in the catalog is not the best choice because the scenario calls for Resolve a price from the selected attributes."
+        "Payment terms belong to the account or contract, not to price resolution.",
+        "Discount approval is an approval process, separate from resolving a price.",
+        "Listing catalog products is the catalog's job, not the pricing matrix's."
       ]
     },
     {
@@ -225,9 +225,9 @@
       "correctAnswer": 0,
       "explanation": "Decomposition creates the downstream fulfillment work needed to deliver the commercial order.",
       "whyWrong": [
-        "Wait for the visit before allowing order submission is not the best choice because the scenario calls for Decompose the order into separate fulfillment items.",
-        "Add the router as a service attribute only is not the best choice because the scenario calls for Decompose the order into separate fulfillment items.",
-        "Create unrelated orders with no shared parent is not the best choice because the scenario calls for Decompose the order into separate fulfillment items."
+        "Fulfillment happens after submission, so the visit should not block the customer from ordering.",
+        "A shipped router is a physical item that needs its own fulfillment, not just an attribute.",
+        "Unrelated orders lose the link back to the customer's commercial order."
       ]
     },
     {
@@ -241,9 +241,9 @@
       "correctAnswer": 1,
       "explanation": "Decomposition turns the customer-facing order into deliverable actions for downstream processes.",
       "whyWrong": [
-        "Remove products canceled after purchase is not the best choice because the scenario calls for Translate the commercial order into fulfillment actions.",
-        "Divide sales credit among representatives is not the best choice because the scenario calls for Translate the commercial order into fulfillment actions.",
-        "Split each line into a separate invoice is not the best choice because the scenario calls for Translate the commercial order into fulfillment actions."
+        "Handling cancellations is an amendment, not decomposition.",
+        "Splitting sales credit is a compensation concern, not part of order decomposition.",
+        "Invoicing is a billing step; decomposition creates fulfillment actions."
       ]
     },
     {
@@ -257,9 +257,9 @@
       "correctAnswer": 2,
       "explanation": "Declarative rules are easier to maintain when they can meet the requirement; custom code is appropriate when they cannot.",
       "whyWrong": [
-        "Whether it can run after the order is submitted is not the best choice because the scenario calls for Whether declarative configuration rules already meet the need.",
-        "Whether it fits inside one Apex trigger is not the best choice because the scenario calls for Whether declarative configuration rules already meet the need.",
-        "Whether a report can identify the issue later is not the best choice because the scenario calls for Whether declarative configuration rules already meet the need."
+        "Configuration behavior is needed while the product is configured, not after submission.",
+        "Whether code fits in one trigger is a later question; first check if declarative rules can do it.",
+        "A report only finds problems after the fact; it does not provide configuration behavior."
       ]
     },
     {
@@ -273,9 +273,9 @@
       "correctAnswer": 3,
       "explanation": "Catalog configuration reads data repeatedly, so caching can help the experience stay responsive.",
       "whyWrong": [
-        "It guarantees all catalog values are always current is not the best choice because the scenario calls for It keeps repeated reads responsive.",
-        "It chooses the options a buyer may select is not the best choice because the scenario calls for It keeps repeated reads responsive.",
-        "It replaces the need for product rules is not the best choice because the scenario calls for It keeps repeated reads responsive."
+        "A cache can serve stale values and must be refreshed; it does not guarantee current data.",
+        "Buyers and configuration rules choose options; the cache only stores data.",
+        "Caching speeds up reads; the rules are still needed to decide what is valid."
       ]
     },
     {
@@ -289,9 +289,9 @@
       "correctAnswer": 0,
       "explanation": "Proration charges for the change over the part of the term when the upgraded service applies.",
       "whyWrong": [
-        "Cancel the original contract in full is not the best choice because the scenario calls for Prorate the new charge over the remaining term.",
-        "Replace it with a new contract starting from the original date is not the best choice because the scenario calls for Prorate the new charge over the remaining term.",
-        "Ask a seller to type an unexplained adjustment is not the best choice because the scenario calls for Prorate the new charge over the remaining term."
+        "Cancelling the whole contract throws away the agreement the upgrade should amend.",
+        "Backdating a new contract charges the upgraded price for time before the upgrade.",
+        "An unexplained manual adjustment is hard to audit and easy to get wrong."
       ]
     },
     {
@@ -305,9 +305,9 @@
       "correctAnswer": 1,
       "explanation": "The commercial product is the customer-facing offer; technical products describe components or services used to fulfill it.",
       "whyWrong": [
-        "One is for consumers and one for businesses is not the best choice because the scenario calls for One is the offer the customer buys; the other represents what must be delivered.",
-        "One is always priced and the other is always free is not the best choice because the scenario calls for One is the offer the customer buys; the other represents what must be delivered.",
-        "One is chosen by sales and one by the customer is not the best choice because the scenario calls for One is the offer the customer buys; the other represents what must be delivered."
+        "Both kinds exist for consumer and business offers; audience is not the difference.",
+        "Technical products are not free; they describe the components used to deliver the offer.",
+        "The difference is what the product represents, not who selects it."
       ]
     },
     {
@@ -321,9 +321,9 @@
       "correctAnswer": 2,
       "explanation": "Configuration rules evaluate modeled product attributes.",
       "whyWrong": [
-        "In a separate custom object unrelated to the product model is not the best choice because the scenario calls for As an attribute in the product model.",
-        "As a free-text product description is not the best choice because the scenario calls for As an attribute in the product model.",
-        "As an order field added after configuration is not the best choice because the scenario calls for As an attribute in the product model."
+        "Rules evaluate the product model, so a characteristic kept outside it cannot be evaluated.",
+        "Free text cannot be evaluated reliably by a rule.",
+        "A field added after configuration is too late for a rule that runs during configuration."
       ]
     },
     {
@@ -337,9 +337,9 @@
       "correctAnswer": 3,
       "explanation": "A hierarchy can hold shared product characteristics and rules so they do not need to be repeated.",
       "whyWrong": [
-        "To set the order products appear in search is not the best choice because the scenario calls for To share common attributes and rules across products.",
-        "To decide which sales users may sell each item is not the best choice because the scenario calls for To share common attributes and rules across products.",
-        "To set commission rates is not the best choice because the scenario calls for To share common attributes and rules across products."
+        "Search order is a display setting, not a reason for a product hierarchy.",
+        "Who may sell an item is controlled separately from the product hierarchy.",
+        "Commission rates belong to compensation, not the product model."
       ]
     },
     {
@@ -353,9 +353,9 @@
       "correctAnswer": 0,
       "explanation": "Operators need to see where processing stopped and resume safely after the cause is fixed.",
       "whyWrong": [
-        "A full manual re-entry process is not the best choice because the scenario calls for A visible failure state and a way to resume after correction.",
-        "An unlimited silent retry loop is not the best choice because the scenario calls for A visible failure state and a way to resume after correction.",
-        "An automatic deletion of the customer order is not the best choice because the scenario calls for A visible failure state and a way to resume after correction."
+        "Re-entering the whole order risks errors and repeats work that already succeeded.",
+        "Silent endless retries hide the failure and can repeat side effects.",
+        "Deleting the order loses the customer's purchase."
       ]
     },
     {
@@ -369,9 +369,9 @@
       "correctAnswer": 1,
       "explanation": "Enumerating every combination causes the catalog to grow rapidly and become difficult to maintain.",
       "whyWrong": [
-        "The order cannot be decomposed is not the best choice because the scenario calls for The catalog grows too large to manage as options multiply.",
-        "Pricing stops working for all products is not the best choice because the scenario calls for The catalog grows too large to manage as options multiply.",
-        "Only one option can be priced at a time is not the best choice because the scenario calls for The catalog grows too large to manage as options multiply."
+        "Decomposition can still run; the problem is the size of the catalog.",
+        "Pricing keeps working; it just has to be maintained for far more products.",
+        "Option pricing is not limited this way; the issue is maintaining every combination."
       ]
     },
     {
@@ -385,9 +385,9 @@
       "correctAnswer": 2,
       "explanation": "Industries CPQ supports configurable offers through selection, pricing, ordering and fulfillment.",
       "whyWrong": [
-        "Scheduling engineers for customer visits is not the best choice because the scenario calls for Selling configurable services that then need provisioning.",
-        "Preparing financial statements is not the best choice because the scenario calls for Selling configurable services that then need provisioning.",
-        "Creating marketing campaigns is not the best choice because the scenario calls for Selling configurable services that then need provisioning."
+        "Engineer scheduling is field service work, not CPQ.",
+        "Financial statements are accounting work, outside Industries CPQ.",
+        "Marketing campaigns belong to marketing tools, not CPQ."
       ]
     }
   ]

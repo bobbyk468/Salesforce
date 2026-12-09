@@ -156,9 +156,9 @@
       "correctAnswer": 0,
       "explanation": "Advertising and subscriptions have different buyers, pricing and lifecycles, so model them as distinct commercial streams.",
       "whyWrong": [
-        "As one product that combines advertising and subscription terms is not the best choice because the scenario calls for As separate commercial streams with the records each requires.",
-        "As two Salesforce orgs in every implementation is not the best choice because the scenario calls for As separate commercial streams with the records each requires.",
-        "As subscription revenue only is not the best choice because the scenario calls for As separate commercial streams with the records each requires."
+        "Combining them hides the different buyers, pricing and lifecycles of each stream.",
+        "Two orgs is not a requirement; both streams can be modeled in one org.",
+        "Treating everything as subscription revenue leaves advertising sales out entirely."
       ]
     },
     {
@@ -172,9 +172,9 @@
       "correctAnswer": 1,
       "explanation": "Order line items describe the placements being purchased, including details such as timing and inventory.",
       "whyWrong": [
-        "A consumer’s subscription tier is not the best choice because the scenario calls for Campaign placements with timing and inventory details.",
-        "The editorial schedule for every program is not the best choice because the scenario calls for Campaign placements with timing and inventory details.",
-        "One annual charge with no placement details is not the best choice because the scenario calls for Campaign placements with timing and inventory details."
+        "Subscription tiers belong to consumer subscriptions, not to advertising orders.",
+        "An ad order covers the placements bought, not the editorial schedule for every program.",
+        "An advertising order needs placement details such as timing and inventory, not just a single charge."
       ]
     },
     {
@@ -188,9 +188,9 @@
       "correctAnswer": 2,
       "explanation": "The amount of airtime or space available is finite, so bookings must not exceed it.",
       "whyWrong": [
-        "Regulators require weekly public inventory reports is not the best choice because the scenario calls for Airtime and ad space are limited.",
-        "It determines subscription prices is not the best choice because the scenario calls for Airtime and ad space are limited.",
-        "Advertisers can buy inventory only once is not the best choice because the scenario calls for Airtime and ad space are limited."
+        "Inventory checks prevent overbooking; they are not driven by a public reporting rule.",
+        "Ad inventory affects advertising bookings, not subscription prices.",
+        "Advertisers can book many times; the limit is on how much inventory exists."
       ]
     },
     {
@@ -204,9 +204,9 @@
       "correctAnswer": 3,
       "explanation": "Proration accounts for the time the subscriber had each tier during the billing period.",
       "whyWrong": [
-        "Keep charging the higher tier until the annual term ends is not the best choice because the scenario calls for Prorate the change over the remaining period.",
-        "Cancel the subscription and create an unrelated new one is not the best choice because the scenario calls for Prorate the change over the remaining period.",
-        "Charge the lower tier retroactively for the full month is not the best choice because the scenario calls for Prorate the change over the remaining period."
+        "Charging the higher tier after the subscriber moved down overbills them.",
+        "An unrelated new subscription loses the subscriber's history and continuity.",
+        "Charging the lower tier for the whole month ignores the days spent on the higher tier."
       ]
     },
     {
@@ -236,9 +236,9 @@
       "correctAnswer": 1,
       "explanation": "Linking viewing activity to subscriber records helps compare content use with retention.",
       "whyWrong": [
-        "Advertising prices by time slot is not the best choice because the scenario calls for Viewing behavior linked to subscriber records.",
-        "Production budgets alone is not the best choice because the scenario calls for Viewing behavior linked to subscriber records.",
-        "Press reviews after a program airs is not the best choice because the scenario calls for Viewing behavior linked to subscriber records."
+        "Ad prices describe the advertising market, not which content keeps subscribers.",
+        "Production budgets show what content cost, not whether subscribers watched it.",
+        "Press reviews reflect critics' opinions rather than subscriber viewing and retention."
       ]
     },
     {
@@ -252,9 +252,9 @@
       "correctAnswer": 3,
       "explanation": "A rate card lists the published prices for the inventory being sold.",
       "whyWrong": [
-        "The daily order of commercials is not the best choice because the scenario calls for Available consumer subscription tiers.",
-        "A list of unpaid advertiser invoices is not the best choice because the scenario calls for Available consumer subscription tiers.",
-        "Published prices for advertising inventory is not the best choice because the scenario calls for Available consumer subscription tiers."
+        "The order of commercials is a scheduling log, not a rate card.",
+        "Unpaid invoices are receivables, not published prices.",
+        "Subscription tiers are consumer offers, not prices for advertising inventory."
       ]
     },
     {
@@ -268,9 +268,9 @@
       "correctAnswer": 2,
       "explanation": "A make-good can provide additional inventory to address an agreed delivery shortfall.",
       "whyWrong": [
-        "Lower the rate card for every advertiser is not the best choice because the scenario calls for Require a second full-price booking.",
-        "Cancel all of the advertiser’s future contracts is not the best choice because the scenario calls for Require a second full-price booking.",
-        "Offer make-good inventory for the shortfall is not the best choice because the scenario calls for Require a second full-price booking."
+        "One campaign's shortfall does not justify changing prices for every advertiser.",
+        "Cancelling future contracts punishes the advertiser for a shortfall the company owes.",
+        "A second full-price booking makes the advertiser pay twice for undelivered impressions."
       ]
     },
     {
@@ -281,12 +281,12 @@
         "Individuals cannot have viewing records",
         "Every household must be recorded by regulation"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "A shared subscription can cover several viewers, while individual records can represent their separate profiles.",
       "whyWrong": [
-        "A household subscription may be used by several people is not the best choice because the scenario calls for Advertising placements are sold to households.",
-        "Individuals cannot have viewing records is not the best choice because the scenario calls for Advertising placements are sold to households.",
-        "Every household must be recorded by regulation is not the best choice because the scenario calls for Advertising placements are sold to households."
+        "Placements are sold against audiences and inventory, not to individual households.",
+        "Individuals can have their own viewing records; that is why they are modeled alongside households.",
+        "No general rule requires every household to be recorded; the reason is the shared subscription."
       ]
     },
     {
@@ -300,9 +300,9 @@
       "correctAnswer": 1,
       "explanation": "Yield management aims to maximize revenue from inventory that has limited availability.",
       "whyWrong": [
-        "Increase subscribers during a promotion is not the best choice because the scenario calls for Earn the best available revenue from the inventory.",
-        "Reduce program production costs is not the best choice because the scenario calls for Earn the best available revenue from the inventory.",
-        "Invoice advertisers more quickly is not the best choice because the scenario calls for Earn the best available revenue from the inventory."
+        "Subscriber promotions are a subscription goal, not yield management of ad inventory.",
+        "Production costs are separate from pricing and allocating ad inventory.",
+        "Invoicing speed affects cash flow, not the revenue earned from limited inventory."
       ]
     },
     {
@@ -316,25 +316,25 @@
       "correctAnswer": 2,
       "explanation": "A payment-failure process should follow the configured retry policy and communicate the issue to the subscriber.",
       "whyWrong": [
-        "Cancel every subscription immediately is not the best choice because the scenario calls for Retry according to policy and notify the subscriber.",
-        "Ignore the failed payment until renewal is not the best choice because the scenario calls for Retry according to policy and notify the subscriber.",
-        "Delete the subscriber’s account is not the best choice because the scenario calls for Retry according to policy and notify the subscriber."
+        "Cancelling at the first failure loses subscribers whose payment would succeed on a retry.",
+        "Ignoring the failure gives away service and surprises the subscriber at renewal.",
+        "Deleting the account destroys the subscriber's history and cannot be undone."
       ]
     },
     {
       "question": "How does an advertising agency differ from an advertiser?",
       "options": [
         "The agency owns the media company",
-        "The agency buys on behalf of advertisers",
+        "The agency sets the broadcaster's rate card",
         "The advertiser represents the broadcaster",
         "Agency buys for advertiser"
       ],
       "correctAnswer": 3,
       "explanation": "An agency can place or manage buys on behalf of an advertiser.",
       "whyWrong": [
-        "The agency owns the media company is not the best choice because the scenario calls for There is no difference in the commercial model.",
-        "The agency buys on behalf of advertisers is not the best choice because the scenario calls for There is no difference in the commercial model.",
-        "The advertiser represents the broadcaster is not the best choice because the scenario calls for There is no difference in the commercial model."
+        "An agency acts for advertisers; it does not own the media company.",
+        "The rate card is published by the media company, not set by an agency.",
+        "The advertiser is the buyer; it does not represent the broadcaster."
       ]
     },
     {
@@ -348,9 +348,9 @@
       "correctAnswer": 0,
       "explanation": "Bundling combines offerings to give subscribers more value and can support retention.",
       "whyWrong": [
-        "To eliminate the need to track subscribers is not the best choice because the scenario calls for To raise perceived value and support retention.",
-        "To make all content rights universal is not the best choice because the scenario calls for To raise perceived value and support retention.",
-        "To replace campaign delivery reporting is not the best choice because the scenario calls for To raise perceived value and support retention."
+        "Bundled subscribers still need to be tracked for billing and entitlements.",
+        "Bundling packages content; it does not change the rights attached to each title.",
+        "Campaign delivery reporting belongs to advertising and is unaffected by subscription bundles."
       ]
     },
     {
@@ -364,9 +364,9 @@
       "correctAnswer": 1,
       "explanation": "Targeting depends on matching audience needs with the attributes of available inventory.",
       "whyWrong": [
-        "Past booking volume alone is not the best choice because the scenario calls for Audience data for the inventory available.",
-        "The editorial budget only is not the best choice because the scenario calls for Audience data for the inventory available.",
-        "The billing address of the agency is not the best choice because the scenario calls for Audience data for the inventory available."
+        "Past volume says nothing about whether the inventory reaches the target audience.",
+        "The editorial budget has nothing to do with which audience a placement reaches.",
+        "The agency's billing address has no bearing on audience targeting."
       ]
     },
     {
@@ -380,9 +380,9 @@
       "correctAnswer": 2,
       "explanation": "Media Cloud supports commercial media workflows such as advertising sales and subscriber management.",
       "whyWrong": [
-        "Only editorial commissioning is not the best choice because the scenario calls for Advertising sales and subscriber management.",
-        "Only video streaming technology is not the best choice because the scenario calls for Advertising sales and subscriber management.",
-        "Only payroll for media talent is not the best choice because the scenario calls for Advertising sales and subscriber management."
+        "Media Cloud supports commercial workflows, not commissioning editorial content.",
+        "It is a CRM product for the media business, not a video streaming platform.",
+        "Payroll for talent is outside Media Cloud's scope."
       ]
     }
   ]

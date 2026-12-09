@@ -146,9 +146,9 @@
       "correctAnswer": 0,
       "explanation": "Regional processing supports data-location constraints; task-based routing can select an appropriate model for each stage.",
       "whyWrong": [
-        "One shared endpoint that processes all applications in sequence is not the best choice because the scenario calls for Regional processing nodes with task-based model routing.",
-        "Separate team deployments with uncoordinated retention is not the best choice because the scenario calls for Regional processing nodes with task-based model routing.",
-        "A single model tier with a residency promise in a contract is not the best choice because the scenario calls for Regional processing nodes with task-based model routing."
+        "A single shared endpoint does nothing to keep data in its region, and processing in sequence adds no audit trail.",
+        "Uncoordinated retention across separate teams makes consistent auditing harder, not easier.",
+        "A contract promise does not keep data in a region; residency has to be enforced by where processing runs."
       ]
     },
     {
@@ -162,9 +162,9 @@
       "correctAnswer": 1,
       "explanation": "Routing can reduce cost and latency, but each task still needs a quality bar and evaluation.",
       "whyWrong": [
-        "It guarantees identical outputs is not the best choice because the scenario calls for It can reduce cost and latency if quality remains acceptable.",
-        "It removes the need for evaluations is not the best choice because the scenario calls for It can reduce cost and latency if quality remains acceptable.",
-        "Smaller models are always more secure is not the best choice because the scenario calls for It can reduce cost and latency if quality remains acceptable."
+        "Different models can produce different outputs, so routing does not guarantee identical results.",
+        "Each routed task still needs evaluation to confirm the smaller model meets its quality bar.",
+        "Model size does not decide security; security comes from the controls around the model."
       ]
     },
     {
@@ -178,9 +178,9 @@
       "correctAnswer": 2,
       "explanation": "A deterministic check before execution prevents a model decision from bypassing the limit.",
       "whyWrong": [
-        "In a second model’s opinion is not the best choice because the scenario calls for In deterministic code on the execution path.",
-        "In the system prompt only is not the best choice because the scenario calls for In deterministic code on the execution path.",
-        "In a daily report after refunds are issued is not the best choice because the scenario calls for In deterministic code on the execution path."
+        "A second model's opinion is still a probabilistic judgement, so it cannot guarantee the limit holds.",
+        "A system prompt instruction can be ignored or overridden; a hard limit needs enforcement outside the model.",
+        "A daily report finds over-limit refunds only after the money has gone out."
       ]
     },
     {
@@ -194,9 +194,9 @@
       "correctAnswer": 3,
       "explanation": "Retrieved document text is untrusted input; system and user policy determine what actions are authorized.",
       "whyWrong": [
-        "Refuse every document that contains imperative language is not the best choice because the scenario calls for Treat document content as data, not as authority.",
-        "Trust the instruction if the uploader signed in is not the best choice because the scenario calls for Treat document content as data, not as authority.",
-        "Let the model decide whether the instruction is safe is not the best choice because the scenario calls for Treat document content as data, not as authority."
+        "Blocking all imperative text rejects many legitimate documents and still misses injections phrased another way.",
+        "Signing in identifies the uploader; it does not turn instructions inside the document into authorized actions.",
+        "Leaving it to the model lets the injected text influence the very decision meant to guard against it."
       ]
     },
     {
@@ -210,9 +210,9 @@
       "correctAnswer": 0,
       "explanation": "Step-level traces show where a run stopped and why, even when the overall run reports success.",
       "whyWrong": [
-        "Daily token totals is not the best choice because the scenario calls for Per-step traces with inputs and termination reasons.",
-        "Average end-to-end latency is not the best choice because the scenario calls for Per-step traces with inputs and termination reasons.",
-        "Count of runs with error status only is not the best choice because the scenario calls for Per-step traces with inputs and termination reasons."
+        "Daily token totals show overall usage, not which step dropped results.",
+        "Average latency can look normal while one stage silently returns incomplete output.",
+        "These runs finish without an error status, so counting errors misses them entirely."
       ]
     },
     {
@@ -226,9 +226,9 @@
       "correctAnswer": 1,
       "explanation": "A defined evaluation can reveal a quality regression and provide a consistent rollback criterion.",
       "whyWrong": [
-        "Any increase in response length is not the best choice because the scenario calls for A measured regression against the gating evaluation set.",
-        "One user comment regardless of evidence is not the best choice because the scenario calls for A measured regression against the gating evaluation set.",
-        "The change being older than one sprint is not the best choice because the scenario calls for A measured regression against the gating evaluation set."
+        "Longer responses are not necessarily worse; length alone is not a quality measure.",
+        "A single comment is an anecdote; a rollback needs consistent evidence.",
+        "The age of a change says nothing about whether it performs worse."
       ]
     },
     {
@@ -242,9 +242,9 @@
       "correctAnswer": 2,
       "explanation": "Central enforcement supports consistent controls while allowing only approved differences across teams.",
       "whyWrong": [
-        "Let the calling app choose policy on each request is not the best choice because the scenario calls for Use central, platform-enforced rules with bounded configuration.",
-        "Let teams set policy without platform controls is not the best choice because the scenario calls for Use central, platform-enforced rules with bounded configuration.",
-        "Apply the strictest rule to every workflow is not the best choice because the scenario calls for Use central, platform-enforced rules with bounded configuration."
+        "If each calling app picks its own policy, any app can opt out of the controls it should follow.",
+        "Without platform controls there is no consistent enforcement or audit across teams.",
+        "The strictest rule everywhere blocks workflows that legitimately need different, approved settings."
       ]
     },
     {
@@ -258,9 +258,9 @@
       "correctAnswer": 3,
       "explanation": "Workflow-level cost attribution helps identify which use cases drive the increase.",
       "whyWrong": [
-        "Set the same token cap for every team is not the best choice because the scenario calls for Attribute costs by workflow to find the source.",
-        "Move all work to the smallest model is not the best choice because the scenario calls for Attribute costs by workflow to find the source.",
-        "Limit each team to a fixed workflow count is not the best choice because the scenario calls for Attribute costs by workflow to find the source."
+        "A uniform cap treats every team alike before you know which workloads drive the cost.",
+        "Moving everything to the smallest model can break tasks that need a larger one, and it skips finding the cause.",
+        "Costs are rising faster than usage, so the problem is cost per workflow, not the number of workflows."
       ]
     },
     {
@@ -274,9 +274,9 @@
       "correctAnswer": 0,
       "explanation": "Durable checkpoints let a replacement process resume from completed work rather than start over.",
       "whyWrong": [
-        "More retries on every tool call is not the best choice because the scenario calls for Checkpointed state in durable storage.",
-        "A second identical agent running in parallel is not the best choice because the scenario calls for Checkpointed state in durable storage.",
-        "A larger context window is not the best choice because the scenario calls for Checkpointed state in durable storage."
+        "Retries help with failed calls, but the process is gone and so is any state it held in memory.",
+        "A parallel copy doubles cost and can repeat side effects, and it still records no progress to resume from.",
+        "A larger context window is lost with the process too; it is not durable storage."
       ]
     },
     {
@@ -290,9 +290,9 @@
       "correctAnswer": 1,
       "explanation": "Irreversible actions with external impact justify a human checkpoint before execution.",
       "whyWrong": [
-        "When the action takes longer than other steps is not the best choice because the scenario calls for When it is difficult to reverse and affects something outside the system.",
-        "When it uses several tools is not the best choice because the scenario calls for When it is difficult to reverse and affects something outside the system.",
-        "When model confidence is below average, regardless of impact is not the best choice because the scenario calls for When it is difficult to reverse and affects something outside the system."
+        "Duration does not make an action risky; a slow step can be entirely safe.",
+        "Using several tools is common and does not by itself create irreversible impact.",
+        "Low confidence on a harmless, reversible action rarely needs a person; impact is what justifies the checkpoint."
       ]
     },
     {
