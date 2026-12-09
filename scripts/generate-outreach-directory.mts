@@ -116,8 +116,7 @@ ${grid.map((c) => `      <li><a href="#${c.slug}">${esc(c.name)} (${c.certs.leng
 ${sections}
 
   <footer>
-    Data: <a href="${SITE}/datasets/salesforce-certifications.json">JSON</a> &middot;
-    <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+    Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
     Compiled by <a href="${SITE}/">Trailblaze Prep</a> from each credential's own Salesforce page.
     Independent; not affiliated with Salesforce. Salesforce, Trailblazer and Trailhead are trademarks of
     salesforce.com, inc. Generated ${new Date().toISOString().slice(0, 10)}.

@@ -364,13 +364,12 @@ export default async function Home() {
           </p>
 
           <p className="mt-4 rounded-xl border border-gray-200 bg-gray-50 p-4 text-gray-800">
-            <strong className="font-semibold">Want the figures as data?</strong> The{' '}
+            <strong className="font-semibold">Want the figures in one place?</strong> The{' '}
             <Link href="/salesforce-certification-report" className="font-semibold text-salesforce-blue hover:underline">
               2027 Salesforce Certification Benchmark Report
             </Link>{' '}
             totals the exam fees, questions and exam hours for every role track, tracks
-            the renames, and publishes the whole table as JSON under CC BY 4.0 for
-            anyone to reuse.
+            the renames, and is free to cite under CC BY 4.0.
           </p>
 
           <h2 className="mt-12 text-2xl font-bold text-gray-900 md:text-3xl">

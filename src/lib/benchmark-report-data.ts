@@ -1,4 +1,4 @@
-import { getCertificationGrid, type GridCert } from '@/lib/certification-grid-data'
+import { getCertificationGrid } from '@/lib/certification-grid-data'
 import { CERT_NAME_ALIASES } from '@/lib/cert-name-aliases'
 import { getCredentialStatus } from '@/lib/credential-status'
 import { EXAM_WEIGHTAGE } from '@/lib/exam-weightage-data'
@@ -149,25 +149,6 @@ export function getStatusChanges(): StatusChange[] {
       }]
     })
     .sort((a, b) => a.name.localeCompare(b.name))
-}
-
-/** Flat rows for the downloadable dataset. */
-export function getDatasetRows() {
-  return getSalesforceGrid().flatMap((category) =>
-    category.certs.map((cert: GridCert) => ({
-      name: cert.name,
-      slug: cert.slug,
-      role_track: category.name,
-      exam_fee_usd: feeToNumber(cert.cost),
-      duration_minutes: minutesToNumber(cert.duration),
-      scored_questions: cert.questions ? Number.parseInt(cert.questions, 10) : null,
-      passing_score: cert.passingScore ?? null,
-      prerequisites: cert.prerequisites,
-      official_url: cert.officialUrl ?? null,
-      study_guide_url: cert.studyGuideHref ? `https://www.trailblazeprep.com${cert.studyGuideHref}` : null,
-      practice_questions_url: `https://www.trailblazeprep.com${cert.href}`,
-    })),
-  )
 }
 
 /** Min / median / max over a list, or nulls when the list is empty. */

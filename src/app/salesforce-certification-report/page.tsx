@@ -20,7 +20,7 @@ const siteUrl = 'https://www.trailblazeprep.com'
 const path = '/salesforce-certification-report'
 const shareTitle = '2027 Salesforce Certification Exam Benchmark Report'
 const shareDescription =
-  'Salesforce exam costs, durations and question counts for 2027, the 24 credentials retiring February 1, 2027, and a free CC BY 4.0 dataset.'
+  'Salesforce exam costs, durations and question counts for 2027, the 24 credentials retiring February 1, 2027, and totals for every role track.'
 const shareImage = `${siteUrl}/og?t=${encodeURIComponent(shareTitle)}`
 
 export const metadata: Metadata = {
@@ -80,25 +80,11 @@ export default function BenchmarkReportPage() {
     { name: '2027 Certification Benchmark Report', url: path },
   ]
 
-  const datasetJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Dataset',
-    name: 'Salesforce Certification Dataset 2027',
-    description: shareDescription,
-    url: `${siteUrl}${path}`,
-    license: 'https://creativecommons.org/licenses/by/4.0/',
-    isAccessibleForFree: true,
-    creator: { '@type': 'Organization', name: 'Trailblaze Prep', url: siteUrl },
-    distribution: [
-      { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${siteUrl}/datasets/salesforce-certifications.json` },
-    ],
-  }
 
   return (
     <div className="px-4 py-12">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getWebPageJsonLd({ name: '2027 Salesforce Certification Benchmark Report', description: shareDescription, path, breadcrumbItems: breadcrumb })) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getBreadcrumbListJsonLd(breadcrumb)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(datasetJsonLd) }} />
 
       <div className="mx-auto max-w-4xl">
         <h1 className="text-3xl font-bold text-gray-900 md:text-4xl">
@@ -114,7 +100,7 @@ export default function BenchmarkReportPage() {
         <p className="mt-3 text-sm text-gray-600">
           This report covers Salesforce credentials only. Trailblaze Prep also covers{' '}
           {nonSalesforce} non-Salesforce certifications, which are excluded from all
-          totals on this page and from the dataset.
+          totals on this page.
         </p>
 
         {/* Headline figures */}
@@ -376,16 +362,6 @@ export default function BenchmarkReportPage() {
           </table>
         </div>
 
-        <h2 className="mt-12 text-2xl font-bold text-gray-900">Download the dataset</h2>
-        <p className="mt-2 text-gray-700">
-          The dataset includes {summary.totalCertifications} records. An empty field means
-          Salesforce does not publish that figure; it does not mean zero.
-        </p>
-        <div className="mt-4 flex flex-wrap gap-3">
-          <a href="/datasets/salesforce-certifications.json" type="application/json" download className="inline-flex min-h-11 items-center rounded-lg bg-salesforce-blue px-5 text-sm font-semibold text-white hover:bg-salesforce-dark">
-            Download JSON
-          </a>
-        </div>
 
         <CiteReport generated={generated} />
 

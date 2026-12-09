@@ -12,7 +12,7 @@ const PUBLISHER = 'Trailblaze Prep'
 /**
  * Attribution snippets for the benchmark report.
  *
- * The dataset is CC BY 4.0, which requires attribution — handing people the
+ * The report is CC BY 4.0, which requires attribution — handing people the
  * exact line to paste is the difference between a credited link and an
  * uncredited copy.
  */
@@ -59,7 +59,7 @@ export default function CiteReport({ generated }: { generated: string }) {
         Cite this report
       </h2>
       <p className="mt-1.5 text-sm text-gray-700">
-        The figures and the dataset are free to reuse under{' '}
+        The figures in this report are free to reuse under{' '}
         <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel={externalRel('https://creativecommons.org/licenses/by/4.0/')} className="font-medium text-salesforce-blue hover:underline">
           CC BY 4.0
         </a>
