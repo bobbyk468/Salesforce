@@ -1,5 +1,6 @@
 import Link from '@/components/AppLink'
 import { BookOpen, Target } from 'lucide-react'
+import { externalRel } from '@/lib/external-rel'
 
 /**
  * Long-form Agentforce Specialist (AI-201) study-guide content, consolidated
@@ -83,11 +84,11 @@ export default function AgentforceSpecialistMergedGuide() {
         </p>
         <p className="text-xs text-gray-600 mt-3">
           Primary sources:{' '}
-          <a className="text-salesforce-blue underline" href={EXAM_GUIDE_URL} target="_blank" rel="noreferrer nofollow noopener">
+          <a className="text-salesforce-blue underline" href={EXAM_GUIDE_URL} target="_blank" rel={externalRel(EXAM_GUIDE_URL)}>
             official exam guide
           </a>{' '}
           ·{' '}
-          <a className="text-salesforce-blue underline" href={MASKING_DOC_URL} target="_blank" rel="noreferrer nofollow noopener">
+          <a className="text-salesforce-blue underline" href={MASKING_DOC_URL} target="_blank" rel={externalRel(MASKING_DOC_URL)}>
             Agentforce data-masking documentation
           </a>
         </p>

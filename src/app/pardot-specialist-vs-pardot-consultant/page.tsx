@@ -92,7 +92,7 @@ export default function PardotSpecialistVsPardotConsultantPage() {
           <span>Comparison</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">
-          Pardot Specialist vs Pardot Consultant ({RELEASE_CURRENT})
+          Pardot Specialist or Pardot Consultant: Which to Take First?
         </h1>
         <LastUpdated />
         <p className="text-lg text-gray-600">

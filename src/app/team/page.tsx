@@ -6,6 +6,7 @@ import { getWebPageJsonLd, getBreadcrumbListJsonLd } from '@/lib/schema-data'
 import LastUpdated from '@/components/LastUpdated'
 import { EDITORIAL_CREDENTIALS, REVIEWER_ID, REVIEWER_JOB_TITLE } from '@/lib/editorial-credentials'
 import { getTotalCertCount } from '@/lib/certification-grid-data'
+import { externalRel } from '@/lib/external-rel'
 
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.trailblazeprep.com'
 const pageTitle = `Salesforce Certification Editorial Team | ${SITE_NAME}`
@@ -122,7 +123,7 @@ export default function TeamPage() {
               <a
                 href="https://www.linkedin.com/in/krishna-mohan-879b94100/"
                 target="_blank"
-                rel="noopener noreferrer nofollow"
+                rel={externalRel('https://www.linkedin.com/in/krishna-mohan-879b94100/')}
                 className="inline-flex items-center gap-1 py-1 text-sm text-salesforce-blue font-medium hover:underline"
                 aria-label="Krishna Mohan LinkedIn profile"
               >
@@ -131,7 +132,7 @@ export default function TeamPage() {
               <a
                 href="https://www.salesforce.com/trailblazer/krishnamohan"
                 target="_blank"
-                rel="noopener noreferrer nofollow"
+                rel={externalRel('https://www.salesforce.com/trailblazer/krishnamohan')}
                 className="inline-flex items-center gap-1 py-1 text-sm text-salesforce-blue font-medium hover:underline"
                 aria-label="Krishna Mohan Trailblazer profile, verified Salesforce credentials"
               >

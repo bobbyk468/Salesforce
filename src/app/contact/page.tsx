@@ -6,6 +6,7 @@ import { WHATSAPP_LINK } from '@/lib/constants'
 import { CERTIFICATION_CATEGORIES } from '@/lib/certifications-data'
 import LastUpdated from '@/components/LastUpdated'
 import { CONTACT_FAQS } from './faqs'
+import { externalRel } from '@/lib/external-rel'
 
 // Get all unique certification names for autocomplete
 const getAllCertificationNames = (): string[] => {
@@ -485,7 +486,7 @@ function ContactPageContent() {
                     <a
                       href={WHATSAPP_LINK}
                       target="_blank"
-                      rel="nofollow noopener noreferrer"
+                      rel={externalRel(WHATSAPP_LINK)}
                       className="inline-block py-1 text-green-700 underline hover:no-underline font-medium"
                     >
                       Chat with us directly

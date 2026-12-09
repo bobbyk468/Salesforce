@@ -8,6 +8,7 @@ import ContentPageAuthor from '@/components/ContentPageAuthor'
 import RelatedComparisons from '@/components/RelatedComparisons'
 import LastUpdated from '@/components/LastUpdated'
 import WhichFirstBlock from '@/components/WhichFirstBlock'
+import { externalRel } from '@/lib/external-rel'
 
 
 
@@ -230,7 +231,7 @@ export default function FieldServiceVsServiceCloudConsultantPage() {
 
       <section className="rounded-xl border border-gray-100 bg-white p-6 mb-8">
         <h2 className="text-xl font-bold text-gray-900 mb-3">Learning example: choose by workflow</h2>
-        <p className="text-sm text-gray-700">Suppose a customer reports a product issue. If the team needs to classify and resolve the support case, review the Service Cloud workflow. If a technician needs to visit the site, schedule an appointment, and record the work, review Field Service. This example compares product tasks; it does not claim how often either topic appears on an exam. Read Salesforce’s <a className="text-salesforce-blue hover:underline" href="https://trailhead.salesforce.com/content/learn/modules/field_service_basics/field_service_basics_intro" target="_blank" rel="noreferrer nofollow noopener">Field Service overview</a>.</p>
+        <p className="text-sm text-gray-700">Suppose a customer reports a product issue. If the team needs to classify and resolve the support case, review the Service Cloud workflow. If a technician needs to visit the site, schedule an appointment, and record the work, review Field Service. This example compares product tasks; it does not claim how often either topic appears on an exam. Read Salesforce’s <a className="text-salesforce-blue hover:underline" href="https://trailhead.salesforce.com/content/learn/modules/field_service_basics/field_service_basics_intro" target="_blank" rel={externalRel('https://trailhead.salesforce.com/content/learn/modules/field_service_basics/field_service_basics_intro')}>Field Service overview</a>.</p>
       </section>
 
       <RelatedGuides links={getRelatedGuides('field-service-vs-service-cloud-consultant')} />

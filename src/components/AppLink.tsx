@@ -1,5 +1,6 @@
 import NextLink from 'next/link'
 import type { ComponentProps } from 'react'
+import { externalRel } from '@/lib/external-rel'
 
 type AppLinkProps = ComponentProps<typeof NextLink>
 
@@ -25,5 +26,5 @@ export default function AppLink({ prefetch = false, ...props }: AppLinkProps) {
   const external = typeof props.href === 'string' &&
     /^https?:\/\//i.test(props.href) &&
     !/^https?:\/\/(?:www\.)?trailblazeprep\.com(?:[/:?#]|$)/i.test(props.href)
-  return <NextLink prefetch={prefetch} {...props} {...(external ? { target: '_blank', rel: 'nofollow noopener noreferrer' } : {})} />
+  return <NextLink prefetch={prefetch} {...props} {...(external ? { target: '_blank', rel: externalRel(props.href as string) } : {})} />
 }

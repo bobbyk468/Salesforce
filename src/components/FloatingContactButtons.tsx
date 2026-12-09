@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import Link from '@/components/AppLink'
 import { WHATSAPP_LINK } from '@/lib/constants'
+import { externalRel } from '@/lib/external-rel'
 
 function Tooltip({ text }: { text: string }) {
   return (
@@ -39,7 +40,7 @@ export default function FloatingContactButtons() {
         <a
           href={WHATSAPP_LINK}
           target="_blank"
-          rel="nofollow noopener noreferrer"
+          rel={externalRel(WHATSAPP_LINK)}
           aria-label="Chat on WhatsApp"
           className="w-14 h-14 rounded-full shadow-lg flex items-center justify-center transition-all duration-200 hover:scale-105 active:scale-95"
           style={{ backgroundColor: '#25D366' }}

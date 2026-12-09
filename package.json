@@ -26,6 +26,7 @@
     "verify:ahref": "node scripts/verify-ahref-fixes.mjs",
     "verify:gsc": "node scripts/verify-gsc-canonicals.mjs",
     "verify:article-schema": "node scripts/verify-article-schema.mjs",
+    "validate:jsonld": "node scripts/validate-jsonld.mjs",
     "verify:sitewide": "node scripts/verify-sitewide-audit.mjs",
     "verify:certs": "node scripts/verify-95-certs-accuracy-and-uniqueness.mjs",
     "verify:certs:seo": "node scripts/verify-all-95-certs-seo.mjs",

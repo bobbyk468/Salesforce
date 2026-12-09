@@ -72,7 +72,7 @@ export default function IsSalesforceCertificationWorthItPage() {
           <span>Career Advice</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">
-          Is Salesforce Certification Worth It? ({RELEASE_CURRENT})
+          Is a Salesforce Certification Worth It for Your Career?
         </h1>
         <LastUpdated />
         <p className="text-lg text-gray-600">

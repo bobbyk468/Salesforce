@@ -79,7 +79,7 @@ export default function EditorialPolicyPage() {
         <p className="inline-flex items-center rounded-full bg-salesforce-blue/10 px-3 py-1 text-sm font-medium text-salesforce-dark mb-4">
           Updated for {RELEASE_CURRENT}
         </p>
-        <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Editorial Policy &amp; Exam Data Review</h1>
+        <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">How We Write and Check Our Exam Data</h1>
         <LastUpdated />
         <p className="text-lg text-gray-600">
           Trailblaze Prep is an independent Salesforce certification study resource. This page explains how we review exam details, write practice questions, use sources, and correct errors.

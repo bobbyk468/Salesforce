@@ -1,5 +1,6 @@
 import Link from '@/components/AppLink'
 import { getCredentialStatus, RETIREMENT_NEXT_STEPS } from '@/lib/credential-status'
+import { externalRel } from '@/lib/external-rel'
 
 export default function CredentialStatusNotice({ slug }: { slug: string }) {
   const status = getCredentialStatus(slug)
@@ -46,7 +47,7 @@ export default function CredentialStatusNotice({ slug }: { slug: string }) {
           {slug === 'ai-associate' && (
             <>
               {' '}For current Salesforce AI learning, see{' '}
-              <a href="https://trailhead.salesforce.com/agentblazer" target="_blank" rel="noopener noreferrer nofollow" className="font-medium underline">
+              <a href="https://trailhead.salesforce.com/agentblazer" target="_blank" rel={externalRel('https://trailhead.salesforce.com/agentblazer')} className="font-medium underline">
                 Agentblazer on Trailhead
               </a>
               .
@@ -57,7 +58,7 @@ export default function CredentialStatusNotice({ slug }: { slug: string }) {
       <a
         href={status.sourceUrl}
         target="_blank"
-        rel="nofollow noopener noreferrer"
+        rel={externalRel(status.sourceUrl)}
         className={`mt-2 inline-block text-sm font-medium underline ${retired ? 'text-amber-950' : 'text-blue-950'}`}
       >
         {status.sourceLabel}

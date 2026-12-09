@@ -3,6 +3,7 @@ import { CardIcon, CardIconSprite } from '@/components/CardIconSprite'
 import type { GridCategory } from '@/lib/certification-grid-data'
 import { EDITORIAL_CREDENTIALS, REVIEWER } from '@/lib/editorial-credentials'
 import CertificationCatalogFilter from '@/components/CertificationCatalogFilter'
+import { externalRel } from '@/lib/external-rel'
 
 /**
  * The full certification list, grouped by role. All category headings and
@@ -91,7 +92,7 @@ export default function CertificationGrid({
           <a
             href={REVIEWER.profileUrl}
             target="_blank"
-            rel="noopener noreferrer nofollow"
+            rel={externalRel(REVIEWER.profileUrl)}
             className="font-semibold text-salesforce-blue underline decoration-salesforce-blue/30 underline-offset-4 hover:text-salesforce-dark"
           >
             verify credentials
@@ -242,15 +243,15 @@ export default function CertificationGrid({
                       )}
                       {/*
                         Salesforce's own page for the credential, so a reader
-                        can verify the figures at source. nofollow because it
-                        is a reference on a page that carries 91 of them, not
-                        an editorial endorsement of each one.
+                        can verify the figures at source. Followed: official
+                        Salesforce sources are the evidence we cite (see
+                        src/lib/external-rel.ts).
                       */}
                       {cert.officialUrl && (
                         <a
                           href={cert.officialUrl}
                           target="_blank"
-                          rel="nofollow noopener noreferrer"
+                          rel={externalRel(cert.officialUrl)}
                           className="inline-flex min-h-11 items-center gap-1 text-sm text-gray-600 hover:text-salesforce-blue"
                         >
                           <CardIcon name="external-link" />

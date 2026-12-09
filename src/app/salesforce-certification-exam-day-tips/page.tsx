@@ -72,7 +72,7 @@ export default function SalesforceCertificationExamDayTipsPage() {
           <span>Exam Guide</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">
-          Salesforce Certification Exam Day Tips ({RELEASE_CURRENT})
+          What to Do on Salesforce Certification Exam Day
         </h1>
         <LastUpdated />
         <p className="text-lg text-gray-600">

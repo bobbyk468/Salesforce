@@ -1,4 +1,5 @@
 import { SLUG_TO_EXAM_GUIDE_URL, EXAM_PRICING_URL } from '@/lib/cert-seo-data'
+import { externalRel } from '@/lib/external-rel'
 
 export default function OfficialSourceRef({ slug }: { slug: string }) {
   const guideUrl = SLUG_TO_EXAM_GUIDE_URL[slug]
@@ -17,7 +18,7 @@ export default function OfficialSourceRef({ slug }: { slug: string }) {
             <a
               href={guideUrl}
               target="_blank"
-              rel="nofollow noopener noreferrer"
+              rel={externalRel(guideUrl)}
               className="inline-flex items-center gap-0.5 text-salesforce-dark hover:underline"
             >
               Exam guide
@@ -29,7 +30,7 @@ export default function OfficialSourceRef({ slug }: { slug: string }) {
           <a
             href={EXAM_PRICING_URL}
             target="_blank"
-            rel="nofollow noopener noreferrer"
+            rel={externalRel(EXAM_PRICING_URL)}
             className="inline-flex items-center gap-0.5 text-salesforce-dark hover:underline"
           >
             Salesforce exam pricing

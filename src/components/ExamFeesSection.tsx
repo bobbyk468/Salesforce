@@ -7,6 +7,7 @@ import { OFFICIAL_CREDENTIAL_URLS, SALESFORCE_CERTIFICATION_CATALOG_URL } from '
 import { hasUnverifiedClaudeExamDetails, isComponentOnlyCredential, isUnavailableCredentialExam } from '@/lib/credential-status'
 import { slugToDisplayName } from '@/lib/cert-seo-data'
 import { getCertKeywordCluster } from '@/lib/cert-keyword-clusters'
+import { externalRel } from '@/lib/external-rel'
 
 interface ExamFeesSectionProps {
   slug: string
@@ -100,7 +101,7 @@ export default function ExamFeesSection({ slug }: ExamFeesSectionProps) {
             <a
               href={SLUG_TO_EXAM_GUIDE_URL[slug] || OFFICIAL_CREDENTIAL_URLS[slug] || SALESFORCE_CERTIFICATION_CATALOG_URL}
               target="_blank"
-              rel="nofollow noopener noreferrer"
+              rel={externalRel(SLUG_TO_EXAM_GUIDE_URL[slug] || OFFICIAL_CREDENTIAL_URLS[slug] || SALESFORCE_CERTIFICATION_CATALOG_URL)}
               className="inline-flex items-center gap-2 py-1 text-salesforce-blue hover:text-salesforce-dark font-medium text-sm sm:text-base transition-colors"
             >
               View official credential details

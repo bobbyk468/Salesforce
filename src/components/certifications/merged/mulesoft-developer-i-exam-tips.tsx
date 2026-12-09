@@ -11,6 +11,7 @@ import { buildExamTipsTitle } from '@/lib/seo-title-helpers'
 import StudyGuideCrossLink from '@/components/StudyGuideCrossLink'
 import ExamPricingCard from '@/components/ExamPricingCard'
 import LastUpdated from '@/components/LastUpdated'
+import { externalRel } from '@/lib/external-rel'
 
 
 
@@ -58,7 +59,7 @@ export default function MulesoftDeveloperIExamTipsContent() {
 
 
 
-      <p className="text-sm text-gray-600 mb-8">Primary source (Spring 24 alignment stated): <a className="text-salesforce-blue underline" href="https://help.salesforce.com/s/articleView?id=005298959&language=en_US&type=1" target="_blank" rel="noreferrer nofollow noopener">Salesforce Certified MuleSoft Developer Exam Guide</a>.</p>
+      <p className="text-sm text-gray-600 mb-8">Primary source (Spring 24 alignment stated): <a className="text-salesforce-blue underline" href="https://help.salesforce.com/s/articleView?id=005298959&language=en_US&type=1" target="_blank" rel={externalRel('https://help.salesforce.com/s/articleView?id=005298959&language=en_US&type=1')}>Salesforce Certified MuleSoft Developer Exam Guide</a>.</p>
 
 
       <section className="rounded-xl border border-gray-100 bg-white p-6 mb-8">

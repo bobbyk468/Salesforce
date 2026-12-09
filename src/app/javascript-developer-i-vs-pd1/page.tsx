@@ -76,7 +76,7 @@ export default function JavascriptDeveloperIVsPd1Page() {
           <span>Comparison</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">
-          JavaScript Developer I vs Platform Developer I ({RELEASE_CURRENT})
+          JavaScript Developer I or Platform Developer I: Which Exam Fits You?
         </h1>
         <LastUpdated />
         <p className="text-lg text-gray-600">

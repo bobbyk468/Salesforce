@@ -4,6 +4,7 @@ import ContentPageSchemas from '@/components/ContentPageSchemas'
 import { RELEASE_CURRENT } from '@/lib/release-data'
 import ContentPageAuthor from '@/components/ContentPageAuthor'
 import LastUpdated from '@/components/LastUpdated'
+import { externalRel } from '@/lib/external-rel'
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.trailblazeprep.com'
 const pageTitle = `Salesforce Certification Maintenance Guide (${RELEASE_CURRENT})`
@@ -74,7 +75,7 @@ export default function SalesforceCertificationMaintenancePage() {
           </p>
           <p className="text-sm text-red-700 mt-0.5">
             Deadline to complete: <strong>April 16, 2027.</strong> Log in to{' '}
-            <a href="https://trailhead.salesforce.com" target="_blank" rel="noopener noreferrer nofollow" className="underline">
+            <a href="https://trailhead.salesforce.com" target="_blank" rel={externalRel('https://trailhead.salesforce.com')} className="underline">
               Trailhead
             </a>
             {' '}and check your Credentials tab to see which modules are pending for your certifications.
@@ -87,7 +88,7 @@ export default function SalesforceCertificationMaintenancePage() {
           <span>Maintenance Guide</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">
-          Salesforce Certification Maintenance Guide ({RELEASE_CURRENT})
+          How to Keep Your Salesforce Certification Active
         </h1>
         <LastUpdated />
         <p className="text-lg text-gray-600">

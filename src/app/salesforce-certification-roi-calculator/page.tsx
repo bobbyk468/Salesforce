@@ -142,7 +142,7 @@ export default function SalesforceCertificationRoiCalculatorPage() {
         <p className="inline-flex items-center rounded-full bg-emerald-50 px-3 py-1 text-sm font-medium text-emerald-800 mb-4">
           Updated for {RELEASE_CURRENT}
         </p>
-        <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Salesforce Certification ROI Calculator ({RELEASE_CURRENT})</h1>
+        <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Estimate the Return on a Salesforce Certification</h1>
         <LastUpdated />
         <p className="text-lg text-gray-600">
           Estimate how an exam fee, study time, and possible retake compare with a potential salary increase in your current role.

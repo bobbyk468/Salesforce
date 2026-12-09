@@ -3,7 +3,7 @@ import Link from '@/components/AppLink'
 import ContentPageSchemas from '@/components/ContentPageSchemas'
 import ContentPageAuthor from '@/components/ContentPageAuthor'
 import { RELEASE_CURRENT } from '@/lib/release-data'
-import { CERTIFICATION_CATEGORIES } from '@/lib/certifications-data'
+import { CERTIFICATION_CATEGORIES, NOINDEX_ALIAS_HREFS } from '@/lib/certifications-data'
 import { getExamCost } from '@/lib/cert-seo-data'
 import { getCredentialCardNote } from '@/lib/credential-status'
 import LastUpdated from '@/components/LastUpdated'
@@ -84,7 +84,9 @@ function feeBadgeClass(fee: string) {
 }
 
 export default function SalesforceListPage() {
-  const totalCerts = CERTIFICATION_CATEGORIES.reduce((acc, cat) => acc + cat.items.length, 0)
+  const listedItems = (items: (typeof CERTIFICATION_CATEGORIES)[number]['items']) =>
+    items.filter((item) => !NOINDEX_ALIAS_HREFS.has(item.href))
+  const totalCerts = CERTIFICATION_CATEGORIES.reduce((acc, cat) => acc + listedItems(cat.items).length, 0)
 
   return (
     <div className="max-w-5xl mx-auto px-4 py-12">
@@ -144,7 +146,7 @@ export default function SalesforceListPage() {
                   {category.name}
                 </h2>
                 <span className={`text-xs font-semibold px-2 py-0.5 rounded-full ${badgeClass}`}>
-                  {category.items.length} cert{category.items.length !== 1 ? 's' : ''}
+                  {listedItems(category.items).length} cert{listedItems(category.items).length !== 1 ? 's' : ''}
                 </span>
                 <Link
                   href={`/certifications/role/${category.slug}`}
@@ -155,7 +157,7 @@ export default function SalesforceListPage() {
               </div>
 
               <ul className="rounded-xl border border-gray-100 bg-white divide-y divide-gray-50">
-                {category.items.map((item) => {
+                {listedItems(category.items).map((item) => {
                   const slug = item.href.replace('/certifications/', '').replace(/\/$/, '')
                   const fee = getExamCost(slug)
                   const statusNote = getCredentialCardNote(slug)

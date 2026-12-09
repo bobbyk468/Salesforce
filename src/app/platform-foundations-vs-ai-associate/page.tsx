@@ -4,6 +4,7 @@ import ContentPageSchemas from '@/components/ContentPageSchemas'
 import CredentialStatusNotice from '@/components/CredentialStatusNotice'
 import LastUpdated from '@/components/LastUpdated'
 import WhichFirstBlock from '@/components/WhichFirstBlock'
+import { externalRel } from '@/lib/external-rel'
 
 const title = 'Platform Foundations vs AI Associate (Retired)'
 const metadataTitle = 'Platform Foundations vs Retired AI Associate Guide'
@@ -77,7 +78,7 @@ export default function ComparisonPage() {
       <section className="mt-8 space-y-4">
         <h2 className="text-2xl font-bold">Questions about retirement</h2>
         {faqItems.map(item => <div key={item.question}><h3 className="font-semibold">{item.question}</h3><p>{item.answer}</p></div>)}
-        <p><a className="text-salesforce-dark underline" href="https://trailhead.salesforce.com/en/credentials/aiassociate" target="_blank" rel="nofollow noopener noreferrer">Salesforce AI Associate retirement notice</a></p>
+        <p><a className="text-salesforce-dark underline" href="https://trailhead.salesforce.com/en/credentials/aiassociate" target="_blank" rel={externalRel('https://trailhead.salesforce.com/en/credentials/aiassociate')}>Salesforce AI Associate retirement notice</a></p>
         <p><Link className="text-salesforce-dark underline" href="/certifications/platform-foundations">Explore Platform Foundations resources</Link></p>
         <p><Link className="text-salesforce-dark underline" href="/certifications/ai-associate">View the historical AI fundamentals guide</Link></p>
       </section>

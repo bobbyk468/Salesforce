@@ -484,7 +484,7 @@ export default function AdministratorCertBody({ slug }: { slug: string }) {
                   <span className="text-gray-600 ml-2">Review ten topics before exam day.</span>
                 </li>
                 <li>
-                  <Link href="/certifications/administrator-practice-test" className="text-salesforce-blue font-medium hover:underline">
+                  <Link href="#practice-questions" className="text-salesforce-blue font-medium hover:underline">
                     ADM-201 Timed Practice Test →
                   </Link>
                   <span className="text-gray-600 ml-2">Try a timed practice set after working through this guide.</span>

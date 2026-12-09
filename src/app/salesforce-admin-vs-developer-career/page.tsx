@@ -73,7 +73,7 @@ export default function SalesforceAdminVsDeveloperCareerPage() {
           <span>Career Guide</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">
-          Salesforce Admin vs Developer Career Paths ({RELEASE_CURRENT})
+          Admin or Developer: Comparing Salesforce Career Paths
         </h1>
         <LastUpdated />
         <p className="text-lg text-gray-600">

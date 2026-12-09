@@ -3,6 +3,7 @@ import { Award, Mail, ExternalLink } from 'lucide-react'
 import { SITE_NAME, SOCIAL_LINKS } from '@/lib/constants'
 import ContentPageSchemas from '@/components/ContentPageSchemas'
 import LastUpdated from '@/components/LastUpdated'
+import { externalRel } from '@/lib/external-rel'
 
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.trailblazeprep.com'
 const ogImageUrl = `${baseUrl}/og?t=About%20Trailblaze%20Prep%20%7C%20Salesforce%20Certification%20Prep`
@@ -169,7 +170,7 @@ export default function AboutPage() {
           <a
             href="https://www.salesforce.com/trailblazer/certification"
             target="_blank"
-            rel="noopener noreferrer nofollow"
+            rel={externalRel('https://www.salesforce.com/trailblazer/certification')}
             className="text-salesforce-blue font-medium hover:underline inline-flex items-center gap-1"
           >
             Salesforce Trailblazer Certification

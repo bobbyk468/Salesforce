@@ -5,6 +5,7 @@
  * is verified against the official guide. */
 import Link from '@/components/AppLink'
 import { BookOpen, Target } from 'lucide-react'
+import { externalRel } from '@/lib/external-rel'
 
 const EXAM_GUIDE_URL = 'https://help.salesforce.com/s/articleView?id=005298991&language=en_US&type=1'
 
@@ -53,7 +54,7 @@ export default function SlackConsultantExamTipsContent() {
         <h2 className="text-xl font-bold text-gray-900 mb-2">Slack Consultant Exam Sections: What Each One Tests</h2>
         <p className="text-sm text-gray-600 mb-5">
           Policies and Settings, Learning and Enablement, and Delivery and Migration together make up 57% of the exam. The section names below are the ones in the{' '}
-          <a className="text-salesforce-blue underline" href={EXAM_GUIDE_URL} target="_blank" rel="noreferrer nofollow noopener">
+          <a className="text-salesforce-blue underline" href={EXAM_GUIDE_URL} target="_blank" rel={externalRel(EXAM_GUIDE_URL)}>
             official exam guide
           </a>
           .

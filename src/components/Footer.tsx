@@ -3,6 +3,7 @@ import { Award, Mail, ExternalLink, MessageCircle } from 'lucide-react'
 import { ACTIVE_SOCIAL_PROFILES, AUTHOR_NAME, SITE_NAME, WHATSAPP_LINK } from '@/lib/constants'
 import TopCertifications from '@/components/TopCertifications'
 import type { SocialProfile } from '@/lib/constants'
+import { externalRel } from '@/lib/external-rel'
 
 /** Brand glyphs, keyed to match SOCIAL_PROFILES. */
 const SOCIAL_ICON_PATHS: Record<SocialProfile['key'], string> = {
@@ -42,7 +43,7 @@ export default function Footer() {
                 <a
                   href={WHATSAPP_LINK}
                   target="_blank"
-                  rel="nofollow noopener noreferrer"
+                  rel={externalRel(WHATSAPP_LINK)}
                   className="hover:text-salesforce-light flex items-center gap-1"
                 >
                   <span>Chat on WhatsApp</span>
@@ -291,7 +292,7 @@ export default function Footer() {
                 key={profile.key}
                 href={profile.url}
                 target="_blank"
-                rel="nofollow noopener noreferrer"
+                rel={externalRel(profile.url)}
                 className="inline-flex items-center space-x-1 py-1 text-gray-300 hover:text-salesforce-light"
                 aria-label={`${profile.scope === 'person' ? AUTHOR_NAME : SITE_NAME} on ${
                   profile.key === 'x' ? 'X (Twitter)' : profile.label
@@ -306,7 +307,7 @@ export default function Footer() {
             <a
               href="https://trailhead.salesforce.com"
               target="_blank"
-              rel="noopener noreferrer nofollow"
+              rel={externalRel('https://trailhead.salesforce.com')}
               className="inline-flex items-center space-x-1 py-1 text-gray-300 hover:text-salesforce-light"
             >
               <span>Trailhead</span>
@@ -315,7 +316,7 @@ export default function Footer() {
             <a
               href="https://www.salesforce.com/trailblazer/certification"
               target="_blank"
-              rel="noopener noreferrer nofollow"
+              rel={externalRel('https://www.salesforce.com/trailblazer/certification')}
               className="inline-flex items-center space-x-1 py-1 text-gray-300 hover:text-salesforce-light"
             >
               <span>Official Certs</span>

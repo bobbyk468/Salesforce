@@ -4,6 +4,7 @@ import { useState, useRef, useEffect } from 'react'
 import { Mail, Send, CheckCircle, MessageCircle } from 'lucide-react'
 import { WHATSAPP_LINK } from '@/lib/constants'
 import { CERTIFICATION_CATEGORIES } from '@/lib/certifications-data'
+import { externalRel } from '@/lib/external-rel'
 
 // Get all unique certification names for autocomplete
 const getAllCertificationNames = (): string[] => {
@@ -394,7 +395,7 @@ export default function ContactSidebar({ defaultExamName = '' }: ContactSidebarP
             <a
               href={WHATSAPP_LINK}
               target="_blank"
-              rel="nofollow noopener noreferrer"
+              rel={externalRel(WHATSAPP_LINK)}
               className="flex items-center justify-center gap-2 w-full py-2.5 bg-[#0D7B4A] text-white rounded-lg font-semibold text-sm hover:bg-[#0A6940] transition-colors"
             >
               <MessageCircle className="h-4 w-4" />

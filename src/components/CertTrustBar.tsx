@@ -2,6 +2,7 @@ import Link from '@/components/AppLink'
 import { SLUG_TO_EXAM_GUIDE_URL } from '@/lib/cert-seo-data'
 import { OFFICIAL_CREDENTIAL_URLS, SALESFORCE_CERTIFICATION_CATALOG_URL } from '@/lib/official-credential-urls'
 import { getCredentialStatus } from '@/lib/credential-status'
+import { externalRel } from '@/lib/external-rel'
 
 interface CertTrustBarProps {
   slug: string
@@ -22,7 +23,7 @@ export default function CertTrustBar({ slug }: CertTrustBarProps) {
         Editorial policy
       </Link>
       {examGuideUrl ? (
-        <a href={examGuideUrl} target="_blank" rel="nofollow noopener noreferrer" className="inline-block py-1 text-salesforce-blue hover:underline">
+        <a href={examGuideUrl} target="_blank" rel={externalRel(examGuideUrl)} className="inline-block py-1 text-salesforce-blue hover:underline">
           {transition ? 'Read the Salesforce credential transition notice' : 'Confirm current details in the official guide'}
         </a>
       ) : (

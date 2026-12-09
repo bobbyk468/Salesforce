@@ -3,7 +3,7 @@ import { buildCertTitle, getCertAlias } from './cert-alias-registry'
 import { getCertKeywordCluster } from './cert-keyword-clusters'
 import { CERTIFICATION_CATEGORIES } from './certifications-data'
 import { getCertPrimaryName, getCertFormerName } from './cert-name-aliases'
-import { RELEASE_YEAR } from './release-data'
+import { RELEASE_CURRENT, RELEASE_YEAR } from './release-data'
 import { getExamWeightage, getTopSectionsSummary } from './exam-weightage-data'
 import { getCredentialStatus, hasUnverifiedClaudeExamDetails, isComponentOnlyCredential, isRetiredCredential, isUnavailableCredentialExam, RETIREMENT_NEXT_STEPS } from './credential-status'
 import { getExamCodeTitleLabel, getRecognizedExamCode, SLUG_TO_EXAM_CODE } from './certification-exam-codes'
@@ -1339,7 +1339,7 @@ const CERT_SPECIFIC_FAQS: Record<string, FaqItem[]> = {
       answer: 'Platform Administrator focuses on day-to-day administration, security, and user management. Platform App Builder focuses on declarative development, building custom applications using clicks, not code. App Builder is ideal for those who want to build custom apps without programming.',
     },
     {
-      question: 'What is the DEV-402 exam fee and passing score in Summer \'26?',
+      question: `What is the DEV-402 exam fee and passing score in ${RELEASE_CURRENT}?`,
       answer: 'The Platform App Builder (DEV-402) exam fee is generally $200 USD with a typical retake fee of $100 USD, and the passing score is 73%. Always verify the latest fee and policy details in your Salesforce certification account before booking.',
     },
     {
@@ -1393,7 +1393,7 @@ const CERT_SPECIFIC_FAQS: Record<string, FaqItem[]> = {
       answer: 'The Salesforce Administrator certification is a prerequisite, and Salesforce describes candidates as having a year or more of hands-on experience implementing sales solutions. You should be comfortable with lead management, opportunity management, forecasting, and territory management.',
     },
     {
-      question: 'What is the Sales Cloud Consultant passing score and exam fee in Summer \'26?',
+      question: `What is the Sales Cloud Consultant passing score and exam fee in ${RELEASE_CURRENT}?`,
       answer: 'The exam, now named Agentforce Sales Consultant, has 60 scored multiple-choice questions plus up to five unscored questions, 105 minutes, and a passing score of 73%. The exam fee is $200 USD (retake $100 USD), and the Salesforce Administrator certification is a prerequisite.',
     },
     {
@@ -1435,7 +1435,7 @@ const CERT_SPECIFIC_FAQS: Record<string, FaqItem[]> = {
       answer: 'Yes, Salesforce requires the Platform Administrator certification as a prerequisite for the Service Cloud Consultant exam. You should also have hands-on experience configuring Service Cloud features like cases, knowledge, and Omnichannel.',
     },
     {
-      question: 'What is the Service Cloud Consultant passing score and exam fee in Summer \'26?',
+      question: `What is the Service Cloud Consultant passing score and exam fee in ${RELEASE_CURRENT}?`,
       answer: 'The Agentforce Service Consultant exam has 60 multiple-choice questions, 105 minutes, and a passing score of 78%. The exam fee is $200 USD (retake $100 USD). Up to five unscored questions may be added.',
     },
     {
@@ -1477,7 +1477,7 @@ const CERT_SPECIFIC_FAQS: Record<string, FaqItem[]> = {
       answer: 'While some programming experience is helpful, you can learn Apex and Lightning Web Components through Trailhead. The exam focuses on understanding when to use code vs declarative tools, governor limits, testing, and basic Apex/LWC concepts rather than advanced programming.',
     },
     {
-      question: 'What is the PD1 passing score and exam format in Summer \'26?',
+      question: `What is the PD1 passing score and exam format in ${RELEASE_CURRENT}?`,
       answer: 'The Platform Developer I (PD1) exam has 60 multiple-choice questions, 105 minutes, and a passing score of 68% (41 correct). Salesforce may include 5 unscored pilot questions. The exam costs $200 USD (retake $100 USD) and is available online-proctored or at a test center.',
     },
     {
@@ -1634,7 +1634,7 @@ const CERT_SPECIFIC_FAQS: Record<string, FaqItem[]> = {
       answer: 'Platform Developer II is significantly more challenging. It requires deep understanding of design patterns, architecture decisions, advanced Apex concepts, and best practices. Most candidates need 2+ years of development experience.',
     },
     {
-      question: 'What is the PD2 passing score and exam fee in Summer \'26?',
+      question: `What is the PD2 passing score and exam fee in ${RELEASE_CURRENT}?`,
       answer: 'The Platform Developer II (PD2) exam has 60 multiple-choice questions, 120 minutes, and a passing score of 70%. The exam fee is $200 USD (retake $100 USD). PD1 certification is a mandatory prerequisite, you cannot sit PD2 without it.',
     },
     {
@@ -1666,7 +1666,7 @@ const CERT_SPECIFIC_FAQS: Record<string, FaqItem[]> = {
       answer: 'Yes, Platform Administrator is required. You should also have hands-on experience configuring Experience Cloud sites, sharing sets, audiences, and community features.',
     },
     {
-      question: 'What is the Experience Cloud Consultant passing score and exam fee in Summer \'26?',
+      question: `What is the Experience Cloud Consultant passing score and exam fee in ${RELEASE_CURRENT}?`,
       answer: 'The Experience Cloud Consultant exam has 60 multiple-choice questions, 105 minutes, and a passing score of 62%. The exam fee is $200 USD (retake $100 USD), and the Platform Administrator certification is a prerequisite. Up to five unscored questions may be added.',
     },
     {
@@ -1698,7 +1698,7 @@ const CERT_SPECIFIC_FAQS: Record<string, FaqItem[]> = {
       answer: 'You should have Salesforce CRM experience and understanding of data management, marketing, or analytics. Hands-on experience with Data 360 setup, identity resolution, and activation is recommended.',
     },
     {
-      question: 'What is the Data 360 Consultant passing score and exam fee in Summer \'26?',
+      question: `What is the Data 360 Consultant passing score and exam fee in ${RELEASE_CURRENT}?`,
       answer: 'The Salesforce Data 360 Consultant exam has 60 scored multiple-choice questions (plus up to 5 unscored), 105 minutes, and a passing score of 70%. The exam fee is $200 USD (retake $100 USD). There is no required prerequisite certification.',
     },
     {
@@ -2086,11 +2086,11 @@ const CERT_SPECIFIC_FAQS: Record<string, FaqItem[]> = {
   ],
   'slack-developer': [
     {
-      question: 'Are there free Salesforce Slack Developer practice exams for Summer \'26?',
+      question: `Are there free Salesforce Slack Developer practice exams for ${RELEASE_CURRENT}?`,
       answer: 'Yes. This page includes free Slack Developer practice questions with explanations for the current Salesforce release so you can test your readiness before paying for the official exam. Use these with hands-on Slack app building practice for best results.',
     },
     {
-      question: 'How much does the Salesforce Slack Developer exam cost in Summer \'26?',
+      question: `How much does the Salesforce Slack Developer exam cost in ${RELEASE_CURRENT}?`,
       answer: 'The Salesforce Slack Developer certification exam fee is commonly listed as $200 USD, with retake pricing often around $100 USD. Check the official Salesforce registration page for your region-specific final price and taxes.',
     },
     {
@@ -2134,7 +2134,7 @@ const CERT_SPECIFIC_FAQS: Record<string, FaqItem[]> = {
       answer: 'Yes, Platform Administrator is required. You should have hands-on CPQ experience configuring products, price rules, and quote processes.',
     },
     {
-      question: 'What is the CPQ Administrator passing score and exam fee in Summer \'26?',
+      question: `What is the CPQ Administrator passing score and exam fee in ${RELEASE_CURRENT}?`,
       answer: 'The Salesforce CPQ Specialist exam has 60 multiple-choice questions, 105 minutes, and a passing score of 65%. The exam fee is $200 USD (retake $100 USD). It is commonly called CPQ Administrator and Platform Administrator certification is required.',
     },
     {
@@ -2156,7 +2156,7 @@ const CERT_SPECIFIC_FAQS: Record<string, FaqItem[]> = {
       answer: 'No, Business Analyst focuses on business analysis skills rather than technical implementation. However, understanding Salesforce capabilities is essential.',
     },
     {
-      question: 'What is the Business Analyst passing score and exam fee in Summer \'26?',
+      question: `What is the Business Analyst passing score and exam fee in ${RELEASE_CURRENT}?`,
       answer: 'The Salesforce Business Analyst exam has 60 multiple-choice questions, 105 minutes, and a passing score of 72%. The exam fee is $200 USD (retake $100 USD). There is no formal prerequisite, though Salesforce recommends admin experience.',
     },
     {

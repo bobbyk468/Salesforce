@@ -70,7 +70,7 @@ export default function SalesforceFreeCertificationPage() {
           <span>Cost Guide</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">
-          How to Get a Free Salesforce Certification ({RELEASE_CURRENT})
+          Ways to Get a Salesforce Certification for Free
         </h1>
         <LastUpdated />
         <p className="text-lg text-gray-600">

@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { Check, Copy } from 'lucide-react'
+import { externalRel } from '@/lib/external-rel'
 
 const SITE = 'https://www.trailblazeprep.com'
 const URL = `${SITE}/salesforce-certification-report`
@@ -59,7 +60,7 @@ export default function CiteReport({ generated }: { generated: string }) {
       </h2>
       <p className="mt-1.5 text-sm text-gray-700">
         The figures and the dataset are free to reuse under{' '}
-        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="nofollow noopener noreferrer" className="font-medium text-salesforce-blue hover:underline">
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel={externalRel('https://creativecommons.org/licenses/by/4.0/')} className="font-medium text-salesforce-blue hover:underline">
           CC BY 4.0
         </a>
         , which asks only for attribution. Copy a ready-made line:

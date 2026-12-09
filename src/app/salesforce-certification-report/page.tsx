@@ -14,6 +14,7 @@ import {
   getTrackTotals,
 } from '@/lib/benchmark-report-data'
 import { getBreadcrumbListJsonLd, getWebPageJsonLd } from '@/lib/schema-data'
+import { externalRel } from '@/lib/external-rel'
 
 const siteUrl = 'https://www.trailblazeprep.com'
 const path = '/salesforce-certification-report'
@@ -144,7 +145,7 @@ export default function BenchmarkReportPage() {
           <a
             href="https://help.salesforce.com/s/articleView?id=005388958&language=en_US&type=1"
             target="_blank"
-            rel="nofollow noopener noreferrer"
+            rel={externalRel('https://help.salesforce.com/s/articleView?id=005388958&language=en_US&type=1')}
             className="font-medium text-salesforce-blue hover:underline"
           >
             Salesforce Certification Retirements
@@ -382,10 +383,10 @@ export default function BenchmarkReportPage() {
           Salesforce does not publish that figure; it does not mean zero.
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
-          <a href="/datasets/salesforce-certifications.json" className="inline-flex min-h-11 items-center rounded-lg bg-salesforce-blue px-5 text-sm font-semibold text-white hover:bg-salesforce-dark">
+          <a href="/datasets/salesforce-certifications.json" download className="inline-flex min-h-11 items-center rounded-lg bg-salesforce-blue px-5 text-sm font-semibold text-white hover:bg-salesforce-dark">
             Download JSON
           </a>
-          <a href="/datasets/salesforce-certifications.csv" className="inline-flex min-h-11 items-center rounded-lg border border-gray-300 bg-white px-5 text-sm font-semibold text-gray-800 hover:border-salesforce-blue hover:text-salesforce-blue">
+          <a href="/datasets/salesforce-certifications.csv" download className="inline-flex min-h-11 items-center rounded-lg border border-gray-300 bg-white px-5 text-sm font-semibold text-gray-800 hover:border-salesforce-blue hover:text-salesforce-blue">
             Download CSV
           </a>
         </div>

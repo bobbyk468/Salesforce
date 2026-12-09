@@ -91,7 +91,7 @@ export default function PardotConsultantVsMarketingCloudConsultantPage() {
           <span>Certification Comparison</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">
-          Pardot Consultant vs Marketing Cloud Consultant ({RELEASE_CURRENT})
+          Pardot Consultant or Marketing Cloud Consultant: Which Fits Your Role?
         </h1>
         <LastUpdated />
         <p className="text-lg text-gray-600">

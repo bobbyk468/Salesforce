@@ -1,4 +1,5 @@
 import Link from '@/components/AppLink'
+import { externalRel } from '@/lib/external-rel'
 
 /**
  * Editorial byline — currently rendered nowhere.
@@ -36,7 +37,7 @@ export default function ContentPageAuthor() {
             <a
               href="https://www.salesforce.com/trailblazer/krishnamohan?bc=OTH"
               target="_blank"
-              rel="noopener noreferrer nofollow"
+              rel={externalRel('https://www.salesforce.com/trailblazer/krishnamohan?bc=OTH')}
               className="inline-block py-1 text-salesforce-blue underline hover:no-underline"
             >
               Krishna Mohan
@@ -47,7 +48,7 @@ export default function ContentPageAuthor() {
             <a
               href="https://www.salesforce.com/trailblazer/krishnamohan?bc=OTH"
               target="_blank"
-              rel="noopener noreferrer nofollow"
+              rel={externalRel('https://www.salesforce.com/trailblazer/krishnamohan?bc=OTH')}
               className="inline-block py-1 text-salesforce-blue underline hover:no-underline"
             >
               Author profile

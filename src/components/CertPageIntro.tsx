@@ -3,6 +3,7 @@ import { slugToDisplayName, SLUG_TO_EXAM_CODE, SLUG_TO_EXAM_GUIDE_URL, getCertAb
 import { getCertPrimaryName } from '@/lib/cert-name-aliases'
 import { getRoleSlugForCert, getCategoryBySlug } from '@/lib/certifications-data'
 import type { CertificationCategory } from '@/lib/certifications-data'
+import { externalRel } from '@/lib/external-rel'
 
 function getAudienceLabel(category: CertificationCategory | undefined): string {
   if (!category) return 'administrators and implementers'
@@ -114,7 +115,7 @@ export default function CertPageIntro({ slug }: CertPageIntroProps) {
             <p className="text-xs text-blue-800">
               Review the{' '}
               {examGuideUrl ? (
-                <a href={examGuideUrl} target="_blank" rel="nofollow noopener noreferrer" className="underline hover:no-underline font-medium">
+                <a href={examGuideUrl} target="_blank" rel={externalRel(examGuideUrl)} className="underline hover:no-underline font-medium">
                   official {primaryName}{examCode ? ` (${examCode})` : ''} exam guide
                 </a>
               ) : (
@@ -125,7 +126,7 @@ export default function CertPageIntro({ slug }: CertPageIntroProps) {
                 Meet the team
               </Link>
               {' '}&middot;{' '}
-              <a href="https://www.salesforce.com/trailblazer/krishnamohan" target="_blank" rel="noopener noreferrer nofollow" className="underline hover:no-underline">
+              <a href="https://www.salesforce.com/trailblazer/krishnamohan" target="_blank" rel={externalRel('https://www.salesforce.com/trailblazer/krishnamohan')} className="underline hover:no-underline">
                 Trailblazer profile
               </a>
               {' '}&middot;{' '}

@@ -1,6 +1,7 @@
 import Link from '@/components/AppLink'
 import { BadgeCheck, ShieldCheck } from 'lucide-react'
 import { EDITORIAL_CREDENTIALS, REVIEWER, getCredentialJsonLd, REVIEWER_ID, REVIEWER_JOB_TITLE } from '@/lib/editorial-credentials'
+import { externalRel } from '@/lib/external-rel'
 
 /**
  * Visible, crawlable statement of who reviews this content and what they
@@ -56,7 +57,7 @@ export default function EditorialCredentials() {
             <a
               href={REVIEWER.profileUrl}
               target="_blank"
-              rel="nofollow noopener noreferrer"
+              rel={externalRel(REVIEWER.profileUrl)}
               className="font-medium text-salesforce-blue hover:underline"
             >
               Trailblazer profile

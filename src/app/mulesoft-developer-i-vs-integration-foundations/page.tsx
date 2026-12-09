@@ -73,7 +73,7 @@ export default function MulesoftDeveloperIVsIntegrationFoundationsPage() {
           <span>Comparison</span>
         </div>
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">
-          MuleSoft Developer I vs Integration Foundations ({RELEASE_CURRENT})
+          MuleSoft Developer I or Integration Foundations: Which to Take First?
         </h1>
         <LastUpdated />
         <p className="text-lg text-gray-600">
