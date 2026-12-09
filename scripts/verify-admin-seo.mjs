@@ -113,8 +113,8 @@ async function verifyAdminPage() {
   )
 
   assertCheck(
-    headings.some((h) => h.text.includes('Official Exam Code of Conduct: Practice Questions vs. Unofficial Exam Dumps')),
-    'Updated Code of Conduct H2 heading present'
+    !headings.some((h) => /dumps/i.test(h.text)),
+    'No heading mentions dumps (section removed 2026-12-09)'
   )
 
   for (const forbidden of [

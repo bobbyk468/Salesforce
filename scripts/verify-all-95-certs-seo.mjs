@@ -354,24 +354,16 @@ async function verifySingleCertPage(slug) {
   for (const alias of cluster.aliases) {
     assertCheck(lowerHtml.includes(alias.toLowerCase()), `[${slug}] Includes alias "${alias}"`);
   }
-  // The NDA-compliant comparison section, its table and its FAQ answer.
-  const dumpsSection = selectOne("#practice-vs-dumps", document);
-  assertCheck(Boolean(dumpsSection), `[${slug}] Renders the practice-vs-dumps section`);
-  if (dumpsSection) {
-    const sectionText = DomUtils.textContent(dumpsSection).replace(/\s+/g, " ").toLowerCase();
-    assertCheck(!sectionText.includes(`${bare} dumps`), `[${slug}] Dumps section does not list "${cluster.bare} dumps" phrasings`);
-    assertCheck(selectAll("tbody tr", dumpsSection).length >= 4, `[${slug}] Dumps comparison table has 4+ rows`);
-    assertCheck(/code of conduct/i.test(DomUtils.textContent(selectOne("h2", dumpsSection) ?? dumpsSection)),
-      `[${slug}] Dumps section H2 cites the exam code of conduct`);
-  }
+  // Since 2026-12-09 cert pages carry no dumps section, FAQ or keywords.
+  assertCheck(!selectOne("#practice-vs-dumps", document), `[${slug}] No practice-vs-dumps section`);
   const faqSectionText = content("#faq", document).toLowerCase();
-  assertCheck(faqSectionText.includes(`instead of exam dumps`), `[${slug}] Visible FAQ answers the dumps question`);
+  assertCheck(!faqSectionText.includes("dumps"), `[${slug}] Visible FAQ does not mention dumps`);
   const faqSchema = selectAll('script[type="application/ld+json"]', document)
     .map((node) => DomUtils.textContent(node))
     .filter((text) => text.includes('"FAQPage"'))
     .join(" ")
     .toLowerCase();
-  assertCheck(faqSchema.includes(`instead of exam dumps`), `[${slug}] FAQPage JSON-LD carries the dumps question`);
+  assertCheck(!faqSchema.includes("dumps"), `[${slug}] FAQPage JSON-LD does not mention dumps`);
   // Naming-variant disambiguation lead near the top of the page.
   const namingLead = content("[data-cert-naming-lead]", document).toLowerCase();
   assertCheck(namingLead.includes(`${vendor} ${bare} certification`),
